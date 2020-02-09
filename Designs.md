@@ -1,24 +1,34 @@
 # Mock based on Design
 [Design Link](https://scene.zeplin.io/project/5e19606fd539a701e62f9d70)
-
+# Global Style
+* Color
+  * primary: `rgb(84, 64, 216)` | `#5440d8` ![#5440d8](https://placehold.it/15/5440d8/000000?text=+)
+* Font: [Roboto](https://fonts.google.com/specimen/Roboto)
 # Page Breakdown
-## Landing - Herman
+## Landing
 ### Components - Shared
-* Logo (c0d3)
-* NavBar
-* Link Text
 * Button
   * Primary
   * Secondary
+* Card
+  * Default
+  * Success
 * Input
   * Success
   * Error - Input Invalid
+* Link Text
+* Logo
+* NavBar
+
+
+
 
 ## Login / Signup
 Used in Login, Signup, Success, Reset Password
 ### Components
-* Link Text
+* Card
 * Layout - Box
+* Link Text
 * Title
 
 ## Nav (logged In)
@@ -28,14 +38,14 @@ Nav Links: **Home**, Lessons, Community, Profile
 ### Components
 * LessonCard
   * Toggle On/Off state
-* StatusCard
-* SideNavTitle
 * SideNavLinks
+* SideNavTitle# 
+* StatusCard
 
 ## Lesson Challenge
 ### Components
-* Number Badge
 * Color States
+* Number Badge
 * Status Badge
 
 ## Appreciation
