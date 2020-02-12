@@ -4,6 +4,7 @@
 * Color
   * primary: `rgb(84, 64, 216)` | `#5440d8` ![#5440d8](https://placehold.it/15/5440d8/000000?text=+)
 * Font: [Roboto](https://fonts.google.com/specimen/Roboto)
+* Brand Font: [PT Mono](https://fonts.google.com/specimen/PT+Mono)
 # Page Breakdown
 ## Landing
 ### Components - Shared
