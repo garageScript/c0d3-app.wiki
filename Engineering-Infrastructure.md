@@ -11,7 +11,7 @@ This page contains engineering resources we used to make decisions.
  * [StoryBook](https://storybook.js.org/)
    * [Addon Actions](https://github.com/storybookjs/storybook/tree/master/addons/actions)
    * [Addon StoryShots](https://github.com/storybookjs/storybook/tree/master/addons/storyshots/storyshots-core)
- * [TypeSript](https://www.typescriptlang.org/)
+ * [TypeScript](https://www.typescriptlang.org/)
 
 # CI/CD
 * [auto deploy to zeit.co](https://zeit.co/docs/v2/git-integrations/zeit-now-for-github)
