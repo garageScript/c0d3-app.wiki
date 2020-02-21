@@ -1,5 +1,9 @@
 [Original](https://github.com/garageScript/c0d3/wiki/Login---Register-Wiki/_edit)
 
+# Code Quality
+* Code Organization
+  * [How Stories should be organized](https://github.com/garageScript/c0d3-app/pull/40#pullrequestreview-362340462)
+
 # c0d3.com Scale / High Availability
 To understand how to scale, we decided to focus on the following components:
 * c0d3.com - main site for users to learn, study, review submissions.
