@@ -11,11 +11,11 @@ To begin we will need to set up the code base on your own machine. To do this we
 
 ## Installation
 
-![forkExample](developmentSetup/forkExample.png)
+![forkExample](https://i.ibb.co/F83LNZx/fork-Example.png)
 
 1. Click on the button in the top right corner with the text `Fork` to create a copy of this repository.
 
-   * ![cloneExample](developmentSetup/cloneExample.png)
+   * ![cloneExample](https://i.ibb.co/Gc26fMK/clone-Example.png)
 
    * **Notice** in the top left corner of the screenshot above that it states that the repository was forked from garageScript/c0d3-app
 
