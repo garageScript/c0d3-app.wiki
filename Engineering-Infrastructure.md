@@ -4,7 +4,9 @@ This page contains engineering resources we used to make decisions.
 # Frameworks
 * [Bootstrap Customization](https://getbootstrap.com/docs/4.4/getting-started/theming/) - Bootstrap offers the most features and the fastest ramp up time.
 * [Nextjs](https://nextjs.org/) - We picked this because of the ease of setup and deployment during evaluation.
-   * [NextJS and Sass](https://github.com/zeit/next-plugins/tree/master/packages/next-sass) - NextJS Sass
+  * [NextJS and Sass](https://github.com/zeit/next-plugins/tree/master/packages/next-sass) - NextJS Sass
+* Front End Testing
+  * [Testing Library](https://testing-library.com/docs/dom-testing-library/api-queries) - for testing react components
    
  # Tools
  * [Jest](https://jestjs.io/)
