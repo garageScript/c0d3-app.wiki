@@ -1,6 +1,9 @@
 # Intro
 This page contains engineering resources we used to make decisions.
 
+# Development Rules
+* Code coverage must **always be 100%**
+
 # Frameworks
 * [Bootstrap Customization](https://getbootstrap.com/docs/4.4/getting-started/theming/) - Bootstrap offers the most features and the fastest ramp up time.
 * [Nextjs](https://nextjs.org/) - We picked this because of the ease of setup and deployment during evaluation.
