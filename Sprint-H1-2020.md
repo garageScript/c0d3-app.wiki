@@ -13,9 +13,6 @@ Launch c0d3.com for public beta.
 * [MyProxy - 12/24/19](https://dev.to/wolfy64/myproxy-how-to-easily-setup-free-ssl-on-your-server-1j8f)
 * [Library Meetup Group - 12/12/19](https://www.meetup.com/San-Jose-C0D3/members/?sort=join_date&desc=true)
 
-Upcoming Engineers: a1ce, greenc
-JS5: paul, Kimong
-
 ---
 # Typescript - March 30, 2020
 * Goals - working curriculum page, be able to use v2.c0d3.app every day.
