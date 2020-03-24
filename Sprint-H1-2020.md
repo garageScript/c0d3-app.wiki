@@ -13,12 +13,16 @@ Launch c0d3.com for public beta.
 * [MyProxy - 12/24/19](https://dev.to/wolfy64/myproxy-how-to-easily-setup-free-ssl-on-your-server-1j8f)
 * [Library Meetup Group - 12/12/19](https://www.meetup.com/San-Jose-C0D3/members/?sort=join_date&desc=true)
 
-Upcoming Engineers: Alice, Prajwal, Carlos  
-JS5: Paul, Kimong
+Upcoming Engineers: a1ce, greenc
+JS5: paul, Kimong
 
 ---
+# Typescript - March 30, 2020
+* Goals - working curriculum page
+
 # Swift - Mar 23, 2020
-Goal - To get a working curriculum page with 100% code coverage.
+* 2 Prs merged
+  * Working curriculum page with production user data in v2
 
 # Rust - Mar 16, 2020
 (we skipped Q because there are no good languages starting with Q)
