@@ -18,7 +18,7 @@ JS5: paul, Kimong
 
 ---
 # Typescript - March 30, 2020
-* Goals - working curriculum page
+* Goals - working curriculum page, be able to use v2.c0d3.app every day.
 
 # Swift - Mar 23, 2020
 * 2 Prs merged
