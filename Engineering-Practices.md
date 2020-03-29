@@ -4,8 +4,9 @@ Best practice to follow
 
 # Development
 * All of your commits **must be** tagged with an issue number. If your commit fixes / resolves an issue, make sure it says in your commit. For example: 
-  * `git commit -m 'close #78 - adds username validation for length'`
+  * `git commit -m 'close #42 - adds username validation for length'`
 * You must break down an issue into multiple PRs if the issue is complex.
+  * `git commit -m 'update #42 - creates new service function to create login session'`
 
 # React
 * [If you don't have children please do one self closing tag ](https://reactjs.org/docs/jsx-in-depth.html)
