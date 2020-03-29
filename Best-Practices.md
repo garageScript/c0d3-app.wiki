@@ -3,7 +3,8 @@ Best practice to follow
 * when you run `npm run test`, there's a column called `Uncovered Lines` that tells you which lines are not tested
 
 # Development
-* All of your commits **must be** tagged with an issue number. If your commit fixes / resolves an issue, make sure it says in your commit. For example: `git commit -m 'close #78 - adds username validation for length'`
+* All of your commits **must be** tagged with an issue number. If your commit fixes / resolves an issue, make sure it says in your commit. For example: 
+  * `git commit -m 'close #78 - adds username validation for length'`
 
 # React
 * [If you don't have children please do one self closing tag ](https://reactjs.org/docs/jsx-in-depth.html)
