@@ -23,6 +23,7 @@ Launch c0d3.com for public beta.
   * Curriculum page displays the correct lesson that users are on
   * Submission Cards component complete
   * Cross site credentials - working on all browsers
+* [New Engineering Best Practices](https://github.com/garageScript/c0d3-app/wiki/Engineering-Practices#development)
 
 # Swift - Mar 23, 2020
 * 2 Prs merged
