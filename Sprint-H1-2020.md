@@ -14,8 +14,15 @@ Launch c0d3.com for public beta.
 * [Library Meetup Group - 12/12/19](https://www.meetup.com/San-Jose-C0D3/members/?sort=join_date&desc=true)
 
 ---
+# [UnrealScript](https://en.wikipedia.org/wiki/Unreal_Engine#UnrealScript) - April 6
+* Goals - Migrate c0d3.com to v2. All students should be on v2 UI.
+
 # Typescript - March 30, 2020
-* Goals - working curriculum page, be able to use v2.c0d3.app every day.
+* 6 Prs merged
+  * Curriculum page displays correct status, allows users to go to lesson doc
+  * Curriculum page displays the correct lesson that users are on
+  * Submission Cards component complete
+  * Cross site credentials - working on all browsers
 
 # Swift - Mar 23, 2020
 * 2 Prs merged
