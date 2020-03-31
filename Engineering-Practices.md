@@ -7,6 +7,7 @@ Best practice to follow
   * `git commit -m 'close #42 - adds username validation for length'`
 * You must break down an issue into multiple PRs if the issue is complex.
   * `git commit -m 'update #42 - creates new service function to create login session'`
+* Do not lower 100% Code Coverage
 
 # React
 * [If you don't have children please do one self closing tag ](https://reactjs.org/docs/jsx-in-depth.html)
