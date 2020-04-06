@@ -24,5 +24,7 @@ To begin we will need to set up the code base on your own machine. To do this we
 4. After cloning, you will want to change the current directory to the `c0d3-app` folder that was created.
 5. `yarn install` to install all of the dependencies needed to run the app.
 6. `yarn run dev` to start our application locally. You can now navigate to [http://localhost:3000/](http://localhost:3000/) in your browser and you will see the application.
+    * To specify your own development backend service you must run your app with `SERVER_URL` env variable. 
+      * Example: `SERVER_URL=http://localhost:8083 yarn run dev`
 
 ### You are now all setup on your machine! Keep up the great work and thank you for your contributions 👍
