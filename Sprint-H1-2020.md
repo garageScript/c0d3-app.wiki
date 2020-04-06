@@ -34,7 +34,7 @@ Launch c0d3.com for public beta.
 * Library Program Cancelled
 * 1 Pr merged
   * [V2 Login page](https://v2.c0d3.app/login) has validation and logs you in!
-* New Project - Database Creation
+* [New Project - Database Creation](https://github.com/garageScript/databases/wiki)
 
 # Python - Mar 9, 2020
 * 8 PRs Merged!
