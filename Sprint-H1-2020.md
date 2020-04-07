@@ -14,8 +14,18 @@ Launch c0d3.com for public beta.
 * [Library Meetup Group - 12/12/19](https://www.meetup.com/San-Jose-C0D3/members/?sort=join_date&desc=true)
 
 ---
+# [VimScript](https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script) - April 13
+* Goal - Finish Lesson Page, Fix bugs, Review Submissions, Profile
+* Goal - Backend Planning
+
 # [UnrealScript](https://en.wikipedia.org/wiki/Unreal_Engine#UnrealScript) - April 6
-* Goals - Migrate c0d3.com to v2. All students should be on v2 UI.
+* Migrated www.c0d3.com to v2.
+* 6 Prs merged
+  * Curriculum page shows number of submissions to review
+  * Lesson page shows dynamic challenges
+  * Signup functionality works
+  * Correct links
+  * Back to 100% code coverage!
 
 # Typescript - March 30, 2020
 * 6 Prs merged
