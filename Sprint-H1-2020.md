@@ -16,7 +16,8 @@ Launch c0d3.com for public beta.
 ---
 
 # [Webassembly](https://webassembly.org/) - April 20
-* Goal - 
+* Goal - Prep for Server development
+* Wrap up Lesson Page
 
 # [VimScript](https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script) - April 13
 * 5 PRs merged!
