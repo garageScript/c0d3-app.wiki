@@ -8,7 +8,7 @@ Best practice to follow
 * You must break down an issue into multiple PRs if the issue is complex.
   * `git commit -m 'update #42 - creates new service function to create login session'`
 * Do not lower 100% Code Coverage
-* Do not use `a` anchor tags. Must use `Link` component for client side rendering.
+* Do not use `a` anchor tags unless it is to a different domain. Must use `Link` component for client side rendering.
 
 # React
 * [If you don't have children please do one self closing tag ](https://reactjs.org/docs/jsx-in-depth.html)
