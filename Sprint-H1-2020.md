@@ -14,9 +14,16 @@ Launch c0d3.com for public beta.
 * [Library Meetup Group - 12/12/19](https://www.meetup.com/San-Jose-C0D3/members/?sort=join_date&desc=true)
 
 ---
+
+# [Webassembly](https://webassembly.org/) - April 20
+* Goal - 
+
 # [VimScript](https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script) - April 13
-* Goal - Finish Lesson Page, Fix bugs, Review Submissions, Profile
-* Goal - Backend Planning
+* 5 PRs merged!
+  * Dynamic active challenge selection
+  * Challenge title card shows state
+  * SVG bug
+  * Coverage Threshold
 
 # [UnrealScript](https://en.wikipedia.org/wiki/Unreal_Engine#UnrealScript) - April 6
 * Migrated www.c0d3.com to v2.
