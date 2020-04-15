@@ -12,3 +12,6 @@ Best practice to follow
 
 # React
 * [If you don't have children please do one self closing tag ](https://reactjs.org/docs/jsx-in-depth.html)
+
+# Learning
+* [Setup GraphQL backend in NextJS](https://blog.logrocket.com/building-a-graphql-server-in-next-js/)
