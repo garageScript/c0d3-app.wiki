@@ -18,6 +18,15 @@ Launch c0d3.com for public beta.
 # [Webassembly](https://webassembly.org/) - April 20
 * Goal - Prep for Server development
 * Wrap up Lesson Page
+* 17 PRs Merged
+  * [Dev] - Use GraphQL Queries with `withQueryLoader`. [Example](https://github.com/garageScript/c0d3-app/blob/master/pages/curriculum/%5Blesson%5D.tsx#L51)
+  * [Dev] - New Link Component. [Example](https://github.com/garageScript/c0d3-app/blob/master/components/AppNav.tsx#L34)
+  * [Dev] - New User Session Context (Using React Context). [Example](https://github.com/garageScript/c0d3-app/blob/master/pages/index.tsx#L9)
+  * UI Issues
+  * Markdown for Challenge & Descriptions
+  * Faster Page loads with proper linking
+  * Started graphql backend in NextJS
+  * Username in nav bar
 
 # [VimScript](https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script) - April 13
 * 5 PRs merged!
