@@ -14,10 +14,10 @@ Launch c0d3.com for public beta.
 * [Library Meetup Group - 12/12/19](https://www.meetup.com/San-Jose-C0D3/members/?sort=join_date&desc=true)
 
 ---
+# XML - April 27
+* Goal - Backend Complete, Lesson Page Complete
 
 # [Webassembly](https://webassembly.org/) - April 20
-* Goal - Prep for Server development
-* Wrap up Lesson Page
 * 17 PRs Merged
   * [Dev] - Use GraphQL Queries with `withQueryLoader`. [Example](https://github.com/garageScript/c0d3-app/blob/master/pages/curriculum/%5Blesson%5D.tsx#L51)
   * [Dev] - New Link Component. [Example](https://github.com/garageScript/c0d3-app/blob/master/components/AppNav.tsx#L34)
