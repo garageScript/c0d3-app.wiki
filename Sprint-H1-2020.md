@@ -16,6 +16,13 @@ Launch c0d3.com for public beta.
 ---
 # XML - April 27
 * Goal - Backend Complete, Lesson Page Complete
+  * Backend 
+    * signin / signup
+    * send confirmation email
+    * submission from CLI - npm
+    * Existing queries in v2
+  * Lesson Page
+    * View submissions
 
 # [Webassembly](https://webassembly.org/) - April 20
 * 17 PRs Merged
