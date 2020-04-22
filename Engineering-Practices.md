@@ -17,3 +17,4 @@ Best practice to follow
 # Learning
 * [Setup GraphQL backend in NextJS](https://blog.logrocket.com/building-a-graphql-server-in-next-js/)
 * [Example React Context PR](https://github.com/garageScript/c0d3-app/pull/138/files?file-filters%5B%5D=.js&file-filters%5B%5D=.ts&file-filters%5B%5D=.tsx) 
+* [How to do a code review](https://google.github.io/eng-practices/review/reviewer/)
