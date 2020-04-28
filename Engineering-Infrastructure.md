@@ -17,6 +17,7 @@ This page contains engineering resources we used to make decisions.
    * [Addon Actions](https://github.com/storybookjs/storybook/tree/master/addons/actions)
    * [Addon StoryShots](https://github.com/storybookjs/storybook/tree/master/addons/storyshots/storyshots-core)
  * [TypeScript](https://www.typescriptlang.org/)
+ * [Mattermost Setup](https://docs.mattermost.com/install/install-ubuntu-1804.html?highlight=install)
 
 # CI/CD
 * [auto deploy to zeit.co](https://zeit.co/docs/v2/git-integrations/zeit-now-for-github)
