@@ -3,10 +3,10 @@ Welcome to the c0d3.com wiki!
 # Contributors
 (F) stands for features
 * [hwong0305](https://github.com/garageScript/c0d3-app/pulls?q=is%3Apr+is%3Aclosed+author%3Ahwong0305)
-  * (F) Pixel Perfect Landing Page 
   * Codebase Setup:
     * UI: Bootstrap integration with SCSS
     * Husky and jest testing
+  * (F) Pixel Perfect Landing Page 
   * (F) Apollo Client setup
   * (F) Apollo Server setup with NextJS
   * (F) Graphql signup resolver with [mattermost](https://mattermost.com/) Chat integration.
