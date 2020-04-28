@@ -1,5 +1,15 @@
 Welcome to the c0d3.com wiki!
 
+# Contributors
+* [michaelbayday](https://github.com/garageScript/c0d3-app/pulls?q=is%3Apr+is%3Aclosed+author%3Amichaelbayday)
+  * Readme updates: Yarn migration
+  * Refactoring: Use `withQueryLoaded` HOC.
+  * Bug Fixes:
+    * Navigation to the correct urls
+  * (F) Reusable loading Spinner
+  * (F) Challenge Page: Markdown render, challenge selection, Challenge Page
+  * (F) Signup Page Front-End
+
 # Inspirations
 * [Teaching via the socratic method](http://www.garlikov.com/Soc_Meth.html) - Teach through asking questions.
 * [Teaching Tech Together](https://teachtogether.tech/) - Book that tries to show how to be a good teacher
