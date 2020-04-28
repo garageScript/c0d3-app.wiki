@@ -1,6 +1,16 @@
 Welcome to the c0d3.com wiki!
 
 # Contributors
+(F) stands for features
+* [aortizoj15](https://github.com/garageScript/c0d3-app/pulls?q=is%3Apr+is%3Aclosed+author%3Aaortizoj15)
+  * Fixed:
+    * Healed the repository by adding server tests to bring code coverage back to 100%. 
+    * Add Coverage Threshold, package scripts, update ReadMe
+    * Bug fixes: Submission count, 
+  * (F) Curriculum Page with different lesson states with data.
+  * (F) Built pixel perfect Curriculum Page and update repository with correct links to different pages
+  * (F) Implement login validation and API integration to log users in
+
 * [michaelbayday](https://github.com/garageScript/c0d3-app/pulls?q=is%3Apr+is%3Aclosed+author%3Amichaelbayday)
   * Readme updates: Yarn migration
   * Refactoring: Use `withQueryLoaded` HOC.
