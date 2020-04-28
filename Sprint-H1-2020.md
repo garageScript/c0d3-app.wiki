@@ -14,15 +14,35 @@ Launch c0d3.com for public beta.
 * [Library Meetup Group - 12/12/19](https://www.meetup.com/San-Jose-C0D3/members/?sort=join_date&desc=true)
 
 ---
+# YAML - May 4
+* Migrate Apollo Client to use v2 server
+  * Curriculum & Lesson Page (Together)
+  * Show submission review
+  * Login Mutation
+  * Signup Mutation
+* send confirmation email
+* submission from CLI - npm
+* Guess - How many requests will hit `/graphql` endpoint?
+  * Herman - 9000
+  * Sahil - 25000
+  * Song - 2000
+  * Rahul - 1499
+  * Colton - 1000
+  * Michael - 7500
+  * Alexis - 5000
+  * David - 1500
+
 # XML - April 27
 * Goal - Backend Complete, Lesson Page Complete
+* 14 PRs Merged
+  * [Dev] - Challenge Diff
   * Backend 
     * signin / signup
-    * send confirmation email
-    * submission from CLI - npm
-    * Existing queries in v2
+    * Session
+    * Lessons
   * Lesson Page
     * View submissions
+  * Fix Firefox Rendering Bug (Button off bottom)
 
 # [Webassembly](https://webassembly.org/) - April 20
 * 17 PRs Merged
