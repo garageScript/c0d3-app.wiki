@@ -25,12 +25,12 @@ Launch c0d3.com for public beta.
 * Guess - How many requests will hit `/graphql` endpoint?
   * Herman - 9000
   * Sahil - 25000
-  * Song - 2000
-  * Rahul - 1499
-  * Colton - 1000
+  * ~~Song - 2000~~
+  * ~~Rahul - 1499~~
+  * ~~Colton - 1000~~
   * Michael - 7500
   * Alexis - 5000
-  * David - 1500
+  * ~~David - 1500~~
 
 # XML - April 27
 * Goal - Backend Complete, Lesson Page Complete
