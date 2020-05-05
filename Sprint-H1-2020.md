@@ -29,12 +29,13 @@ Launch c0d3.com for public beta.
   * Teacher View
 
 # YAML - May 4
-* 9 PRs merged in
+* 10 PRs merged in
   * Migrate Apollo Client to use v2 server
   * Logging Module
   * Bug fixes - Login / logout
   * Show code review
   * Show lesson progress
+  * Profile page components
 * Guess - How many requests will hit `/graphql` endpoint?
   * ~~Herman - 9000~~
   * ~~Sahil - 25000~~
