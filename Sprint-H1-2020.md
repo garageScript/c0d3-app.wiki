@@ -14,23 +14,37 @@ Launch c0d3.com for public beta.
 * [Library Meetup Group - 12/12/19](https://www.meetup.com/San-Jose-C0D3/members/?sort=join_date&desc=true)
 
 ---
+# [Z Notation](https://en.wikipedia.org/wiki/Z_notation) - May 11
+* Launch blockers?
+  * Confirm Email - When signup happens, send confirmation email with token.
+    * [email bootstrap](https://bootstrapemail.com/#features).
+    * [Send with mailgun](https://mailgun.com)
+  * Reset password - When user clicks on reset password, send reset password email with token.
+  * Change password - Send user a reset password link.
+  * Change Username
+  * Profile
+  * Analytics with [posthog](https://posthog.com/)
+* Punt for next round
+  * Stars
+  * Teacher View
+
 # YAML - May 4
-* Migrate Apollo Client to use v2 server
-  * Curriculum & Lesson Page (Together)
-  * Show submission review
-  * Login Mutation
-  * Signup Mutation
-* send confirmation email
-* submission from CLI - npm
+* 9 PRs merged in
+  * Migrate Apollo Client to use v2 server
+  * Logging Module
+  * Bug fixes - Login / logout
+  * Show code review
+  * Show lesson progress
 * Guess - How many requests will hit `/graphql` endpoint?
-  * Herman - 9000
-  * Sahil - 25000
+  * ~~Herman - 9000~~
+  * ~~Sahil - 25000~~
   * ~~Song - 2000~~
   * ~~Rahul - 1499~~
   * ~~Colton - 1000~~
-  * Michael - 7500
+  * ~~Michael - 7500~~
   * Alexis - 5000
   * ~~David - 1500~~
+Real count: 5980 for `/graphql`, 3252 for `/session`
 
 # XML - April 27
 * Goal - Backend Complete, Lesson Page Complete
