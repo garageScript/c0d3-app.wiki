@@ -26,6 +26,7 @@ Launch c0d3.com for public beta.
   * JS4 - Machine Learning 101 in JavaScript
   * Platforms: dev.to, HN, medium, LinkedIn, (twitter account?)
     * Accounts: LinkedIn, twitter. 
+  * C0d3.com - Vision
 
 * Launch blockers?
   * Confirm Email - When signup happens, send confirmation email with token.
