@@ -36,6 +36,7 @@ Launch c0d3.com for public beta.
   * Change Username
   * Profile
   * Analytics with [posthog](https://posthog.com/)
+  * `/contributors` - LinkedIn, Resume, Link to github contributions. [Profile image section](https://app.zeplin.io/project/5e19606fd539a701e62f9d70/screen/5e44ed56cf17278c82cb6c34)
 * Punt for next round
   * Stars
   * Teacher View
