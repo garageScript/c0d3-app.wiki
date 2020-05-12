@@ -13,8 +13,20 @@ Launch c0d3.com for public beta.
 * [MyProxy - 12/24/19](https://dev.to/wolfy64/myproxy-how-to-easily-setup-free-ssl-on-your-server-1j8f)
 * [Library Meetup Group - 12/12/19](https://www.meetup.com/San-Jose-C0D3/members/?sort=join_date&desc=true)
 
+
 ---
-# [Z Notation](https://en.wikipedia.org/wiki/Z_notation) - May 11
+# Rest / Wrapup Week
+* TODO: Written content for publicity
+  * Engineering onboarding - 
+    * Storybook, snapshot testing, code coverage, mock functionalities
+  * 26 weeks - 6 months journey. 
+  * Overview of our curriculum 
+  * JS5 - Debugging 
+    * System design questions
+  * JS4 - Machine Learning 101 in JavaScript
+  * Platforms: dev.to, HN, medium, LinkedIn, (twitter account?)
+    * Accounts: LinkedIn, twitter. 
+
 * Launch blockers?
   * Confirm Email - When signup happens, send confirmation email with token.
     * [email bootstrap](https://bootstrapemail.com/#features).
@@ -27,6 +39,11 @@ Launch c0d3.com for public beta.
 * Punt for next round
   * Stars
   * Teacher View
+
+# [Z Notation](https://en.wikipedia.org/wiki/Z_notation) - May 11
+* 2 PRs
+  * Sentry and Error logging
+  * UI components for Profile image and user info
 
 # YAML - May 4
 * 10 PRs merged in
