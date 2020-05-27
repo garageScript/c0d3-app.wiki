@@ -1,6 +1,13 @@
 # Sprint Famous Engineers
 
-## June 1 - []()
+Todo: 
+* Punt for next round
+  * Stars
+  * Teacher View
+  * `/contributors` - LinkedIn, Resume, Link to github contributions. [Profile image section](https://app.zeplin.io/project/5e19606fd539a701e62f9d70/screen/5e44ed56cf17278c82cb6c34)
+  * Analytics with [posthog](https://posthog.com/)
+
+## June 1 - [Tim Berners-Lee ](https://en.wikipedia.org/wiki/Tim_Berners-Lee)
 * TODO: Written content for publicity
   * Engineering onboarding - 
     * Storybook, snapshot testing, code coverage, mock functionalities
@@ -20,12 +27,9 @@
   * Profile settings page
     * Change Password
   * Profile - @rkalra247
-  * Analytics with [posthog](https://posthog.com/)
-  * `/contributors` - LinkedIn, Resume, Link to github contributions. [Profile image section](https://app.zeplin.io/project/5e19606fd539a701e62f9d70/screen/5e44ed56cf17278c82cb6c34)
-  * Transition to new CLI Banner on c0d3.com site
-* Punt for next round
-  * Stars
-  * Teacher View
+  * Deploy new CLI - @david
+  * Transition to new CLI Banner on c0d3.com site 
+    * Add to lesson page and curriculum page - Michael
 
 ## May 25 - [Dan Abramov](https://overreacted.io/)
 * 5 Merged PRs
