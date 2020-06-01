@@ -9,6 +9,7 @@ Best practice to follow
   * `git commit -m 'update #42 - creates new service function to create login session'`
 * Do not lower 100% Code Coverage
 * Do not use `a` anchor tags unless it is to a different domain. Must use `Link` component for client side rendering.
+* Frontend - When creating new routes, always user lowercase. Don't use camel case since the route can be case sensitive (i.e. use `https://www.c0d3.com/sendemail` instead of `https://www.c0d3.com/sendEmail`)
 * Storybook - If you build a reusable component, please create a component with all the possible states in your component so other devs know how to use that component.
 * In the backend - On invalid responses, always throw. [Example signup resolver](https://github.com/garageScript/c0d3-app/pull/170/files)
 
