@@ -23,7 +23,8 @@ To begin we will need to set up the code base on your own machine. To do this we
 3. Navigate to your terminal and clone: `git clone url-goes-here`
 4. After cloning, you will want to change the current directory to the `c0d3-app` folder that was created.
 5. `yarn install` to install all of the dependencies needed to run the app.
-6. `PORT=3000 yarn run dev` to start our application locally. You can now navigate to [http://localhost:3000/](http://localhost:3000/) in your browser and you will see the application.
+6. Get `MAILGUN_API_KEY` from Credentials channel in Chat. **Do not commit this API key or share it outside c0d3.**
+7. `PORT=3000 MAILGUN_API_KEY=<<YOUR_MAILGUN_API_KEY>> yarn run dev` to start our application locally. You can now navigate to [http://localhost:3000/](http://localhost:3000/) in your browser and you will see the application.
     * To specify your own development backend service you must run your app with `SERVER_URL` env variable. 
       * Example: `SERVER_URL=http://localhost:8083 yarn run dev`
       * Default backend currently: https://backend.c0d3.com.
