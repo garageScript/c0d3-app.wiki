@@ -9,7 +9,7 @@ Main site: https://www.c0d3.com
 * [Colton Ehrman](https://www.linkedin.com/in/colton-ehrman/)
   * [LinkedIn](https://www.linkedin.com/in/colton-ehrman/)
   * [Code Contributions](https://github.com/garageScript/c0d3-app/pulls?q=is%3Apr+author%3Acoltonehrman+is%3Aclosed)
-* [Alexis Aortizoj](https://www.linkedin.com/in/alexis-ortiz-ojeda/)
+* [Alexis Ortiz Ojeda](https://www.linkedin.com/in/alexis-ortiz-ojeda/)
   * [LinkedIn](https://www.linkedin.com/in/alexis-ortiz-ojeda/)
   * [Code Contributions](https://github.com/garageScript/c0d3-app/pulls?q=is%3Apr+is%3Aclosed+author%3Aaortizoj15)
 * [Sahil Kalra](https://www.linkedin.com/in/s1kalra/)
