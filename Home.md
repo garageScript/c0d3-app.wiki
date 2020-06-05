@@ -2,7 +2,7 @@ Welcome to the c0d3.com wiki! Please refer the side bar to jump to direct wiki p
 
 Main site: https://www.c0d3.com
 
-# Contributors looking for a jobs
+# Contributors for new opportunities
 * [Herman Wong](https://www.devwong.com)
   * [LinkedIn](https://www.linkedin.com/in/hw335/)
   * [Code Contributions](https://github.com/garageScript/c0d3-app/pulls?q=is%3Apr+is%3Aclosed+author%3Ahwong0305)
