@@ -17,6 +17,8 @@ Todo:
   * C0d3.com - Vision
 * Launch blockers?
   * Profile - @rkalra247
+* Stats
+  * How many users turn around to review other Challenges? 
 
 ## June 15 - [Michael Dell](https://en.wikipedia.org/wiki/Michael_Dell)
 
