@@ -3,9 +3,6 @@
 Todo: 
 * Punt for next round
   * Stars
-  * Teacher View
-  * `/contributors` - LinkedIn, Resume, Link to github contributions. [Profile image section](https://app.zeplin.io/project/5e19606fd539a701e62f9d70/screen/5e44ed56cf17278c82cb6c34)
-  * Analytics with [posthog](https://posthog.com/)
 
 * TODO: Written content for publicity
   * Engineering onboarding - 
@@ -20,6 +17,17 @@ Todo:
   * C0d3.com - Vision
 * Launch blockers?
   * Profile - @rkalra247
+
+## June 15 - [Michael Dell](https://en.wikipedia.org/wiki/Michael_Dell)
+
+## June 8 - [Vint Cerf](https://en.wikipedia.org/wiki/Vint_Cerf)
+* Posted about [c0d3 on HN](https://news.ycombinator.com/item?id=23418796) - 200+ points, about 20k traffic.
+* User cross [posted it to reddit](https://www.reddit.com/r/learnjavascript/comments/gwz94v/c0d3_a_free_interactive_site_to_learn_js_full/)
+* 819 new accounts created
+* 13 PRs merged in
+  * Teacher Page - View, Approve, Reject submissions
+  * [`/contributors` Page](https://www.c0d3.com/contributors)
+  * Analytics with [posthog](https://posthog.com/)
 
 ## June 1 - [Tim Berners-Lee](https://en.wikipedia.org/wiki/Tim_Berners-Lee)
 11 PRs Merged!
