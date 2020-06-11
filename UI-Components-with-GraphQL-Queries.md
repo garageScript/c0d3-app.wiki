@@ -28,7 +28,7 @@
 - Adding a prop solely for the purpose of Storybook, although effective, makes the application code base more difficult to read/understand
 - We should decide on a method for mocking the Apollo client Provider if we want to view components in Storybook which rely on GraphQL queries
 - Until we make a decision about how the Apollo client Provider should be mocked for component stories, I recommend that we follow the pattern established by `AppNav`: comment out the story
-- [Issue #275](https://github.com/garageScript/c0d3-app/issues/275 was created to address/track this recommendation
+- [Issue #275](https://github.com/garageScript/c0d3-app/issues/275) was created to address/track this recommendation
 
 ## Discovery Process
 
