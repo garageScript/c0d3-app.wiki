@@ -17,7 +17,7 @@ Main site: https://www.c0d3.com
   * [Code Contributions](https://github.com/garageScript/c0d3-app/pulls?q=is%3Apr+author%3ASahilKalra98+is%3Aclosed)
 * [Rahul Kalra](https://www.linkedin.com/in/voterknow/)  
   * [LinkedIn](https://www.linkedin.com/in/voterknow/)
-  * [Code Contributions](https://www.linkedin.com/in/voterknow/)
+  * [Code Contributions](https://github.com/garageScript/c0d3-app/pulls?q=is%3Apr+is%3Aclosed+author%3Arkalra247)
 
 [All Contributors](https://github.com/garageScript/c0d3-app/graphs/contributors)
 
