@@ -14,7 +14,7 @@
   - When the prop `shouldNotGetCount` is truthy
   - When the `data` property returned by the `'GET_SUBMISSIONS'` query is falsey
 
-- A search of the code base reveals that this property is only used by storybook for `LessonCard`'s `withCompleted` story
+- A search of the code base reveals that the `shouldNotGetCount` property is only used by storybook for `LessonCard`'s `withCompleted` story
 - Based on the name of the story, I expected to see a story component that looks like a `LessonCard` in the actual application for the case where a user has completed the lesson
 - Instead, the story component rendered a button with the text `'ReviewSubmission'`
 - From what I understood at this point, it seemed that the `shouldNotGetCount` prop had no purpose in the application and should be removed
@@ -25,7 +25,7 @@
 
 ## Conclusion
 
-- Adding a prop solely for the purpose of Storybook, although effective, makes the application code base more difficult to read/understand
+- I appreciate the effectiveness and simplicity of using a prop (`shouldNotGetCount`) in place of more expensive/difficult Provider mock solution for Storybook. But it does make the code base more difficult to read/understand.
 - We should decide on a method for mocking the Apollo client Provider if we want to view components in Storybook which rely on GraphQL queries
 - Until we make a decision about how the Apollo client Provider should be mocked for component stories, I recommend that we follow the pattern established by `AppNav`: comment out the story
 - [Issue #275](https://github.com/garageScript/c0d3-app/issues/275) was created to address/track this recommendation
