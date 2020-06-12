@@ -23,13 +23,14 @@ Todo:
 ## June 15 - [Michael Dell](https://en.wikipedia.org/wiki/Michael_Dell)
 
 ## June 8 - [Vint Cerf](https://en.wikipedia.org/wiki/Vint_Cerf)
-* Posted about [c0d3 on HN](https://news.ycombinator.com/item?id=23418796) - 200+ points, about 20k traffic.
+* Posted about [c0d3 on HN](https://news.ycombinator.com/item?id=23418796) - 200+ points, front page for about 19 hours and about 20k traffic.
 * User cross [posted it to reddit](https://www.reddit.com/r/learnjavascript/comments/gwz94v/c0d3_a_free_interactive_site_to_learn_js_full/)
 * 819 new accounts created
 * 13 PRs merged in
   * Teacher Page - View, Approve, Reject submissions
   * [`/contributors` Page](https://www.c0d3.com/contributors)
   * Analytics with [posthog](https://posthog.com/)
+This week, we also posted about [c0d3.com on HN](https://news.ycombinator.com/item?id=23418796). Front page for 19 hours. 
 
 ## June 1 - [Tim Berners-Lee](https://en.wikipedia.org/wiki/Tim_Berners-Lee)
 11 PRs Merged!
