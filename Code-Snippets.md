@@ -1,6 +1,6 @@
 # Data redemiation [bug](https://github.com/garageScript/c0d3-app/issues/222)
 
-```
+```javascript
 const updatePassingLessonsForUsers = async () => {
   // All submissions within the last x days
   const timeAgo = 1000*60*60*24*7
