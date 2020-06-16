@@ -20,6 +20,9 @@ Todo:
 * Stats
   * How many users turn around to review other Challenges? 
 
+## June 22 - [Brendan Eich](https://en.wikipedia.org/wiki/Brendan_Eich)
+Goal: Get profile page working
+
 ## June 15 - [Michael Dell](https://en.wikipedia.org/wiki/Michael_Dell)
 * 7 Pull Requests
   * Profile Page
