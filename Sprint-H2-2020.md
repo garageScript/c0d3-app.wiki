@@ -28,6 +28,36 @@ Goal: Get profile page working
   * Profile Page
   * Themed components
   * Bug fixes - correct notifications for `createSubmission`, UI content changes, refactoring
+Last week We merged in 7 PRs! Here are some new changes that got deployed:
+* New profile page to see your progress! Visit https://www.c0d3.com/profile/me to get a holistic view of your progress.
+* Themed components for better UI consistency and developer experience.
+* Bug fixes: Correct `createSubmission` notifications, UI, refactor and remove bad code.
+
+A few students expressed interest in stats, so there are some stats:
+
+### Lesson Completion Stats
+
+**Since beginning of c0d3**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|197|102|70|40|24|21|9|
+
+**This year Jan 1, 2020 (PST) - June 15**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|67|34|23|12|5|11|3|
+
+**Last Sprint June 9 - June 16, 2020 (12am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|18|11|6|3|2|0|0|
+
+Want to run your own stats? API for anyone interested: https://stats.a0d3.com/
+
+Want to see graphs of these data? We added a few to [a shared google sheets](https://docs.google.com/spreadsheets/d/1zyqa44shcGob6PeSxkdgk0e5xS_5ZeFgZ5gdLON88k8/edit#gid=0), feel free to add / modify as you wish.
 
 ## June 8 - [Vint Cerf](https://en.wikipedia.org/wiki/Vint_Cerf)
 * Posted about [c0d3 on HN](https://news.ycombinator.com/item?id=23418796) - 200+ points, front page for about 19 hours and about 20k traffic.
