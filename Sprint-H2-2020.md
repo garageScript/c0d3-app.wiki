@@ -21,6 +21,10 @@ Todo:
   * How many users turn around to review other Challenges? 
 
 ## June 15 - [Michael Dell](https://en.wikipedia.org/wiki/Michael_Dell)
+* 7 Pull Requests
+  * Profile Page
+  * Themed components
+  * Bug fixes - correct notifications for `createSubmission`, UI content changes
 
 ## June 8 - [Vint Cerf](https://en.wikipedia.org/wiki/Vint_Cerf)
 * Posted about [c0d3 on HN](https://news.ycombinator.com/item?id=23418796) - 200+ points, front page for about 19 hours and about 20k traffic.
