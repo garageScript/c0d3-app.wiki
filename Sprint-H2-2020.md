@@ -20,8 +20,14 @@ Todo:
 * Stats
   * How many users turn around to review other Challenges? 
 
+## June 29 - [Brad Fitzpatrick](https://en.wikipedia.org/wiki/Brad_Fitzpatrick)
+
 ## June 22 - [Brendan Eich](https://en.wikipedia.org/wiki/Brendan_Eich)
-Goal: Get profile page working
+* 8 Pull Requests
+  * Backend for Profile Page merged
+  * New workflow for CodeGen - TODO
+  * Bug fixes & Improvements - Alert Flicker, Awesome loading, profile page, link to profile page.
+* Stats - https://stats.a0d3.com/
 
 ## June 15 - [Michael Dell](https://en.wikipedia.org/wiki/Michael_Dell)
 * 7 Pull Requests
