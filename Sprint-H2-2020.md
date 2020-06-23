@@ -21,6 +21,10 @@ Todo:
   * How many users turn around to review other Challenges? 
 
 ## June 29 - [Brad Fitzpatrick](https://en.wikipedia.org/wiki/Brad_Fitzpatrick)
+* Goal 
+  * Fix Bugs
+  * Launch profile page
+  * Figure out user drop-offs & do some data analysis
 
 ## June 22 - [Brendan Eich](https://en.wikipedia.org/wiki/Brendan_Eich)
 * 8 Pull Requests
