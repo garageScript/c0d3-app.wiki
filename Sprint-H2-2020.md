@@ -20,12 +20,16 @@ Todo:
 * Stats
   * How many users turn around to review other Challenges? 
 
-## June 29 - [Brad Fitzpatrick](https://en.wikipedia.org/wiki/Brad_Fitzpatrick)
+## July 6 - [Bill Gates](https://en.wikipedia.org/wiki/Bill_Gates)
 * Goal 
   * Fix Bugs
   * Launch profile page
   * Figure out user drop-offs & do some data analysis
+
+## June 29 - [Brad Fitzpatrick](https://en.wikipedia.org/wiki/Brad_Fitzpatrick)
 * 2 MRs Merged. Refactoring with better types. 
+* [Youtube Channel - c0d3 curriculum](https://www.youtube.com/playlist?list=PLpFYyVwjrJ16eu_f_SlIrhcEMbi4GLCvv)
+* Anthony finished JS0-JS6
 
 ## June 22 - [Brendan Eich](https://en.wikipedia.org/wiki/Brendan_Eich)
 Last week We merged in 8 PRs! Here are some new changes that got deployed:
