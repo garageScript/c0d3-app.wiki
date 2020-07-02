@@ -28,11 +28,24 @@ Todo:
 * 2 MRs Merged. Refactoring with better types. 
 
 ## June 22 - [Brendan Eich](https://en.wikipedia.org/wiki/Brendan_Eich)
-* 8 Pull Requests
-  * Backend for Profile Page merged
-  * New workflow for CodeGen - TODO
-  * Bug fixes & Improvements - Alert Flicker, Awesome loading, profile page, link to profile page.
-* Stats - https://stats.a0d3.com/
+Last week We merged in 8 PRs! Here are some new changes that got deployed:
+* Backend for the profile page so you can see other student's progress.
+* New workflow to automatically [generate TypeScript Types from GraphQL TypeDef](https://graphql-code-generator.com/)
+* Bug fixes & Improvements - Alert Flicker, Awesome loading, profile page, link to profile page.
+
+### Lesson Completion Stats
+
+**This Sprint June 16 - June 22, 2020 (12am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|5|9|9|3|2|1|0|
+
+Want to run your own stats? API for anyone interested: https://stats.a0d3.com/
+
+This sprint's contributors are @coltonje95 @noob101 
+
+@coltonje95 added a video of himself adding a feature to c0d3.com: https://www.youtube.com/watch?v=EQqu4hNmfz4&feature=youtu.be&t=75
 
 ## June 15 - [Michael Dell](https://en.wikipedia.org/wiki/Michael_Dell)
 * 7 Pull Requests
@@ -64,7 +77,7 @@ A few students expressed interest in stats, so there are some stats:
 
 |js0|js1|js2|js3|js4|js5|js6|
 |--|-|-|-|-|-|-|
-|18|11|6|3|2|0|0|
+|17|10|6|3|0|0|0|
 
 Want to run your own stats? API for anyone interested: https://stats.a0d3.com/
 
