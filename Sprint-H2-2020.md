@@ -25,6 +25,7 @@ Todo:
   * Fix Bugs
   * Launch profile page
   * Figure out user drop-offs & do some data analysis
+* 2 MRs Merged. Refactoring with better types. 
 
 ## June 22 - [Brendan Eich](https://en.wikipedia.org/wiki/Brendan_Eich)
 * 8 Pull Requests
