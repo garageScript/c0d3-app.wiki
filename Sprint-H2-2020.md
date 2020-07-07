@@ -25,7 +25,9 @@ Todo:
 * 4 PRS Merged
   * Launched profile page
   * 2 new components - FailCard + MDInput
+### New Process
 * Townhall with students - Monday at 7:00pm
+* Daily Standup Updates
 
 ## June 29 - [Brad Fitzpatrick](https://en.wikipedia.org/wiki/Brad_Fitzpatrick)
 * 2 MRs Merged. Refactoring with better types. 
