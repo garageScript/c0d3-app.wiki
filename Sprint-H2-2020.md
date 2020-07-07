@@ -15,16 +15,17 @@ Todo:
   * Platforms: dev.to, HN, medium, LinkedIn, (twitter account?)
     * Accounts: LinkedIn, twitter. 
   * C0d3.com - Vision
-* Launch blockers?
-  * Profile - @rkalra247
 * Stats
   * How many users turn around to review other Challenges? 
 
+## July 13 - [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
+* 
+
 ## July 6 - [Bill Gates](https://en.wikipedia.org/wiki/Bill_Gates)
-* Goal 
-  * Fix Bugs
-  * Launch profile page
-  * Figure out user drop-offs & do some data analysis
+* 4 PRS Merged
+  * Launched profile page
+  * 2 new components - FailCard + MDInput
+* Townhall with students - Monday at 7:00pm
 
 ## June 29 - [Brad Fitzpatrick](https://en.wikipedia.org/wiki/Brad_Fitzpatrick)
 * 2 MRs Merged. Refactoring with better types. 
