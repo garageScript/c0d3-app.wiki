@@ -19,7 +19,7 @@ Todo:
   * How many users turn around to review other Challenges? 
 
 ## July 13 - [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
-* 
+* Squash the bugs!
 
 ## July 6 - [Bill Gates](https://en.wikipedia.org/wiki/Bill_Gates)
 * 4 PRS Merged
