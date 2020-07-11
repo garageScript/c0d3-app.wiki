@@ -22,17 +22,34 @@ Todo:
 * Squash the bugs!
 
 ## July 6 - [Bill Gates](https://en.wikipedia.org/wiki/Bill_Gates)
-* 4 PRS Merged
-  * Launched profile page
-  * 2 new components - FailCard + MDInput
-### New Process
-* Townhall with students - Monday at 7:00pm
-* Daily Standup Updates
+Last week We merged in 4 PRs! Here are some new changes that got deployed:
+* Profile page launched! Type in anyone's username in the url path to see their profile status! For example, https://www.c0d3.com/profile/serniebanders 
+* 2 new components - FailCard + MDInput. If you are reviewing solutions (Thank You for doing that), you should see a preview button. Write your review in markdown and click on preview to see what it looks like!
+
+### Announcements
+* Our engineering team will be holding a Town Hall every Monday 7pm PST (starting July 13, 2020) to take your feedback about c0d3.com platform on how it can improve, answer questions you have, etc. 
+* We have 2 new students joining our engineering team, congrats @noob and @serniebanders for finishing all the challenges up to JS6!
+* Engineering to start doing daily updates.
+
+### Lesson Completion Stats
+
+**Last Sprint June 30 - July 7, 2020 (12am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|5|4|3|7|1|1|0|
 
 ## June 29 - [Brad Fitzpatrick](https://en.wikipedia.org/wiki/Brad_Fitzpatrick)
 * 2 MRs Merged. Refactoring with better types. 
 * [Youtube Channel - c0d3 curriculum](https://www.youtube.com/playlist?list=PLpFYyVwjrJ16eu_f_SlIrhcEMbi4GLCvv)
 * Anthony finished JS0-JS6
+
+### Lesson Completion Stats
+**This Sprint June 23 - June 30, 2020 (12am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|4|6|5|2|1|0|1|
 
 ## June 22 - [Brendan Eich](https://en.wikipedia.org/wiki/Brendan_Eich)
 Last week We merged in 8 PRs! Here are some new changes that got deployed:
