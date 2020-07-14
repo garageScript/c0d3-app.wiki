@@ -20,7 +20,9 @@ Todo:
 
 ## July 13 - [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
 * Squash the bugs!
-
+* 6 PRs
+  * Better error messaging on signup flow
+  * Minor code improvements - review UI, update GraphQL Types, Fix Tests, Faster review page
 
 |js0|js1|js2|js3|js4|js5|js6|
 |--|-|-|-|-|-|-|
