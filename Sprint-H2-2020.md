@@ -18,8 +18,10 @@ Todo:
 * Stats
   * How many users turn around to review other Challenges? 
 
-## July 13 - [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
+## July 20 - [Toru Iwatani](https://en.wikipedia.org/wiki/Toru_Iwatani)
 * Squash the bugs!
+
+## July 13 - [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
 * 6 PRs
   * Better error messaging on signup flow
   * Minor code improvements - review UI, update GraphQL Types, Fix Tests, Faster review page
