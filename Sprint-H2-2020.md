@@ -20,6 +20,9 @@ Todo:
 
 ## July 13 - [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
 * Squash the bugs!
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|3|1|2|2|2|0|2|
 
 ## July 6 - [Bill Gates](https://en.wikipedia.org/wiki/Bill_Gates)
 Last week We merged in 4 PRs! Here are some new changes that got deployed:
@@ -37,7 +40,7 @@ Last week We merged in 4 PRs! Here are some new changes that got deployed:
 
 |js0|js1|js2|js3|js4|js5|js6|
 |--|-|-|-|-|-|-|
-|5|4|3|7|1|1|0|
+|5|4|3|6|1|1|0|
 
 ## June 29 - [Brad Fitzpatrick](https://en.wikipedia.org/wiki/Brad_Fitzpatrick)
 * 2 MRs Merged. Refactoring with better types. 
