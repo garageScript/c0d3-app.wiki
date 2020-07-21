@@ -1,8 +1,6 @@
 # Sprint Famous Engineers
 
 Todo: 
-* Punt for next round
-  * Stars
 
 * TODO: Written content for publicity
   * Engineering onboarding - 
@@ -17,6 +15,14 @@ Todo:
   * C0d3.com - Vision
 * Stats
   * How many users turn around to review other Challenges? 
+
+### Potential features:
+* Survey for TownHall.
+* Feedback after ever lesson -> feedback for the reviewers.
+  * Feedback from everyone.
+
+## July 27 - [Lynne Jolitz](https://en.wikipedia.org/wiki/Lynne_Jolitz)
+* Goal - Admin page, Stars
 
 ## July 20 - [Toru Iwatani](https://en.wikipedia.org/wiki/Toru_Iwatani)
 * 6 PRs
