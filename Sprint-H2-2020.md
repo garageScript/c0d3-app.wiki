@@ -27,7 +27,7 @@ Todo:
 
 |js0|js1|js2|js3|js4|js5|js6|
 |--|-|-|-|-|-|-|
-|5|1|2|0|4|0|1|
+|5|1|2|0|4|0|0|
 
 ## July 13 - [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
 * 6 PRs
