@@ -19,7 +19,11 @@ Todo:
   * How many users turn around to review other Challenges? 
 
 ## July 20 - [Toru Iwatani](https://en.wikipedia.org/wiki/Toru_Iwatani)
-* Admin Page
+* 6 PRs
+  * Good progress on Admin Page: Middleware, GraphQL
+  * Refactor resolvers to use user middleware.
+  * Improvement - Student submissions now has title!
+  * Testing - Match snapshots.
 
 ## July 13 - [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
 * 6 PRs
