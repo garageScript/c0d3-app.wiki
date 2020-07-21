@@ -18,16 +18,16 @@ Todo:
 * Stats
   * How many users turn around to review other Challenges? 
 
-|js0|js1|js2|js3|js4|js5|js6|
-|--|-|-|-|-|-|-|
-|5|1|2|0|4|0|1|
-
 ## July 20 - [Toru Iwatani](https://en.wikipedia.org/wiki/Toru_Iwatani)
 * 6 PRs
   * Good progress on Admin Page: Middleware, GraphQL
   * Refactor resolvers to use user middleware.
   * Improvement - Student submissions now has title!
   * Testing - Match snapshots.
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|5|1|2|0|4|0|1|
 
 ## July 13 - [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
 * 6 PRs
