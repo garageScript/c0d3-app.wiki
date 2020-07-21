@@ -18,6 +18,10 @@ Todo:
 * Stats
   * How many users turn around to review other Challenges? 
 
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|5|1|2|0|4|0|1|
+
 ## July 20 - [Toru Iwatani](https://en.wikipedia.org/wiki/Toru_Iwatani)
 * 6 PRs
   * Good progress on Admin Page: Middleware, GraphQL
@@ -32,7 +36,7 @@ Todo:
 
 |js0|js1|js2|js3|js4|js5|js6|
 |--|-|-|-|-|-|-|
-|3|1|2|2|2|0|2|
+|3|1|2|2|1|0|1|
 
 ## July 6 - [Bill Gates](https://en.wikipedia.org/wiki/Bill_Gates)
 Last week We merged in 4 PRs! Here are some new changes that got deployed:
