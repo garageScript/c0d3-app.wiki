@@ -1,5 +1,5 @@
 # Design Docs
-Design documentation.
+Design documentation. Need to figure out why you need one? [Read about Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/)
 
 # Admin
 Admin page for setting user permissions, managing the platform
