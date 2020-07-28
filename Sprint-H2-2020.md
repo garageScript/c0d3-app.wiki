@@ -21,8 +21,14 @@ Todo:
 * Feedback after ever lesson -> feedback for the reviewers.
   * Feedback from everyone.
 
+## August 3 - [Anthony Khoa](https://www.c0d3.com/profile/noob)
+* Goal Admin Page / Stars
+
 ## July 27 - [Lynne Jolitz](https://en.wikipedia.org/wiki/Lynne_Jolitz)
-* Goal - Admin page, Stars
+* 5 PRs
+  * New Dropdown Menu Component
+  * Ability to set initial value and placeholder for MDInput Component
+  * GraphQL Admin resolvers
 
 ## July 20 - [Toru Iwatani](https://en.wikipedia.org/wiki/Toru_Iwatani)
 * 6 PRs
