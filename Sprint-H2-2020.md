@@ -30,6 +30,10 @@ Todo:
   * Ability to set initial value and placeholder for MDInput Component
   * GraphQL Admin resolvers
 
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|1|3|0|2|2|1|0|
+
 ## July 20 - [Toru Iwatani](https://en.wikipedia.org/wiki/Toru_Iwatani)
 * 6 PRs
   * Good progress on Admin Page: Middleware, GraphQL
@@ -39,7 +43,7 @@ Todo:
 
 |js0|js1|js2|js3|js4|js5|js6|
 |--|-|-|-|-|-|-|
-|5|1|2|0|4|0|0|
+|6|2|3|0|3|0|0|
 
 ## July 13 - [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper)
 * 6 PRs
