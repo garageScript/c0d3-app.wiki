@@ -19,25 +19,36 @@ Lesson Completion - Upon user completion, a Modal should show up. User selects a
   * Get Users Who completed a lesson - given a lesson id, return a list of usernames, name, and id of users who have completed the lesson.
   * UI Components
     * Modal, User Card (reuse profile card or create own), User Search component.
+    * Filter out self.
+    * After giving star confirmation
+* Give Star GraphQL Mutation - give star to user for a particular lesson.
+  * Make sure to update mattermost chat to update chatroom.
 
 After sending a Star, users should see the comment they've written and an option to change it (no UI mockups, best effort)
 
 ![Screen Shot 2020-07-30 at 10 42 24 AM](https://user-images.githubusercontent.com/686933/88955933-7c6e2a80-d251-11ea-94a4-e68ccb156bbe.png)
+
+* Todo
+  * student - app query would need to include stars given to others (to be displayed on lesson page)
 
 ### Mentor
 When someone receives a star, the chatroom will be updated that someone has received a star.
 
 Mentor's profile page should show a list of all the stars received. 
 
+**Ignore the bravo section**
 ![Screen Shot 2020-07-30 at 10 40 29 AM](https://user-images.githubusercontent.com/686933/88955729-2b5e3680-d251-11ea-8b21-fe4b51376d64.png)
+
+* Todo
+  * Update GraphQL for APP query to send back stars for each lesson.
+  * (UI) Display number of stars to next to each lessonid, and total stars.
+  * User profile query would need to include stars received for the user
 
 ## Steps
 A list of todo action items. 
 * Setup the correct relationships for Stars in the database -> ```dbload.ts```
-  * Star table should have `to`, `from`, `fromusername`, `comment`, `lessonId` columns.
+  * Star table should have `to`, `from`, `comment`, `lessonId` columns.
 * Setup Graphql resolvers/mutations that we would need:
-  * mentor - user profile query would need to include stars received for the user
-  * student - app query would need to include stars given to others (to be displayed on lesson page)
   * getStars - new Mututation to create a stars column in the database.
     * this mutation would need to update mattermost channel
 * UI/UX for Stars feature.
