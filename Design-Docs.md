@@ -14,6 +14,12 @@ Lesson Completion - Upon user completion, a Modal should show up. User selects a
 
 ![Screen Shot 2020-07-30 at 10 36 52 AM](https://user-images.githubusercontent.com/686933/88955380-b0951b80-d250-11ea-8c0e-1561d2097b51.png)
 
+* Todo
+  * User Search GraphQL - takes in 2+ characters, returns a list of users that matches the username / name
+  * Get Users Who completed a lesson - given a lesson id, return a list of usernames, name, and id of users who have completed the lesson.
+  * UI Components
+    * Modal, User Card (reuse profile card or create own), User Search component.
+
 After sending a Star, users should see the comment they've written and an option to change it (no UI mockups, best effort)
 
 ![Screen Shot 2020-07-30 at 10 42 24 AM](https://user-images.githubusercontent.com/686933/88955933-7c6e2a80-d251-11ea-94a4-e68ccb156bbe.png)
