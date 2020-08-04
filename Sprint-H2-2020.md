@@ -21,8 +21,13 @@ Todo:
 * Feedback after ever lesson -> feedback for the reviewers.
   * Feedback from everyone.
 
+## August 10 - [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace)
+*  Goal - Users and Alerts Page & Stars
+
 ## August 3 - [Anthony Khoa](https://www.c0d3.com/profile/noob)
-* Goal Admin Page / Stars
+* ~~Goal: Admin Page~~
+* Merged in 4 PRS
+  * Admin page: lesson & challenge creation and edit.
 
 ## July 27 - [Lynne Jolitz](https://en.wikipedia.org/wiki/Lynne_Jolitz)
 * 5 PRs
