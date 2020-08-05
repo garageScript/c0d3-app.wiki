@@ -29,6 +29,35 @@ Todo:
 * Merged in 4 PRS
   * Admin page: lesson & challenge creation and edit.
 
+@here Last Monday we completed our sprint for c0d3.com. 
+
+One of our engineers is starting a full time role as a full stack software engineer at [Bitmex](https://www.bitmex.com/). Congrats @ie6 !
+
+----
+
+Last week We merged in 4 PRs and made some nice progress on Admin Page! 
+
+If you are made an admin, you will now see the admin dropdown:
+![admin dropdown](https://user-images.githubusercontent.com/45890848/88451681-715c6a00-ce0d-11ea-9b89-19c336628d02.png)
+
+Our admin tool now allows engineering team to make changes to the content as feedback comes in, so please remember to send feedback / feelings to us when you have it. 
+
+### Lesson Completion Stats
+
+**Last Sprint July 27 - Aug 4, 2020 (12:00am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|3|1|2|1|1|1|0|
+
+This sprint's contributor was just me.
+
+----
+
+Welcome this week's 8 new students, welcome! @zerias, @coolx28, @junkentriben, @rsi, @pragnya, @squeezannah, @kk, @hal9e3, @deletethisn0001, @fufufufufufufufufufufu, @eeeeemmmaaaailllllllllllllyyooooo 
+
+(I suspect the last 3 users were fake users, please correct me if I'm wrong)
+
 ## July 27 - [Lynne Jolitz](https://en.wikipedia.org/wiki/Lynne_Jolitz)
 * 5 PRs
   * New Dropdown Menu Component
