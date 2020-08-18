@@ -21,9 +21,12 @@ Todo:
 * Feedback after ever lesson -> feedback for the reviewers.
   * Feedback from everyone.
 
-## August 17 - [Yukihiro Matsumoto](https://en.wikipedia.org/wiki/Yukihiro_Matsumoto)
+## August 24 - [Carey Nachenberg](http://careynachenberg.weebly.com/)
 * Goal - Alerts Page & Stars, then use alerts pages promote feedback.
   * Number of feedbacks? Sahil (15), Anthony (42), Herman(10), Alexis(20), Song(3)
+
+## August 17 - [Yukihiro Matsumoto](https://en.wikipedia.org/wiki/Yukihiro_Matsumoto)
+* 1PR - Dependabot
 
 ## August 10 - [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace)
 * Merged in 5 PRs
