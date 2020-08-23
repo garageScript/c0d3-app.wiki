@@ -6,7 +6,8 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 * ~~[Install Postgres on new machine](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-18-04)~~
   * ~~Create new user (`CREATE USER john WITH PASSWORD '0aoAOUE';` )~~
   * ~~Create database (`createdb c0d3_testing`)~~
-* Postgres should allow remote connections
+* ~~[Postgres should allow remote connections](https://blog.bigbinary.com/2016/01/23/configure-postgresql-to-allow-remote-connection.html): Modify file in `/etc/postgresql/12/main/postgresql.conf`.~~
+* ~~Restart Postgres: `service postgresql restart`~~
 * ~~Postgres DB Dump c0d3 data (in old machine) - `psql c0d3_testing < aug23-2020-c0d3_prod.sql -U c0d3_admin --password;`~~
 * ~~Xfer dump to new machine: `scp aug23-2020-c0d3_prod.sql postgres@new-ip:~/`~~
 * ~~Postgres DB Import c0d3 db into new machine - `pg_dump c0d3_prod > ~/aug23-2020-c0d3_prod.sql`~~
