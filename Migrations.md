@@ -1,8 +1,13 @@
 # 8/23/2020 - Localhost to Digital Ocean
 Due to house move, we need to migrate everything that is hosted locally to remote hosting. All of the big items will have to be moved.
 
-## Chat.c0d3.com
+## c0d3.com
 * ~~Acquire a new DO server.~~
+* Install Postgres on new machine
+* DB Dump old postgres
+* DB input into new machine
+
+## chat.c0d3.com
 * Install myProxy and make sure it works
 * Install postgres
 * Old Computer
