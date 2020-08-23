@@ -3,7 +3,8 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 
 ## c0d3.com
 * ~~Acquire a new DO server.~~
-* Install Postgres on new machine
+* ~~Install Postgres on new machine~~
+* Postgres should allow remote connections
 * Postgres DB Dump c0d3 data (in old machine)
 * Postgres DB Import c0d3 db into new machine
 * PR to switch databases
