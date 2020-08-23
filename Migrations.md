@@ -4,8 +4,9 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 ## c0d3.com
 * ~~Acquire a new DO server.~~
 * Install Postgres on new machine
-* DB Dump old postgres
-* DB input into new machine
+* Postgres DB Dump c0d3 data (in old machine)
+* Postgres DB Import c0d3 db into new machine
+* PR to switch databases
 
 ## chat.c0d3.com
 * Install myProxy and make sure it works
