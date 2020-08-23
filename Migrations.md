@@ -2,7 +2,7 @@
 Due to house move, we need to migrate everything that is hosted locally to remote hosting. All of the big items will have to be moved.
 
 ## Chat.c0d3.com
-* Acquire a new DO server.
+* ~~Acquire a new DO server.~~
 * Install myProxy and make sure it works
 * Install postgres
 * Old Computer
