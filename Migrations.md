@@ -15,6 +15,9 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 * ~~Testing - create new account on new c0d3.com and the old c0d3.com website did not reflect the new account, proving that the new c0d3.com is using the new database~~
 
 ## chat.c0d3.com
+* DB Dump of mattermost chat server (old)
+* DB Populate mattermost chat data
+* File Dump of mattermost chat files
 * Install myProxy and make sure it works
 * Install postgres
 * Old Computer
