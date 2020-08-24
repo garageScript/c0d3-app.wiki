@@ -11,8 +11,7 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 * ~~Postgres DB Dump c0d3 data (in old machine) - `pg_dump c0d3_prod > ~/aug23-2020-c0d3_prod.sql`~~
 * ~~Xfer dump to new machine: `scp aug23-2020-c0d3_prod.sql postgres@new-ip:~/`~~
 * ~~Postgres DB Import c0d3 db into new machine - `psql c0d3_testing < aug23-2020-c0d3_prod.sql -U c0d3_admin --password`~~
-* PR to switch databases
-* Change credentials in production
+* ~~[switch databases on vercel](https://vercel.com/)~~
 
 ## chat.c0d3.com
 * Install myProxy and make sure it works
