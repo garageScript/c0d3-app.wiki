@@ -26,3 +26,7 @@ Due to house move, we need to migrate everything that is hosted locally to remot
   * Setup chat2.c0d3.com with mattermost
     * make sure chat2.c0d3.com works
   * Point DNS chat.c0d3.com to new server
+
+# Helpful commands
+## Postgres
+* Change user password `ALTER USER user_name WITH PASSWORD 'new_password';`
