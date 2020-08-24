@@ -30,3 +30,4 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 # Helpful commands
 ## Postgres
 * Change user password `ALTER USER user_name WITH PASSWORD 'new_password';`
+* Create database `CREATE DATABASE dbname OWNER rolename;`
