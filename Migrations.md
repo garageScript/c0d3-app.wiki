@@ -20,6 +20,8 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 * ~~[Install Mattermost (new server)](https://docs.mattermost.com/install/install-ubuntu-1804.html#installing-mattermost-server)~~
 * ~~DB Populate mattermost chat postgres to new db~~
 * ~~Setup loadbalancer myProxy (old computer) to point to new server~~
+* Make sure old and new configurations matches
+* Make sure access tokens (for chatroom updates) work
 
 # Helpful commands
 ## Postgres
