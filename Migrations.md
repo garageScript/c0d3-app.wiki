@@ -8,9 +8,9 @@ Due to house move, we need to migrate everything that is hosted locally to remot
   * ~~Create database (`createdb c0d3_testing`)~~
 * ~~[Postgres should allow remote connections](https://dba.stackexchange.com/questions/83984/connect-to-postgresql-server-fatal-no-pg-hba-conf-entry-for-host): Modify file in `/etc/postgresql/12/main/postgresql.conf`.~~
 * ~~Restart Postgres: `service postgresql restart`~~
-* ~~Postgres DB Dump c0d3 data (in old machine) - `psql c0d3_testing < aug23-2020-c0d3_prod.sql -U c0d3_admin --password;`~~
+* ~~Postgres DB Dump c0d3 data (in old machine) - `pg_dump c0d3_prod > ~/aug23-2020-c0d3_prod.sql`~~
 * ~~Xfer dump to new machine: `scp aug23-2020-c0d3_prod.sql postgres@new-ip:~/`~~
-* ~~Postgres DB Import c0d3 db into new machine - `pg_dump c0d3_prod > ~/aug23-2020-c0d3_prod.sql`~~
+* ~~Postgres DB Import c0d3 db into new machine - `psql c0d3_testing < aug23-2020-c0d3_prod.sql -U c0d3_admin --password`~~
 * PR to switch databases
 * Change credentials in production
 
