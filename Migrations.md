@@ -12,6 +12,7 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 * ~~Xfer dump to new machine: `scp aug23-2020-c0d3_prod.sql postgres@new-ip:~/`~~
 * ~~Postgres DB Import c0d3 db into new machine - `psql c0d3_testing < aug23-2020-c0d3_prod.sql -U c0d3_admin --password`~~
 * ~~[switch databases on vercel](https://vercel.com/)~~
+* ~~Testing - create new account on new c0d3.com and the old c0d3.com website did not reflect the new account, proving that the new c0d3.com is using the new database~~
 
 ## chat.c0d3.com
 * Install myProxy and make sure it works
