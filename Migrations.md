@@ -16,17 +16,10 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 
 ## chat.c0d3.com
 * ~~[Upgrade Mattermost (old server)](https://docs.mattermost.com/administration/upgrade.html)~~
-* DB Dump of mattermost chat server (old)
-* DB Populate mattermost chat data
-* File Dump of mattermost chat files
-* Install myProxy and make sure it works
-* Install postgres
-* New Server
-  * DB input of dump
-  * Install mattermost
-  * Setup chat2.c0d3.com with mattermost
-    * make sure chat2.c0d3.com works
-  * Point DNS chat.c0d3.com to new server
+* ~~DB Dump of mattermost chat server~~
+* ~~[Install Mattermost (new server)](https://docs.mattermost.com/install/install-ubuntu-1804.html#installing-mattermost-server)~~
+* ~~DB Populate mattermost chat postgres to new db~~
+* ~~Setup loadbalancer myProxy (old computer) to point to new server~~
 
 # Helpful commands
 ## Postgres
