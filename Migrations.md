@@ -12,6 +12,7 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 * ~~Xfer dump to new machine: `scp aug23-2020-c0d3_prod.sql postgres@new-ip:~/`~~
 * ~~Postgres DB Import c0d3 db into new machine - `pg_dump c0d3_prod > ~/aug23-2020-c0d3_prod.sql`~~
 * PR to switch databases
+* Change credentials in production
 
 ## chat.c0d3.com
 * Install myProxy and make sure it works
