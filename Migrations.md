@@ -15,7 +15,7 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 * ~~Testing - create new account on new c0d3.com and the old c0d3.com website did not reflect the new account, proving that the new c0d3.com is using the new database~~
 
 ## chat.c0d3.com
-* Upgrade Mattermost (old server)
+* ~~[Upgrade Mattermost (old server)](https://docs.mattermost.com/administration/upgrade.html)~~
 * DB Dump of mattermost chat server (old)
 * DB Populate mattermost chat data
 * File Dump of mattermost chat files
