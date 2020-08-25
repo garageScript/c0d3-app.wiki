@@ -21,9 +21,13 @@ Todo:
 * Feedback after ever lesson -> feedback for the reviewers.
   * Feedback from everyone.
 
-## August 24 - [Carey Nachenberg](http://careynachenberg.weebly.com/)
+## August 31 - [Martin Odersky](https://en.wikipedia.org/wiki/Martin_Odersky)
 * Goal - Alerts Page & Stars, then use alerts pages promote feedback.
   * Number of feedbacks? Sahil (15), Anthony (42), Herman(10), Alexis(20), Song(3)
+
+## August 24 - [Carey Nachenberg](http://careynachenberg.weebly.com/)
+* [Migrate to Digital Ocean](https://github.com/garageScript/c0d3-app/wiki/Migrations#8232020---localhost-to-digital-ocean)
+* 1PR - User Search
 
 ## August 17 - [Yukihiro Matsumoto](https://en.wikipedia.org/wiki/Yukihiro_Matsumoto)
 * 1PR - Dependabot
