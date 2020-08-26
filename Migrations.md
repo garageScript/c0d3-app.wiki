@@ -25,9 +25,9 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 * ~~Make sure access tokens (for chatroom updates) work~~
 
 ## Other apps
-* Install [myProxy](https://github.com/garageScript/myProxy/) into new server.
-* DNS mapping to new server
-* Migrate existing apps to new server
+* ~~Install [myProxy](https://github.com/garageScript/myProxy/) into new server.~~
+* ~~DNS mapping to new server~~
+* ~~Migrate existing apps to new server~~
 
 # Helpful commands
 ## Postgres
