@@ -3,7 +3,7 @@ Due to house move, we need to migrate everything that is hosted locally to remot
 
 ## c0d3.com
 * ~~Acquire a new DO server.~~
-* ~~[Install Postgres on new machine](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-18-04)~~
+* ~~[Install Postgres on new machine](https://phoenixnap.com/kb/how-to-install-postgresql-on-ubuntu)~~
   * ~~Create new user (`CREATE USER john WITH PASSWORD '0aoAOUE';` )~~
   * ~~Create database (`createdb c0d3_testing`)~~
 * ~~[Postgres should allow remote connections](https://dba.stackexchange.com/questions/83984/connect-to-postgresql-server-fatal-no-pg-hba-conf-entry-for-host): Modify file in `/etc/postgresql/12/main/postgresql.conf`.~~
