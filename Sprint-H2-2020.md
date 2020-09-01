@@ -36,6 +36,45 @@ Todo:
 ## August 17 - [Yukihiro Matsumoto](https://en.wikipedia.org/wiki/Yukihiro_Matsumoto)
 * 1PR - Dependabot
 
+Release notes:
+
+@here Last Monday we completed our sprint for c0d3.com. (This will be combined update for the past 2 sprints).
+
+----
+
+Last 2 weeks We merged in 6 PRs and made some nice progress on Admin Page! 
+
+If you have stars, you will be able to see stars on your profile page next to your lesson! [For example, here is @ie6 's profile page](https://www.c0d3.com/profile/ie6)
+
+If you have been actively giving feedback, we now have a nice UI to quickly give you admin access so you can modify c0d3 content! 
+![admin users](https://user-images.githubusercontent.com/45890848/89752029-76651e80-da87-11ea-9943-16ce972562bb.png)
+
+### Lesson Completion Stats
+
+**Last Last Sprint Aug 4 - Aug 11, 2020 (12:00am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|1|1|1|2|0|2|0|
+
+**Last Last Sprint Aug 11 - Aug 18, 2020 (12:00am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|0|0|2|0|1|2|2|
+
+*note, the 2 students who completed js6 cheated so we don't have any new additions to our engineering team.*
+
+
+This sprint's contributor was me and @s1kalra 
+
+----
+
+Welcome to our 33 new students who joined in [sprint Ada Lovelace](https://github.com/garageScript/c0d3-app/wiki/Sprint-H2-2020#august-10---ada-lovelace) and [sprint Yukihiro Matsumoto Students](https://github.com/garageScript/c0d3-app/wiki/Sprint-H2-2020#august-10---ada-lovelace) : @kalyan, @jperenia, @janybattung, @loonmaster0611, @indysaab, @deleeelelelleleeleleleletleeleleleleeeeeme, @skantipudi, @kalyan, @kalyan, @kalyan, @kalyan, @nachalaksh, @pranay_narsipuram, @spookyspooky, @natti, @spooks, @20strategy, @anggaerlangga25, @cnezin, @ccnezin, @thinkmassive, @pizza, @mksybr, @rfvisuals, @av0cad0, @camcil, @kedia, @angs0, @codemunch, @amp, @nrcopela, @didah, @lo2y, @minato, @web00, @tintin123, @saadbassi, @367139e231, @trilobyte, @dandellion_188, @karpierz
+
+----
+If anyone has feedback about c0d3.com, ideas, questions, concerns, you can send us an feedback with our new feedback page: https://feedback.c0d3.com/
+
 ## August 10 - [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace)
 * Merged in 5 PRs
   * Stars on Profile Page
