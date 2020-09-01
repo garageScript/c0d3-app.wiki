@@ -22,11 +22,11 @@ Todo:
   * Feedback from everyone.
 
 ## Sept 7 - [DJ Patil](https://en.wikipedia.org/wiki/DJ_Patil)
-* New Engineer! [Guilherme](https://www.c0d3.com/profile/ggwadera)
 * Goal - Alerts Page & Stars, then use alerts pages promote feedback.
   * Number of feedbacks? Sahil (15), Anthony (42), Herman(10), Alexis(20), Song(3)
 
 ## August 31 - [Martin Odersky](https://en.wikipedia.org/wiki/Martin_Odersky)
+* New Engineer! [Guilherme](https://www.c0d3.com/profile/ggwadera)
 * No PRs
 
 ## August 24 - [Carey Nachenberg](http://careynachenberg.weebly.com/)
