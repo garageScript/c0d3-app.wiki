@@ -21,9 +21,13 @@ Todo:
 * Feedback after ever lesson -> feedback for the reviewers.
   * Feedback from everyone.
 
-## Sept 7 - [DJ Patil](https://en.wikipedia.org/wiki/DJ_Patil)
+## Sept 14 - [Dennis Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie)
 * Goal - Alerts Page & Stars, then use alerts pages promote feedback.
-  * Number of feedbacks? Sahil (15), Anthony (42), Herman(10), Alexis(20), Song(3)
+  * Number of feedbacks? Sahil (15), Anthony (42), Herman(10), Alexis(20), Song(3), Rahul(16), Cijin(22), Guillherme(18). 
+
+## Sept 7 - [DJ Patil](https://en.wikipedia.org/wiki/DJ_Patil)
+* 1 PR - Fixes www.c0d3.com/api/lessons
+* Design Docs
 
 ## August 31 - [Martin Odersky](https://en.wikipedia.org/wiki/Martin_Odersky)
 * New Engineer! [Guilherme](https://www.c0d3.com/profile/ggwadera)
