@@ -38,6 +38,43 @@ Todo:
 * New Engineer! [Guilherme](https://www.c0d3.com/profile/ggwadera)
 * No PRs
 
+@here Yesterday we completed our sprint for c0d3.com. (This will be combined update for the past 2 sprints).
+
+Big news! @ggwadera ( [profile](https://www.c0d3.com/profile/ggwadera) ) is joining our engineering team! He finished the curriculum and immediately [sent up a sweet PR](https://github.com/garageScript/myProxy/pull/374) to fix the security issues around freedomains.dev. If there is one engineer who could bring back freedomains.dev, it is @ggwadera 
+
+----
+
+Last 2 weeks We merged in 1 PRs and moved c0d3.com to the cloud! If you noticed that your chat's profile picture disappeared, its because we moved to the cloud and lost all the picture files. Our database also moved into the cloud. Woohoo!
+
+### Lesson Completion Stats
+
+**This Sprint Aug 25 - Sept 1, 2020 (12:00am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|0|2|1|0|0|0|1|
+
+**The person that completed js6 was @ggwadera** 
+
+**Last Sprint Aug 18 - Aug 25, 2020 (12:00am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|5|3|2|1|1|0|0|
+
+This sprint's contributor was just me!
+
+----
+
+Welcome to our 14 new students who joined in this sprint! @c0d3, @vkyw2, @coyin70518, @veleita, @oiclid, @joko208, @longorjames, @yinkakun, @peggles, @howard2346, @devaka, @rupgala, @jlemien, @iwatobes
+
+Welcome to our 9 new students who joined in [sprint Nachenberg](https://github.com/garageScript/c0d3-app/wiki/Sprint-H2-2020#august-24---carey-nachenberg): @zetm, @jeremyboom8, @izzyg37, @izzyg, @josgreenwell, @manila, @amazinganthony, @fenwu, @dl302
+
+----
+If anyone has feedback about c0d3.com, ideas, questions, concerns, you can send us an feedback with our new feedback page: https://feedback.c0d3.com/
+
+Read previous updates: https://github.com/garageScript/c0d3-app/wiki/Sprint-H2-2020
+
 ## August 24 - [Carey Nachenberg](http://careynachenberg.weebly.com/)
 * [Migrate to Digital Ocean](https://github.com/garageScript/c0d3-app/wiki/Migrations#8232020---localhost-to-digital-ocean)
 * 1PR - User Search
