@@ -2,6 +2,8 @@ Welcome to the c0d3.com wiki! Please refer the side bar to jump to direct wiki p
 
 Main site: https://www.c0d3.com
 
+New to the engineering team? [Onboarding Doc](https://github.com/garageScript/c0d3-app/wiki/Onboarding)
+
 # Contributors for new opportunities
 * [Herman Wong](https://hermanwong.tech)
   * [LinkedIn](https://www.linkedin.com/in/hw335/)
