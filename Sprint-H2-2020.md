@@ -33,6 +33,49 @@ Todo:
 ## Sept 14 - [Dennis Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie) * Hosted By Casual Colton
 * 1 PR - Refactor error handling
 
+@here I am Casual Colton, last Monday I led the completion of our sprint for c0d3.com. (This will be a combined update for the past 2 sprints). [Dennis Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie) created the C programming language. 
+
+### Announcements!
+
+* @cijin ( [profile](https://www.c0d3.com/profile/cijin) ) is joining our engineering team! He finished the curriculum. Congratulations!
+* @ggwadera brought back [Freedomains.dev](https://freedomains.dev)! Deploy your apps for free and post feedback/questions on ~freedomainsdev channel.
+* @h0i3, @greenc Have a prototype working for [learndatabases.dev](https://learndatabases.dev/) - PostgreSQL tutorial is live and working. If you want to learn about Postgres, feel free to do the tutorial and leave feedback at ~learndatabases.dev
+
+----
+
+Last 2 weeks We merged in 2 PRs. One fixes a JS3 bug (lessons API) and a refactoring PR. 
+
+### Lesson Completion Stats
+
+**This Sprint Sept 8 - Sept 15, 2020 (12:00am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|0|1|3|1|0|2|1|
+
+**The person that completed js6 was @ggwadera** 
+
+**Last Sprint Sept 1 - Sept 8, 2020 (12:00am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|2|1|1|0|0|0|0|
+
+This sprint's contributor was just @noob!
+
+----
+
+Welcome to our 13 new students who joined in this sprint! @neacsuvalentin13, @sherylbee, @psha85, @salc, @billi1, @ljpjean, @nanangqq, @manmoth, @rahmonali, @userpyvs, @simplesoul, @ilovebears, @itraaqeel
+
+Welcome to our 16 new students who joined in [sprint DJ Patil](https://github.com/garageScript/c0d3-app/wiki/Sprint-H2-2020#sept-7---dj-patil): @meybria, @py_buster, @lucas, @rp, @make209, @richardverzosa, @stainlessdroid, @hnhung123, @starliner, @klasur, @hxllxxgrxm, @meyer197, @seigey, @jerniceduncan, @mariamihab, @ming_gram
+
+----
+If anyone has feedback about c0d3.com, ideas, questions, concerns, you can send us feedback with our new feedback page: https://feedback.c0d3.com/
+
+Read previous updates: https://github.com/garageScript/c0d3-app/wiki/Sprint-H2-2020
+
+This sprint's lead is going to be back to @noob!
+
 ## Sept 7 - [DJ Patil](https://en.wikipedia.org/wiki/DJ_Patil)
 * 1 PR - Fixes www.c0d3.com/api/lessons
 * Design Docs
