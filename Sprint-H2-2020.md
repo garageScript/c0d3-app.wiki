@@ -21,11 +21,14 @@ Todo:
 * Feedback after ever lesson -> feedback for the reviewers.
   * Feedback from everyone.
 
-## Sept 21 - [Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman) * Hosted By TBD Anthony
+## Sept 28 - [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) * Hosted By TBD Cijin
 * Goals -
   * Alerts Page, then use alerts pages promote feedback - Anthony
   * Stars Page / Refactor - Cijin
 * Number of feedbacks? Sahil (15), Anthony (42), Herman(10), Alexis(20), Song(3), Rahul(16), Cijin(22), Guillherme(18), Colton (15)
+
+## Sept 21 - [Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman) * Hosted By Addicted Anthony
+* 1 PR - Refactoring of lessons API files
 
 ## Sept 14 - [Dennis Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie) * Hosted By Casual Colton
 * 1 PR - Refactor error handling
