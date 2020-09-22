@@ -30,6 +30,40 @@ Todo:
 ## Sept 21 - [Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman) * Hosted By Addicted Anthony
 * 1 PR - Refactoring of lessons API files
 
+
+@here Hi guys I am Addicted Anthony. Yesterday, I led the completion of our sprint for c0d3.com. [Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman) created the GNU. When you type `ls` or commands like that into the terminal, it works because of him.
+
+### Announcements!
+
+* @h0i3, @greenc and I launched https://learndatabases.dev on [HACKER NEWS!](https://news.ycombinator.com/shownew)! If you have an account, please help us with an upvote (look for learndatabases)
+* @uliss ( [profile](https://www.c0d3.com/profile/uliss) ) is joining our engineering team! He finished the curriculum yesterday. Congratulations!
+* @coltonje95 is leaving our engineering team, he found a new opportunity at PayPal as a software engineer and started working there yesterday. Congratulations!
+
+----
+
+Last sprint We merged in 1 PRs. It just cleans up the code so @uliss has an easier time getting started.
+
+### Lesson Completion Stats
+
+**This Sprint Sept 15 - Sept 22, 2020 (12:00am PST)**
+
+|js0|js1|js2|js3|js4|js5|js6|
+|--|-|-|-|-|-|-|
+|0|0|0|1|0|1|1|
+
+**The person that completed js6 was @uliss** 
+
+----
+
+Welcome to our 20 new students who joined in this sprint! @bytex07, @sloopnoob, @egber27, @mxguti, @krevedko, @aslhnaltn, @dummy, @redbaronram024, @jinho6225, @infinichan, @dinesh19feb, @alineayumi, @krava_vlad, @kvn, @mdleonidas, @rezeddin, @anario, @reezeddi, @us, @bilge
+
+----
+If anyone has feedback about c0d3.com, ideas, questions, concerns, you can send us feedback with our new feedback page: https://feedback.c0d3.com/
+
+Read previous updates: https://github.com/garageScript/c0d3-app/wiki/Sprint-H2-2020
+
+This sprint's lead is going to be @cijin 
+
 ## Sept 14 - [Dennis Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie) * Hosted By Casual Colton
 * 1 PR - Refactor error handling
 
