@@ -21,7 +21,18 @@ Todo:
 * Feedback after ever lesson -> feedback for the reviewers.
   * Feedback from everyone.
 
-## Sept 28 - [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) * Hosted By TBD Cijin
+## Oct 5 - [Paul Vixie](https://en.wikipedia.org/wiki/Paul_Vixie) * Hosted By TBD Cijin
+* Goals -
+  * Alerts Page, then use alerts pages promote feedback - Anthony
+  * Stars Page / Refactor - Cijin
+* Number of feedbacks? Sahil (15), Anthony (42), Herman(10), Alexis(20), Song(3), Rahul(16), Cijin(22), Guillherme(18), Colton (15)
+
+## Sept 28 - [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) * Hosted By Hyper Herman
+* 6 PRs Merged
+  * Added contribution Readme
+  * Backend work for Alerts
+  * Update Card component to allow color for title
+  * Bug Fix 
 * Goals -
   * Alerts Page, then use alerts pages promote feedback - Anthony
   * Stars Page / Refactor - Cijin
