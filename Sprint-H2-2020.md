@@ -39,6 +39,7 @@ Todo:
   * Backend work for Alerts
   * Update Card component to allow color for title
   * Bug Fix 
+* Add Contributors Section to readme.
 * Goals -
   * Alerts Page, then use alerts pages promote feedback - Anthony
   * Stars Page / Refactor - Cijin
