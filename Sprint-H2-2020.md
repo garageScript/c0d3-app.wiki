@@ -21,11 +21,17 @@ Todo:
 * Feedback after ever lesson -> feedback for the reviewers.
   * Feedback from everyone.
 
-## Oct 5 - [Paul Vixie](https://en.wikipedia.org/wiki/Paul_Vixie) * Hosted By TBD Cijin
+## Oct 12 - [Herman Wong](https://www.c0d3.com/profile/hwong0305)
 * Goals -
-  * Alerts Page, then use alerts pages promote feedback - Anthony
   * Stars Page / Refactor - Cijin
+
 * Number of feedbacks? Sahil (15), Anthony (42), Herman(10), Alexis(20), Song(3), Rahul(16), Cijin(22), Guillherme(18), Colton (15)
+
+## Oct 5 - [Paul Vixie](https://en.wikipedia.org/wiki/Paul_Vixie) * Hosted By Sensational Sernie
+* 3 PRs Merged
+  * Alerts page done! Only tests are left.
+  * Brought back our [feedback page](https://feedback.c0d3.com)
+  * CI now detects lint changes!
 
 ## Sept 28 - [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) * Hosted By Hyper Herman
 * 6 PRs Merged
