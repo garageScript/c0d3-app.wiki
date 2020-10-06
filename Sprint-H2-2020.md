@@ -21,7 +21,7 @@ Todo:
 * Feedback after ever lesson -> feedback for the reviewers.
   * Feedback from everyone.
 
-## Oct 12 - [Herman Wong](https://www.c0d3.com/profile/hwong0305)
+## Oct 12 - [Herman Wong](https://www.c0d3.com/profile/hwong0305) * TBD Hosted By Guilherme
 * Goals -
   * Stars Page / Refactor - Cijin
 
