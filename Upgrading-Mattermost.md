@@ -54,3 +54,9 @@ cp -an /tmp/mattermost-upgrade/. /opt/mattermost/
 ```sh
 setcap cap_net_bind_service=+ep /opt/mattermost/bin/mattermost
 ```
+
+7. Start the service back again to run the server.
+
+```sh
+systemctl start mattermost
+```
