@@ -5,7 +5,8 @@ Most of the instructions here are from the [Mattermost upgrading guide](https://
 1. SSH into the server and switch to the `root` user. If you don't have access, ask for help in the engineering channel.
 
 ```sh
-ssh user@chat.c0d3.com
+# Replace <user> with your username
+ssh <user>@chat.c0d3.com
 sudo su
 ```
 
