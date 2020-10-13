@@ -21,9 +21,20 @@ Todo:
 * Feedback after ever lesson -> feedback for the reviewers.
   * Feedback from everyone.
 
-## Oct 12 - [Herman Wong](https://www.c0d3.com/profile/hwong0305) * TBD Hosted By Guilherme
+## Oct 19 - [Kwame Yamgnane](https://en.wikipedia.org/wiki/42_(school)) * TBD Hosted By Guilherme
 * Goals -
-  * Stars Page / Refactor - Cijin
+  * Stars Page - Cijin
+  * Hacktoberfest
+
+
+## Oct 12 - [Herman Wong](https://www.c0d3.com/profile/hwong0305) * Hosted By CSS Cijin
+* Goals -
+  * Stars Page - Cijin
+
+* Done:
+  * Updated Mattermost v5.27.0 - Guilherme
+  * Set up 5 PR's to PayPal Hacktoberfest
+  * PR merged - `getLessonMentors` for Give Star Feature - Cijin
 
 * Number of feedbacks? Sahil (15), Anthony (42), Herman(10), Alexis(20), Song(3), Rahul(16), Cijin(22), Guillherme(18), Colton (15)
 
