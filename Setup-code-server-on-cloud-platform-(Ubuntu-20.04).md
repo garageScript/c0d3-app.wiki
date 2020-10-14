@@ -23,7 +23,7 @@ Nginx HTTP (v6)            ALLOW       Anywhere (v6)
 ```
 
 
-## Step 1: Installing code-server [Detailed Explanation Here](https://www.digitalocean.com/community/tutorials/how-to-set-up-the-code-server-cloud-ide-platform-on-ubuntu-20-04)
+## Step 1: Installing code-server :fast_forward: [Detailed Explanation Here](https://www.digitalocean.com/community/tutorials/how-to-set-up-the-code-server-cloud-ide-platform-on-ubuntu-20-04)
 * Create a directory called code-server `mkdir code-server`
 * Switch to this directory `cd code-server`
 * You’ll need to head over to the [Github releases](https://github.com/cdr/code-server/releases/tag/v3.6.0) page of code-server and pick the latest Linux build (the file will contain ‘linux’ in its name)
