@@ -27,10 +27,11 @@ After=nginx.service
 
 [Service]
 Type=simple
-Environment=PASSWORD=your_password
+Environment=PASSWORD=`your_password`
 ExecStart=/usr/bin/code-server --bind-addr 127.0.0.1:8080 --user-data-dir /var/lib/code-server --auth password
 Restart=always
 
 [Install]
 WantedBy=multi-user.target
 ```
+* `Make sure you set a unique password`
