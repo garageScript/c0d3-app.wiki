@@ -1,7 +1,7 @@
 ## Prerequisites
 * A server running Ubuntu 20.04
 * Root access to the server and a sudo, non-root account
-* Installation of [myProxy](https://github.com/garageScript/myProxy)
+* Installation of `nginx`, follow the guide [here](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-20-04)
 * A fully registered domain name to host code-server, pointed to your server. You can get one for free [here](https://www.freenom.com/en/index.html?lang=en)
 
 ## Step 1: Installing code-server
