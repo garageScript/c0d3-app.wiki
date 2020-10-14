@@ -4,7 +4,7 @@
 * Installation of `nginx`, (Step 0 :smile:)
 * A fully registered domain name to host code-server, pointed to your server. You can get one for free [here](https://www.freenom.com/en/index.html?lang=en)
 
-## Step 0: Installing Nginx [Comprehensive Guide](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-20-04)
+## Step 0: Installing Nginx [Comprehensive Guide Here](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-20-04)
 * First update: `sudo apt update`
 * Then install nginx: `sudo apt install nginx`
 * Enable firewall: `sudo ufw enable`
@@ -23,7 +23,7 @@ Nginx HTTP (v6)            ALLOW       Anywhere (v6)
 ```
 
 
-## Step 1: Installing code-server [With Detailed Explanation](https://www.digitalocean.com/community/tutorials/how-to-set-up-the-code-server-cloud-ide-platform-on-ubuntu-20-04)
+## Step 1: Installing code-server [Detailed Explanation Here](https://www.digitalocean.com/community/tutorials/how-to-set-up-the-code-server-cloud-ide-platform-on-ubuntu-20-04)
 * Create a directory called code-server `mkdir code-server`
 * Switch to this directory `cd code-server`
 * You’ll need to head over to the [Github releases](https://github.com/cdr/code-server/releases/tag/v3.6.0) page of code-server and pick the latest Linux build (the file will contain ‘linux’ in its name)
