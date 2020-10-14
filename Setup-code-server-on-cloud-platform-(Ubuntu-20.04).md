@@ -18,7 +18,7 @@
 
 ## Step 2: Creating a `systemmd` service
 * Creating a `sytemmd` service will keep code-server running at all times
-* You will store the service configuration in `code-server.service` file inside the `/lib/systemd/system`: `sudo nano /lib/systemd/system/code-server.service`
+* You will store the service configuration in `code-server.service` file inside the `/lib/systemd/system`: `sudo vim /lib/systemd/system/code-server.service`
 * Add the following lines
 ```
 [Unit]
@@ -27,11 +27,11 @@ After=nginx.service
 
 [Service]
 Type=simple
-Environment=PASSWORD=`your_password`
+Environment=PASSWORD=your_password
 ExecStart=/usr/bin/code-server --bind-addr 127.0.0.1:8080 --user-data-dir /var/lib/code-server --auth password
 Restart=always
 
 [Install]
 WantedBy=multi-user.target
 ```
-* `Make sure you set a unique password`
+* Remember to replace `your_password`
