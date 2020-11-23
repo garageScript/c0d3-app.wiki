@@ -1,6 +1,6 @@
 When ssl certificates expire on a subdomain of c0d3.com, they must be replaced with a new ssl certificate! To do so, follow these steps:
 
-1) ssh into `root@c0d3.app`
+1) ssh into `root@c0d3.com`
 
 2) run the command `tmux a -t admin`
 
