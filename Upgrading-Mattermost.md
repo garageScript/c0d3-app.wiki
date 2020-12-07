@@ -60,3 +60,10 @@ setcap cap_net_bind_service=+ep /opt/mattermost/bin/mattermost
 ```sh
 systemctl start mattermost
 ```
+
+8. After the upgrade remove the temporary files.
+
+```sh
+rm -rf /tmp/mattermost-upgrade
+rm /tmp/mattermost*.gz
+```
