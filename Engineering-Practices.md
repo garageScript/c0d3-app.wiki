@@ -7,6 +7,7 @@ Best practice to follow
   * `git commit -m 'close #42 - adds username validation for length'`
 * You must break down an issue into multiple PRs if the issue is complex.
   * `git commit -m 'update #42 - creates new service function to create login session'`
+* Don't have huge PRs -- if you are making a component for example, then make that component and its accompanying stories for one PR, and implement it onto the website the next PR.
 * Do not lower 100% Code Coverage
 * Do not use `a` anchor tags unless it is to a different domain. Must use `Link` component for client side rendering.
 * Frontend - When creating new routes, always user lowercase. Don't use camel case since the route can be case sensitive (i.e. use `https://www.c0d3.com/sendemail` instead of `https://www.c0d3.com/sendEmail`)
