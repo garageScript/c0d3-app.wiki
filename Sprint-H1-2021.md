@@ -1,31 +1,32 @@
-# Sprint Famous Engineers
+# C0D3 ENGINEERS
 
-Todo: 
+Todo: Get rid of what sucks
 
-* TODO: Written content for publicity
-  * Engineering onboarding - 
-    * Storybook, snapshot testing, code coverage, mock functionalities
-  * 26 weeks - 6 months journey. 
-  * Overview of our curriculum 
-  * JS5 - Debugging 
-    * System design questions
-  * JS4 - Machine Learning 101 in JavaScript
-  * Platforms: dev.to, HN, medium, LinkedIn, (twitter account?)
-    * Accounts: LinkedIn, twitter. 
-  * C0d3.com - Vision
-* Stats
-  * How many users turn around to review other Challenges? 
+* TODO: 
+  * Recursion
+  * Not being able to comment on reviews -- it should be easier to have a conversation with the reviewer
+    * Add `chat with me` button to comment section of challenge review 
+  * Students disagree with reviewer
+  * Email problem
+  * Allow anonymous users to view the curriculum
+  * Improve CLI -- better detection against bad submissions, no for/while loops
+  * Git problems -- make git games!
+  * Are you a windows user? link to chatroom to windows chatroom
+  * Host lesson docs on c0d3 instead of notion
+  * after js3, people stop js4, classes are hard in js4, section on OOP
+  * setting up webpack/babel, needs more info on it
+  * module on tests
+  * change messaging on landing page
+  * async await, and testing with async await 
 
 ### Potential features:
-* Survey for TownHall.
-* Feedback after ever lesson -> feedback for the reviewers.
-  * Feedback from everyone.
 
-## Feb 1 - [Kwame Yamgnane](https://en.wikipedia.org/wiki/42_(school)) * Hosted By Addicted Anthony
-* 7 PRs merged!
-  * ohoehoueh
-* Goals -
-  * Stars Page - Cijin
-  * Hacktoberfest
+## Feb 1 - [Aclivio](https://www.c0d3.com/profile/aclivio) * Hosted By Addicted Anthony
+* 10 PRs merged!
+  * GiveStarCard
+  * Update dependencies
+  * Migrate to apollo 3
+* Goals - Make tests to merge in our PR to display real code coverage
+  
 
 
