@@ -21,6 +21,14 @@ Todo: Get rid of what sucks
 
 ### Potential features:
 
+## Feb 10 - [Bilge](https://www.c0d3.com/profile/bilge) * Hosted By Glorious Guilherme
+* 4 PRs merged!
+  * OpenGraph & Twitter meta tags
+  * Error component
+  * Profile tests
+  * Updated page routes
+* Goals - Keep making tests to merge in our PR to display real code coverage
+
 ## Feb 1 - [Aclivio](https://www.c0d3.com/profile/aclivio) * Hosted By Addicted Anthony
 * 10 PRs merged!
   * GiveStarCard
