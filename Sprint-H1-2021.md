@@ -21,6 +21,15 @@ Todo: Get rid of what sucks
 
 ### Potential features:
 
+## Feb 17  - [Cko](https://www.c0d3.com/profile/cko) * Hosted by Useful Ulysses
+* 7 PRS merged!
+* Fix GiveStar features
+* Add more tests
+* Reorganize public files
+
+* Goals - Keep adding tests
+
+
 ## Feb 10 - [Bilge](https://www.c0d3.com/profile/bilge) * Hosted By Glorious Guilherme
 * 4 PRs merged!
   * OpenGraph & Twitter meta tags
