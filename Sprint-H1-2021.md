@@ -23,9 +23,9 @@ Todo: Get rid of what sucks
 
 ## Feb 17  - [Cko](https://www.c0d3.com/profile/cko) * Hosted by Useful Ulysses
 * 7 PRS merged!
-* Fix GiveStar features
-* Add more tests
-* Reorganize public files
+  * Fix GiveStar features
+  * Add more tests
+  * Reorganize public files
 
 * Goals - Keep adding tests
 
