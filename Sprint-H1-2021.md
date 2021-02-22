@@ -1,6 +1,8 @@
 # SPRINT C0D3 ENGINEERS
 
-Todo: Get rid of what sucks
+GOAL: Improve Existing Experience
+
+[Stats](https://github.com/garageScript/c0d3-app/wiki)
 
 * TODO: 
   * Recursion
