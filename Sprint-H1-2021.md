@@ -46,6 +46,9 @@ We feel like [devwong](https://www.c0d3.com/profile/devwong) has alot of potenti
 
 * Goals - Keep adding tests
 
+* Questions
+  * Typescript for tests? - E.G. Hard to test admin components. First, need to figure out types (some `id` uses strings, some ints, etc etc.).
+
 ## Feb 17  - [Cko](https://www.c0d3.com/profile/cko) * Hosted by Useful Ulysses
 * 7 PRS merged!
   * Fix GiveStar features
