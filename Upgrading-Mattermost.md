@@ -15,7 +15,7 @@ sudo su
 ```sh
 # From here, you can assume the commands are run as root
 su - postgres
-pg_dump mattermost > mattermost_db_$(date +'%F-%H-%M')
+pg_dump mattermost > mattermost_db_$(date +'%F-%H-%M').psql
 logout # return to root user
 ```
 
