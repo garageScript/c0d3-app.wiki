@@ -23,7 +23,9 @@ GOAL: Improve Existing Experience
 
 ### Potential features:
 
-## Feb 22  - []() * Hosted by Amazing Amay
+## Feb 22  - [devwong](https://www.c0d3.com/profile/devwong) * Hosted by Amazing Amay
+We feel like [devwong](https://www.c0d3.com/profile/devwong) has alot of potential, even though there's been 0 submissions so far. 
+
 * 4 PRS merged!
   * Tests - https://github.com/garageScript/c0d3-app/issues/409
 * Bug fixes - If you go to [curriculum](https://www.c0d3.com/curriculum) as an unauthorized user you no longer see an error page!
