@@ -31,8 +31,12 @@ GOAL: Improve Existing Experience
 
 ### Potential features:
 
+## Feb 29  - [ggwadera](https://www.c0d3.com/profile/ggwadera) * Hosted by Guillerme
+
 ## Feb 22  - [devwong](https://www.c0d3.com/profile/devwong) * Hosted by Amazing Amay
 We feel like [devwong](https://www.c0d3.com/profile/devwong) has alot of potential, even though there's been 0 submissions so far. 
+
+New Student! [cko](https://www.c0d3.com/profile/cko) - Joined our engineering team 
 
 * 4 PRS merged!
   * Tests - https://github.com/garageScript/c0d3-app/issues/409
