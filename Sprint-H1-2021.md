@@ -32,6 +32,7 @@ GOAL: Improve Existing Experience
 ### Potential features:
 
 ## Feb 29  - [ggwadera](https://www.c0d3.com/profile/ggwadera) * Hosted by Guillerme
+**Goal** - Keep adding tests
 
 ## Feb 22  - [devwong](https://www.c0d3.com/profile/devwong) * Hosted by Amazing Amay
 We feel like [devwong](https://www.c0d3.com/profile/devwong) has alot of potential, even though there's been 0 submissions so far. 
@@ -42,16 +43,16 @@ New Student! [cko](https://www.c0d3.com/profile/cko) - Joined our engineering te
   * Tests - https://github.com/garageScript/c0d3-app/issues/409
     * Increased 2% from 87 -> 89%.
 * Bug fixes - If you go to [curriculum](https://www.c0d3.com/curriculum) as an unauthorized user you no longer see an error page!
-  * Unanimous policy change
-    * Interviews required for joining engineering team.
-      *  Backtrack for existing engineers
-    * Students invited to the engineering chatroom after completing JS6 (challenge 1)
 * [New Stats Page](https://metabase.c0d3.com/public/dashboard/fb82398f-2395-44d5-ac6b-bc7982a70700?relative_date=thisweek) 
 
-* Goals - Keep adding tests
-
-* Questions
+**Questions**
   * Typescript for tests? - E.G. Hard to test admin components. First, need to figure out types (some `id` uses strings, some ints, etc etc.).
+
+
+**Unanimous policy changes**
+  * Interviews required for joining engineering team.
+    *  Backtrack for existing engineers
+  * Students invited to the engineering chatroom after completing JS6 (challenge 1)
 
 ## Feb 17  - [Cko](https://www.c0d3.com/profile/cko) * Hosted by Useful Ulysses
 * 7 PRS merged!
