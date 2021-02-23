@@ -23,6 +23,13 @@ GOAL: Improve Existing Experience
 
 ### Potential features:
 
+## Feb 22  - []() * Hosted by Amazing Amay
+* 4 PRS merged!
+  * Tests - https://github.com/garageScript/c0d3-app/issues/409
+* Bug fixes - If you go to [curriculum](https://www.c0d3.com/curriculum) as an unauthorized user you no longer see an error page!
+
+* Goals - Keep adding tests
+
 ## Feb 17  - [Cko](https://www.c0d3.com/profile/cko) * Hosted by Useful Ulysses
 * 7 PRS merged!
   * Fix GiveStar features
