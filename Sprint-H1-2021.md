@@ -5,21 +5,29 @@ GOAL: Improve Existing Experience
 [Stats](https://github.com/garageScript/c0d3-app/wiki)
 
 * TODO: 
-  * Recursion
-  * Not being able to comment on reviews -- it should be easier to have a conversation with the reviewer
-    * Add `chat with me` button to comment section of challenge review 
-  * Students disagree with reviewer
-  * Email problem
   * Allow anonymous users to view the curriculum
+  * Content Improvements  
+    * Git problems -- make git games!
+    * after js3, people stop js4, classes are hard in js4, section on OOP
+    * async await, and testing with async await 
+    * Are you a windows user? link to chatroom to windows chatroom  
+    * setting up webpack/babel, needs more info on it
+    * module on tests
+    * Messaging
+      * People don't like (to address)
+        * Recursion
+      * change messaging on landing page
   * Improve CLI -- better detection against bad submissions, no for/while loops
-  * Git problems -- make git games!
-  * Are you a windows user? link to chatroom to windows chatroom
+  * Review Process
+    * Not being able to comment on reviews -- it should be easier to have a conversation with the reviewer
+      * Add `chat with me` button to comment section of challenge review 
+    * Students disagree with reviewer
   * Host lesson docs on c0d3 instead of notion
-  * after js3, people stop js4, classes are hard in js4, section on OOP
-  * setting up webpack/babel, needs more info on it
-  * module on tests
-  * change messaging on landing page
-  * async await, and testing with async await 
+  * Domain name / server (1 year) gift to students who gets pass JS4
+    * DO's API -> create a server instance for students who complete JS4
+    * Registrar (DNS) API -> buy domain names
+  * Email / notification problem
+    * Segment users - JS0, JS1, JS2... JS6
 
 ### Potential features:
 
@@ -28,7 +36,13 @@ We feel like [devwong](https://www.c0d3.com/profile/devwong) has alot of potenti
 
 * 4 PRS merged!
   * Tests - https://github.com/garageScript/c0d3-app/issues/409
+    * Increased 2% from 87 -> 89%.
 * Bug fixes - If you go to [curriculum](https://www.c0d3.com/curriculum) as an unauthorized user you no longer see an error page!
+  * Unanimous policy change
+    * Interviews required for joining engineering team.
+      *  Backtrack for existing engineers
+    * Students invited to the engineering chatroom after completing JS6 (challenge 1)
+* [New Stats Page](https://metabase.c0d3.com/public/dashboard/fb82398f-2395-44d5-ac6b-bc7982a70700?relative_date=thisweek) 
 
 * Goals - Keep adding tests
 
