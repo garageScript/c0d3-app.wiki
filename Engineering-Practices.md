@@ -15,7 +15,7 @@ Best practice to follow
 * In the backend - On invalid responses, always throw. [Example signup resolver](https://github.com/garageScript/c0d3-app/pull/170/files)
 * GraphQL - use `yarn generate` when modifying code inside the */graphql/* folder to generate TS code to be used with GraphQL front-end
   * Local server must be running on port 3000
-* Instead of using throw, use Sentry.captureException instead. (add API link later)
+* On front end, instead of using throw, use Sentry.captureException instead. (add API link later)
 
 # React
 * [If you don't have children please do one self closing tag ](https://reactjs.org/docs/jsx-in-depth.html)
