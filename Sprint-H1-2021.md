@@ -38,8 +38,8 @@ GOAL: Improve Existing Experience
 * 5 PRs merged!
   * More tests, coverage from 89% to 94%!!
   * Curriculum page now open to everyone
-  * Dependabot on our repo
-* Added new browser based setup to our lesson
+  * Enabled Dependabot on our repo to keep our dependencies updated
+* Added new browser based setup to our lesson using Gitpod, [check out here](https://www.notion.so/JS-0-Foundations-a43ca620e54945b2b620bcda5f3cf672#d9cea9b99f594af5b45cf14557055089)
 
 **Goal** - Keep adding tests
 
