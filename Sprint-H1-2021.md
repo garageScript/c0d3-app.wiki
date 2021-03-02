@@ -31,7 +31,16 @@ GOAL: Improve Existing Experience
 
 ### Potential features:
 
-## Feb 29  - [ggwadera](https://www.c0d3.com/profile/ggwadera) * Hosted by Guillerme
+## Mar 8 - [h0i3](https://www.c0d3.com/profile/h0i3) * Hosted by Anthony
+**Goal** - 100% coverage hopefully!
+
+## Feb 29  - [ggwadera](https://www.c0d3.com/profile/ggwadera) * Hosted by Glorious Guillerme
+* 5 PRs merged!
+  * More tests, coverage from 89% to 94%!!
+  * Curriculum page now open to everyone
+  * Dependabot on our repo
+* Added new browser based setup to our lesson
+
 **Goal** - Keep adding tests
 
 ## Feb 22  - [devwong](https://www.c0d3.com/profile/devwong) * Hosted by Amazing Amay
