@@ -16,6 +16,7 @@ Best practice to follow
 * GraphQL - use `yarn generate` when modifying code inside the */graphql/* folder to generate TS code to be used with GraphQL front-end
   * Local server must be running on port 3000
 * On front end, instead of using throw, use Sentry.captureException instead. (add API link later)
+* On the back end, use internal logger function to log error to sentry
 
 # React
 * [If you don't have children please do one self closing tag ](https://reactjs.org/docs/jsx-in-depth.html)
