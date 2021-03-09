@@ -31,8 +31,15 @@ GOAL: Improve Existing Experience
 
 ### Potential features:
 
-## Mar 8 - [h0i3](https://www.c0d3.com/profile/h0i3) * Hosted by Anthony
+## Mar 15 - [ie6](https://www.c0d3.com/profile/ie6) * Hosted by Herman
+
 **Goal** - 100% coverage hopefully!
+
+## Mar 8 - [h0i3](https://www.c0d3.com/profile/h0i3) * Hosted by Anonymous Anthony
+
+* 3 PRs merged!
+  * More tests by @ulisses!
+  * Bug fixes - the Review Page was redirecting to the curriculum, but now its not because @ggwadera fixed it! :D 
 
 ## Feb 29  - [ggwadera](https://www.c0d3.com/profile/ggwadera) * Hosted by Glorious Guillerme
 
