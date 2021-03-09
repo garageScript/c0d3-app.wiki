@@ -17,6 +17,7 @@ Best practice to follow
   * Local server must be running on port 3000
 * On front end, instead of using throw, use Sentry.captureException instead. (add API link later)
 * On the back end, use internal logger function to log error to sentry
+* Create a Design Doc for any large or complex issues or features.
 
 # React
 * [If you don't have children please do one self closing tag ](https://reactjs.org/docs/jsx-in-depth.html)
