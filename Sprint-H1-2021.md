@@ -30,8 +30,24 @@ GOAL: Improve Existing Experience
     * Segment users - JS0, JS1, JS2... JS6
 
 ### Potential features:
+ * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
 
-## Mar 15 - [ie6](https://www.c0d3.com/profile/ie6) * Hosted by Herman
+## Mar 22 - [jiwoo](https://www.c0d3.com/profile/jchoi136) * Hosted by Charles
+
+## Mar 16 - [ie6](https://www.c0d3.com/profile/ie6) * Hosted by Hyper Hysterical Herman
+
+ Next Goals: Migrate Apollo Client over to v3 and continue on adding tests. 
+
+5 PRs merged! 
+ * Fixed production bug by reverting bcrypt 5.0. Decided as a team to turn on production database for preview mode for better testing
+ * Added test for _app
+ * Added Charles as Contributor
+ * Add DB_PORT as environmental variables
+ * Corrected active link on Navbar
+
+Additional Updates:
+ * Got c0d3.com email to sign into Vercel
+
 
 **Goal** - 100% coverage hopefully!
 
