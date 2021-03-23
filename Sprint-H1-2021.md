@@ -5,7 +5,7 @@ GOAL: Improve Existing Experience
 [Stats](https://github.com/garageScript/c0d3-app/wiki)
 
 * TODO: 
-  * Allow anonymous users to view the curriculum
+  - [x] Allow anonymous users to view the curriculum
   * Content Improvements  
     * Git problems -- make git games!
     * after js3, people stop js4, classes are hard in js4, section on OOP
