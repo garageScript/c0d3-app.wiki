@@ -32,7 +32,13 @@ GOAL: Improve Existing Experience
 ### Potential features:
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
 
-## Mar 22 - [jiwoo](https://www.c0d3.com/profile/jchoi136) * Hosted by Charles
+## Mar 29 - [noob] * Hosted by Aleks
+
+## Mar 23 - [jiwoo](https://www.c0d3.com/profile/jchoi136) * Hosted by Crispy Cranky Cilantro Carpenter Charles
+3 PRs merged!
+* We hit a milestone - tests are fully 100%
+* Added tests for 404 and 500 pages
+* Added css modules, remove next-sass 
 
 ## Mar 16 - [ie6](https://www.c0d3.com/profile/ie6) * Hosted by Hyper Hysterical Herman
 
