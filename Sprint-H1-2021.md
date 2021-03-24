@@ -39,6 +39,7 @@ GOAL: Improve Existing Experience
 * We hit a milestone - tests are fully 100%
 * Added tests for 404 and 500 pages
 * Added css modules, remove next-sass 
+* Start replacing Sequelize ORM with Prisma
 
 ## Mar 16 - [ie6](https://www.c0d3.com/profile/ie6) * Hosted by Hyper Hysterical Herman
 
