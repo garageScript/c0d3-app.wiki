@@ -32,7 +32,13 @@ GOAL: Improve Existing Experience
 ### Potential features:
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
 
-## Mar 30 - [noob](https://www.c0d3.com/profile/noob) * Hosted by Aleks
+## Mar 30 - [noob](https://www.c0d3.com/profile/noob) * Hosted by Uber Ulisseus
+6 major PRs merged!
+* Added Prisma support
+* Added mdx components and mdx support
+* Made landing page static
+* Start migrating from sequelize to Prisma (userInfoController)
+* Fixed types in getLessonMentors
 
 ## Mar 23 - [jiwoo](https://www.c0d3.com/profile/jchoi136) * Hosted by Crispy Cranky Cilantro Carpenter Charles
 3 PRs merged!
