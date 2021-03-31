@@ -39,7 +39,7 @@ GOAL: Improve Existing Experience
 * Added Prisma support
 * Added mdx components and mdx support
 * Made landing page static
-* Start migrating from sequelize to Prisma (userInfoController)
+* Started migrating from sequelize to Prisma (userInfoController)
 * Fixed types in getLessonMentors
 
 ## Mar 23 - [jiwoo](https://www.c0d3.com/profile/jchoi136) * Hosted by Crispy Cranky Cilantro Carpenter Charles
