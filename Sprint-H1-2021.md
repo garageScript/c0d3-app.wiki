@@ -28,6 +28,7 @@ GOAL: Improve Existing Experience
     * Registrar (DNS) API -> buy domain names
   * Email / notification problem
     * Segment users - JS0, JS1, JS2... JS6
+  * Add user testimonials on front page
 
 ### Potential features:
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
