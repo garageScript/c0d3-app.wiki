@@ -33,7 +33,18 @@ GOAL: Improve Existing Experience
 ### Potential features:
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
 
-## April 6 - [ofriedheim](https://www.c0d3.com/profile/ofriedheim) * Hosted by ...
+## April 6 - [ofriedheim](https://www.c0d3.com/profile/ofriedheim) * Hosted by Accurate Amey
+* 12 Dependabot upgrades merged
+* 8 Major PRs merged!
+  * Slow and steady Prisma migration
+  * We have [a logo asset now](https://raw.githubusercontent.com/garageScript/c0d3-app/master/public/assets/icon.svg)
+  * typedef updates
+    * Caused Production bug! Broke C0D3 CLI for 1 Day
+  * Codebase cleanup
+    * Remove swr, css updates
+  * Support Mobile View - C0D3 on mobile layout improvements
+  * Added more additional resources links for students to learn more
+* Migration to Discord
 
 ## Mar 30 - [noob](https://www.c0d3.com/profile/noob) * Hosted by Uber Ulisseus
 6 major PRs merged!
