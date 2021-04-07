@@ -35,6 +35,7 @@ GOAL: Improve Existing Experience
 
 ## April 13 - [patts](https://www.c0d3.com/profile/patts) * Hosted by Herman
 * Migration plan to deprecate `mattermost` and [migrate users to discord](https://github.com/garageScript/c0d3-app/wiki/Process-Changes)
+* Complete typedef migration of [this bug](https://github.com/garageScript/c0d3-app/issues/630)
 
 ## April 6 - [ofriedheim](https://www.c0d3.com/profile/ofriedheim) * Hosted by Accurate Amey
 * 12 Dependabot upgrades merged
