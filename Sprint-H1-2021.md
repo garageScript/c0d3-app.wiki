@@ -33,9 +33,23 @@ GOAL: Improve Existing Experience
 ### Potential features:
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
 
-## April 13 - [patts](https://www.c0d3.com/profile/patts) * Hosted by Herman
+## April 20 - qyus
 * Migration plan to deprecate `mattermost` and [migrate users to discord](https://github.com/garageScript/c0d3-app/wiki/Process-Changes)
 * Complete typedef migration of [this bug](https://github.com/garageScript/c0d3-app/issues/630)
+* Upgrade CLI version
+
+
+## April 13 - [patts](https://www.c0d3.com/profile/patts) * Hosted by Amazing Amey Zheng
+* Migration plan to deprecate `mattermost` and [migrate users to discord](https://github.com/garageScript/c0d3-app/wiki/Process-Changes)
+* Complete typedef migration of [this bug](https://github.com/garageScript/c0d3-app/issues/630)
+* 17 dependabot pr package updates
+* Prisma db for dev setup (seed)
+* Faster, more responsive curriculum page load! Previously, users had to sit through a loading screen flashing.
+* Custom Discord Component integrated into the curriculum page.
+* Code Improvements
+  * remove unused libs
+  * add setup pages
+  * Typedef fixes
 
 ## April 6 - [ofriedheim](https://www.c0d3.com/profile/ofriedheim) * Hosted by Accurate Amey
 * 12 Dependabot upgrades merged
