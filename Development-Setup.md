@@ -43,7 +43,7 @@ To begin we will need to set up the code base on your own machine. To do this we
   ```
 5. Now you can start the docker containers with `docker-compose up -d`. To stop all containers run `docker-compose down`.
 
-6. Run `yarn db:init` to create the development database with fake data, needed to run the app. When prompted to reset the database just confirm by pressing `y`.
+6. Go back to the root directory (`cd ..`) and run `yarn db:init` to create the development database with fake data, needed to run the app. When prompted to reset the database just confirm by pressing `y`.
 
 ### Configure Mattermost
 
