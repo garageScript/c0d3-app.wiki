@@ -31,11 +31,13 @@ This page is created to document votes taken by the engineering team that involv
 
 ## Migration Plans
 * How do we get users on c0d3.com to migrate to Discord channel
-  * Pin Permanent link in mattermost to join Discord
-  * Create discord alert
-* Create channels on Discord
+  * ~Pin Permanent link in mattermost to join Discord~
+  * ~Create discord alert - Created a widget~
+* ~Create channels on Discord~
 * Features we would lose (blockers)
   * Chat notifications when users submits a solution / passes a lesson / removes a star
+    * https://github.com/garageScript/c0d3-app/issues/662
+    * https://github.com/garageScript/c0d3-app/issues/663
 * Features we would lose (non-blockers)
   * Engineering - automatic github updates
   * Markdown support (auto notifications)
