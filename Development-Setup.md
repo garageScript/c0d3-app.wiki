@@ -11,57 +11,55 @@ To begin we will need to set up the code base on your own machine. To do this we
 - [Docker](https://docs.docker.com/get-docker/)
 - [Docker-compose](https://docs.docker.com/compose/install/)
 
-## Installation
+## Instructions
 
-![forkExample](https://i.ibb.co/F83LNZx/fork-Example.png)
+### Forking and cloning the repository
 
 1. Click on the button in the top right corner with the text `Fork` to create a copy of this repository.
 
-   * ![cloneExample](https://i.ibb.co/Gc26fMK/clone-Example.png)
+![fork](https://user-images.githubusercontent.com/16023489/114723403-03483200-9d11-11eb-895a-243c648a7e3a.png)
 
-   * **Notice** in the top left corner of the screenshot above that it states that the repository was forked from garageScript/c0d3-app
+2. After forking you will be redirected to your fork repository page. Click on the "Code" green button and copy the `ssh` or `https` url.
 
-2. Click on the "Clone or download" green button and copy the `ssh` or `https` url.
+![clone](https://user-images.githubusercontent.com/16023489/114724456-f1b35a00-9d11-11eb-8933-669f9fc6eb42.png)
 
 3. Navigate to your terminal and clone `git clone *url-goes-here*`.
 
-4. After cloning, you will want to change the current directory to the `c0d3-app` folder that was created.
+4. After cloning, you will want to change the current directory to the `c0d3-app` folder that was created with `cd c0d3-app`.
 
-5. `yarn install` to install all of the dependencies needed to run the app. 
+### Setting up the project
 
-6. Configure your local environment. Create a .env file in your c0d3-app directory with the following variables. Port numbers are completely arbitrary, as long as docker-compose.yml is consistent with this .env file you're good.
- **Do not commit MAILGUN_API_KEY or share it outside c0d3.**
-```
-   MAILGUN_API_KEY=123abc #ask for valid key in chat
-   MATTERMOST_ACCESS_TOKEN=123abc #you will generate it yourself
-   CHAT_URL=http://localhost:8000/api/v4 #mattermost api 
-   CLIENT_URL=http://localhost:4000 #used in registration email
-   #postgres user, database name, password, host and port
-   DB_USER=c0d3_admin
-   DB_NAME=c0d3
-   DB_PW=admin
-   DB_HOST=localhost
-   DB_PORT=7000
-```
-7. Build docker images. Go to docker directory and type `docker-compose build`. It will take some time for docker to pull and install everything. In the end you will have one container with a postgres database and one container for mattermost. 
+1. Run `yarn install` to install all of the dependencies needed to run the app. 
 
-8. Prepare volume directories. Volumes are mappings from containers to your local machine.
-```
-mkdir -pv ./volumes/app/mattermost/{data,logs,config,plugins,client-plugins}
-sudo chown -R 2000:2000 ./volumes/app/mattermost/
-```
-9. Now you can start docker `docker-compose up` (add -d flag to start in detached mode). To stop all containers `docker-compose down`.
+2. Copy and rename the `.env.example` file to `.env` in your c0d3-app directory (on Linux and MacOS this can be done with `cp .env.example .env`). That file already contains the correct database environment variables for the docker container we use for development. For the API keys ask in engineering chat. Port numbers are completely arbitrary, as long as docker-compose.yml is consistent with this .env file you're good. **Never commit the `.env` file as it may contain secret API keys.**
 
-10. Configure your local mattermost server. When you open [http://localhost:8080](http://localhost:8000), you will be greeted with the mattermost login page. Enter any email (this setup won't have an SMTP server, so no actual mails will be sent). First user automatically becomes the server admin. Create new team and enable use of personal access tokens *System Console > Integrations > Custom Integrations*.
+3. Build docker images. Go to docker directory (`cd docker`) and type `docker-compose build`. It will take some time for docker to pull and install everything. In the end you will have one container with a postgres database and one container for mattermost. 
 
-11. Generate a personal access token. Close system console, go to team chat (town square) and click on three horizontal bars near your name *Account settings > Security* , then `generate personal access token`. This value will be used as MATTERMOST_ACCESS_TOKEN.
+4. Prepare volume directories. Volumes are mappings from containers to your local machine.
 
-12. Allow new users to join your team. As mattermost admin go to *Team settings/Allow any user with an account on this server to join this team*. 
+  ```sh
+  mkdir -pv ./volumes/app/mattermost/{data,logs,config,plugins,client-plugins}
+  sudo chown -R 2000:2000 ./volumes/app/mattermost/
+  ```
+5. Now you can start the docker containers with `docker-compose up -d`. To stop all containers run `docker-compose down`.
 
-13. Start c0d3 app `PORT=4000 yarn dev`. If everything went right you will see the landing page. There are two premade users: `admin:password` (admin, passed all lessons, can review submissions) and `newbie:password` (new user). And you can always register new ones if you want to.  
+6. Run `yarn db:init` to create the development database with fake data, needed to run the app. When prompted to reset the database just confirm by pressing `y`.
 
+### Configure Mattermost
 
-To submit challenges:
+1. When you open [http://localhost:8000](http://localhost:8000), you will be greeted with the mattermost login page. Enter any email (this setup won't have an SMTP server, so no actual mails will be sent). First user automatically becomes the server admin. Create new team and enable use of personal access tokens *System Console > Integrations > Custom Integrations*.
+
+2. Generate a personal access token. Close system console, go to team chat (town square) and click on three horizontal bars near your name *Account settings > Security* , then `generate personal access token`. This value will be used as MATTERMOST_ACCESS_TOKEN.
+
+3. Allow new users to join your team. As mattermost admin go to *Team settings/Allow any user with an account on this server to join this team*. 
+
+### Start the app
+
+Start the app by running `PORT=4000 yarn dev`. If everything went right you will see the landing page. There are two premade users: 
+  - `admin:password` (admin, passed all lessons, can review submissions) 
+  - `newbie:password` (new user).
+
+To submit challenges through the c0d3 cli:
 1. Logout `c0d3 logout`.
 2. Login to your local server `c0d3 login --url http://localhost:4000/api/graphql`.
 3. Submit your code `c0d3 submit --url http://localhost:4000/api/graphql`
