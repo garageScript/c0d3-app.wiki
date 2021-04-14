@@ -39,7 +39,7 @@ GOAL: Improve Existing Experience
 * Upgrade CLI version
 
 
-## April 13 - [patts](https://www.c0d3.com/profile/patts) * Hosted by Amazing Amey Zheng
+## April 13 - [patts](https://www.c0d3.com/profile/patts) * Hosted by Amazing Amey 
 * Migration plan to deprecate `mattermost` and [migrate users to discord](https://github.com/garageScript/c0d3-app/wiki/Process-Changes)
 * Complete typedef migration of [this bug](https://github.com/garageScript/c0d3-app/issues/630)
 * 17 dependabot pr package updates
