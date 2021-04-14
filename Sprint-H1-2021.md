@@ -33,7 +33,7 @@ GOAL: Improve Existing Experience
 ### Potential features:
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
 
-## April 20 - qyus
+## April 20 - qyus * Hosted by Herman Wong
 * Migration plan to deprecate `mattermost` and [migrate users to discord](https://github.com/garageScript/c0d3-app/wiki/Process-Changes)
 * Complete typedef migration of [this bug](https://github.com/garageScript/c0d3-app/issues/630)
 * Upgrade CLI version
