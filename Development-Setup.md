@@ -73,7 +73,29 @@ If you have psql installed locally you can type `psql -U c0d3_admin -h localhost
 
 There are also various useful graphical database management tools like [pgAdmin](https://www.pgadmin.org/) and [dBeaver](https://dbeaver.io/).
 
-### Known problems
+## `package.json` scripts
+
+- `db:init`: initializes the database, clears tables if they exist, runs all Prisma migrations, and seeds with fake data.
+- `db:seed`: only seeds the database with the fake data.
+- `db:up`: shortcut to start the Postgres docker container.
+- `db:down`: shortcut to stop the Postgres docker container.
+- `dev`: starts the Next.js dev server.
+- `build`: runs Next.js builder.
+- `start`: starts the Next.js prod server, requires running `build` before it.
+- `lint`: checks the project for linting errors.
+- `lint:fix`: same as `lint` but also applies automatic fixes.
+- `autofix`: same as `lint:fix` but also applies SVG optimization.
+- `storybook`: starts the storybook server.
+- `build-storybook`: build storybook components.
+- `test`: runs the testing suites and calculates the coverage.
+- `ts-node`: used to run typescript files in the cli.
+- `type-check`: runs the typescript compiler to check for type errors.
+- `generate`: generates the `graphql/index.tsx` file from the graphql schema.
+- `postinstall`: runs automatically after `yarn install`, used to generate the local Prisma client.
+- `prepare`: runs automatically after `yarn install`, used to set the git hooks with husky.
+- `vercel-build`: used only when deploying on Vercel, custom build command for deployment.
+
+# Known problems
 
 Snapshots are failing with:
 
