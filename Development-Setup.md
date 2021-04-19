@@ -55,9 +55,10 @@ To begin we will need to set up the code base on your own machine. To do this we
 
 ### Start the app
 
-Start the app by running `PORT=4000 yarn dev`. If everything went right you will see the landing page. There are two premade users: 
+Start the app by running `PORT=4000 yarn dev`. If everything went right you will see the landing page. There are three premade users: 
   - `admin:password` (admin, passed all lessons, can review submissions) 
-  - `newbie:password` (new user).
+  - `leetcoder:password` (passed all lessons, has a submission for each challenge, gave stars for admin user)
+  - `newbie:password` (fresh new user).
 
 To submit challenges through the c0d3 cli:
 1. Logout `c0d3 logout`.
