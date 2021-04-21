@@ -32,11 +32,39 @@ GOAL: Improve Existing Experience
 
 ### Potential features:
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
+ * Have CLI check latest version against npm repository
+
+## April 27 - sly * Hosted by Uliss
+** Goals
+* Migration plan to deprecate `mattermost` and [migrate users to discord](https://github.com/garageScript/c0d3-app/wiki/Process-Changes)
+  ** Deploy OAuth with Discord
+  ** We need notification when someone submits notification
+
+** To Be Completed
+* Merge PR #545
+* Deploy CLI updates 
+* Create Alert on c0d3.com
 
 ## April 20 - qyus * Hosted by Herman Wong
+** Goals
 * Migration plan to deprecate `mattermost` and [migrate users to discord](https://github.com/garageScript/c0d3-app/wiki/Process-Changes)
-* Complete typedef migration of [this bug](https://github.com/garageScript/c0d3-app/issues/630)
-* Upgrade CLI version
+  ** Deploy OAuth with Discord
+  ** We need notification when someone submits notification
+* ~~Complete typedef migration of [this bug](https://github.com/garageScript/c0d3-app/issues/630)~~
+* Upgrade CLI version - scheduled for 4/27/21 deployment
+  * create alert on c0d3.com
+  * needs to be deployed with PR#545 (typedef migration). 
+
+
+** PRs merged
+* Star comments on profile! Good job @cko! 
+* dependabot hard at work - 18 merged PRs! 
+* Bug Fix PR 
+* Migrate to Next/Image for curriculum
+* Progress card updates with percentage
+* Profile page made responsive for mobile
+* Fix `package.json` bug for windows
+* Prisma refactoring
 
 
 ## April 13 - [patts](https://www.c0d3.com/profile/patts) * Hosted by Amazing Amey 
