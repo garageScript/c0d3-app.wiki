@@ -34,11 +34,22 @@ GOAL: Improve Existing Experience
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
 
-## May 4 - Sprint Alex: Hosted by Charles
+## May 11 - Sprint [zhenghongjie](https://www.c0d3.com/profile/zhenghongjie): Hosted by Alex
 ** Goals
 * Migration plan to deprecate `mattermost` and [migrate users to discord](https://github.com/garageScript/c0d3-app/wiki/Process-Changes)
   ** Deploy OAuth with Discord
   ** We need notification when someone submits notification
+
+
+## May 4 - Sprint Alex: Hosted by Charles
+* 11 Dependabot Upgrades
+* 7 PRs merged
+* Plan - schedule a Discord bot learning session
+* Code Improvements 
+  ** typeDef fixes
+  ** sequelize completely replaced by prisma
+  ** header links consolidated to Curriculum, Repo, Learn, and Community
+
 
 ## April 27 - sly * Hosted by Ammendable Amay
 * 13 Dependabot Upgrades
@@ -52,7 +63,6 @@ GOAL: Improve Existing Experience
   * Sequelize -> prisma
 * Header Titles now update as you navigate around the page (instead of always saying c0d3)
 * Fix submission status
-
 
 
 
