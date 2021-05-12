@@ -34,11 +34,19 @@ GOAL: Improve Existing Experience
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
 
+## May 18 - Sprint Apple: Hosted by Amey
+
+...
+
+
 ## May 11 - Sprint [zhenghongjie](https://www.c0d3.com/profile/zhenghongjie): Hosted by Alex
-** Goals
-* Migration plan to deprecate `mattermost` and [migrate users to discord](https://github.com/garageScript/c0d3-app/wiki/Process-Changes)
-  ** Deploy OAuth with Discord
-  ** We need notification when someone submits notification
+
+* 8 Dependabot updates
+* Added JS2 to self-hosted lessons
+* Added self-hosted Learn page
+* Added separate jest config
+* Updated navigation bar. Journey is renamed to Learn, Help link goes to Discord instead of Mattermost and there is no Contributors link anymore
+* Added reminder to enable javascript on the front page
 
 
 ## May 4 - Sprint Alex: Hosted by Charles
