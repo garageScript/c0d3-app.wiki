@@ -34,9 +34,18 @@ GOAL: Improve Existing Experience
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
 
+## May 25 - Sprint Banana: Hosted by Charles
+
+* Send emails with AWS SES
+
 ## May 18 - Sprint Apple: Hosted by Amey
 
-...
+* 10 Dependabot updates
+* Feature Update - Being able to comment on specific lines during submission review
+  * API support and Database Changes
+  * Comment box, thread UI componets
+* If you are learning how to code on your phone, curriculum page should look better for you. :wink:
+* We migrated JS3 away from notion into our own page. The links haven't been updated, so the only way to see this is to [visit this page directly](https://www.c0d3.com/curriculum/lessons/js3/preflight)
 
 
 ## May 11 - Sprint [zhenghongjie](https://www.c0d3.com/profile/zhenghongjie): Hosted by Alex
