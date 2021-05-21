@@ -4,10 +4,10 @@ When ssl certificates expire on a subdomain of c0d3.com, they must be replaced w
 
 2) run the command `tmux a -t admin`
 
-3) Change directories until you are inside the `myProxy` directory, the path should be `/root/myProxy`
+3) Change directories until you are inside the `myProxy/acme.sh` directory, the path should be `/root/myProxy/acme.sh`
 
-3) run the command `git pull origin master`
+3) To renew the ssl certificate run the command `./acme.sh --renew -d *.c0d3.com --force`, where `*.c0d3.com` is the domain that you want to renew the cert for.
 
-4) run the command `npm run server`
+4) Restart myProxy by running the command `pm2 restart myProxy-prod`
 
 Done!
