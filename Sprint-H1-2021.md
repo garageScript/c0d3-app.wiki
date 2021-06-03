@@ -34,10 +34,20 @@ GOAL: Improve Existing Experience
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
 
-## June 1 - Sprint Cantaloupe: Hosted by Herman
 
+## June 6 - Sprint Durian: Hosted by Song 
 * Send emails with AWS SES
 * Discord OAuth Integration
+
+## June 1 - Sprint Cantaloupe: Hosted by Herman
+**Moving Sprint to Saturday Evening**
+* 5 dependabot updates
+* CLI updated to hide package-lock.json during review
+* Add JS4 information to c0d3.com
+* PR# 826 - Fix 404 bug with `useRouter`
+* PR# 823 - add comments to lines feature
+* PR# 818 - Fixed footer
+
 
 ## May 25 - Sprint Banana: Hosted by Charles
 
