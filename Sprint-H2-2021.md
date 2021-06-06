@@ -32,10 +32,14 @@ GOAL: Improve Existing Experience
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
 
-
-## June 6 - Sprint Durian: Hosted by Song 
+## June 12 - Sprint E
+Goals - 
 * Send emails with AWS SES
 * Discord OAuth Integration
+
+## June 5 - Sprint Durian: Hosted by Song 
+* 3 Dependabot updates
+* Update fetchpolicy - Solves a bug where number of submissions was rendering incorrectly because data was taken from cache instead of from the network.
 
 ## June 1 - Sprint Cantaloupe: Hosted by Herman
 **Moving Sprint to Saturday Evening**
