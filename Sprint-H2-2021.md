@@ -34,11 +34,12 @@ GOAL: Improve Existing Experience
 ### Potential features:
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
+ * Discord Oauth integration
 
 ## June 12 - Sprint ElderBerry: Hosted by Alex
 Goals - 
 * Send emails with AWS SES
-* Discord OAuth Integration
+* Lesson Migration from Notion
 
 ## June 5 - Sprint Durian: Hosted by Song 
 * 3 Dependabot updates
