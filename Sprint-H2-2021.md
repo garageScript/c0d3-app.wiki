@@ -1,0 +1,64 @@
+GOAL: Improve Existing Experience
+
+[Stats](https://github.com/garageScript/c0d3-app/wiki)
+
+* TODO: 
+  - [x] Allow anonymous users to view the curriculum
+  * Content Improvements  
+    * Git problems -- make git games!
+    * after js3, people stop js4, classes are hard in js4, section on OOP
+    * async await, and testing with async await 
+    * Are you a windows user? link to chatroom to windows chatroom  
+    * setting up webpack/babel, needs more info on it
+    * module on tests
+    * Messaging
+      * People don't like (to address)
+        * Recursion
+      * change messaging on landing page
+  * Improve CLI -- better detection against bad submissions, no for/while loops
+  * Review Process
+    * Not being able to comment on reviews -- it should be easier to have a conversation with the reviewer
+      * Add `chat with me` button to comment section of challenge review 
+    * Students disagree with reviewer
+  * Host lesson docs on c0d3 instead of notion
+  * Domain name / server (1 year) gift to students who gets pass JS4
+    * DO's API -> create a server instance for students who complete JS4
+    * Registrar (DNS) API -> buy domain names
+  * Email / notification problem
+    * Segment users - JS0, JS1, JS2... JS6
+  * Add user testimonials on front page
+
+### Potential features:
+ * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
+ * Have CLI check latest version against npm repository
+
+
+## June 6 - Sprint Durian: Hosted by Song 
+* Send emails with AWS SES
+* Discord OAuth Integration
+
+## June 1 - Sprint Cantaloupe: Hosted by Herman
+**Moving Sprint to Saturday Evening**
+* 5 dependabot updates
+* CLI updated to hide package-lock.json during review
+* Add JS4 information to c0d3.com
+* PR# 826 - Fix 404 bug with `useRouter`
+* PR# 823 - add comments to lines feature
+* PR# 818 - Fixed footer
+
+
+## May 25 - Sprint Banana: Hosted by Charles
+
+* 7 Dependabot updates
+* DiffView Component added!
+* Copyright year on footer updated!
+
+
+## May 18 - Sprint Apple: Hosted by Amey
+
+* 10 Dependabot updates
+* Feature Update - Being able to comment on specific lines during submission review
+  * API support and Database Changes
+  * Comment box, thread UI componets
+* If you are learning how to code on your phone, curriculum page should look better for you. :wink:
+* We migrated JS3 away from notion into our own page. The links haven't been updated, so the only way to see this is to [visit this page directly](https://www.c0d3.com/curriculum/lessons/js3/preflight)
