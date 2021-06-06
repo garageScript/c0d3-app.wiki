@@ -1,3 +1,6 @@
+# Sprint Info
+- Weekly on Saturday, 9pm PST.
+
 GOAL: Improve Existing Experience
 
 [Stats](https://github.com/garageScript/c0d3-app/wiki)
@@ -32,7 +35,7 @@ GOAL: Improve Existing Experience
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
 
-## June 12 - Sprint E
+## June 12 - Sprint ElderBerry: Hosted by Alex
 Goals - 
 * Send emails with AWS SES
 * Discord OAuth Integration
