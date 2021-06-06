@@ -1,5 +1,3 @@
-# SPRINT C0D3 ENGINEERS
-
 # Sprint H1 2021 Complete!
 
 [View Sprint H2 2021](https://github.com/garageScript/c0d3-app/wiki/Sprint-H2-2021)
