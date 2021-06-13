@@ -36,10 +36,21 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration
 
-## June 12 - Sprint ElderBerry: Hosted by Alex
+
+## June 19 - Sprint Fig: Hosted by Charles
 Goals - 
 * Send emails with AWS SES
-* Lesson Migration from Notion
+* Start proofreading self-hosted lessons
+
+## June 12 - Sprint ElderBerry: Hosted by Alex
+Goals - 
+* Send emails with AWS SES (WIP)
+* Lesson Migration from Notion (first draft done)
+
+* 11 Dependabot updates
+* First draft of self-hosted lessons is [ready](https://github.com/garageScript/c0d3-app/issues/555#issuecomment-855799622)
+* Learn document is self-hosted in production
+* Preparation for submission comments (backend changes and refactor of common components)
 
 ## June 5 - Sprint Durian: Hosted by Song 
 * 3 Dependabot updates
