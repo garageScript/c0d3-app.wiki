@@ -41,9 +41,9 @@ GOAL: Improve Existing Experience
 * 10 Dependabot updates
 * Mailgun replaced with AWS SES!!
 * Goals
- * use Caprover on our DO droplet for easier deployment
- * continue proofreading self-hosted lessons
- * upgrade NextJS from 10 to 11
+ - use Caprover on our DO droplet for easier deployment
+ - continue proofreading self-hosted lessons
+ - upgrade NextJS from 10 to 11
 
 ## June 19 - Sprint Fig: Hosted by Charles
 Goals - 
