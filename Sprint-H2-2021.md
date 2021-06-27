@@ -37,18 +37,31 @@ GOAL: Improve Existing Experience
  * Discord Oauth integration
  * provide link for any users to submit PRs for lesson content changes. Example - link at bottom of this page: https://chakra-ui.com/docs/features/style-props
 
+## July 3 - Sprint Honeydew:  Hosted by Guilherme
+
 ## June 26 - Sprint Grapefruit: Hosted by Herman
-* 10 Dependabot updates
-* Mailgun replaced with AWS SES!!
 * Goals
- - use Caprover on our DO droplet for easier deployment
- - continue proofreading self-hosted lessons
- - upgrade NextJS from 10 to 11
+ - continue proofreading self-hosted lessons 
+ - continue working on Discord bot
+
+* Herman to look at and explain current Sentry.IO setup. 
+
+* 13 Dependabot updates
+* Backend update to have `overwritten` as submission status
+* Continuation of deprecating mattermost on backend. 
+* Bump jest to v27.0.5
+
+
 
 ## June 19 - Sprint Fig: Hosted by Charles
 Goals - 
 * Send emails with AWS SES
 * Start proofreading self-hosted lessons
+
+* 10 dependabot updates.
+* Mailgun replaced with AWS SES!!
+* use Caprover on our DO droplet for easier deployment
+* upgrade NextJS from 10 to 11
 
 ## June 12 - Sprint ElderBerry: Hosted by Alex
 
