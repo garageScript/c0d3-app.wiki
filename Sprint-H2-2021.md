@@ -40,13 +40,12 @@ GOAL: Improve Existing Experience
 ## July 3 - Sprint Honeydew:  Hosted by Guilherme
 
 ## June 26 - Sprint Grapefruit: Hosted by Herman
-* Goals
- - continue proofreading self-hosted lessons 
- - continue working on Discord bot
-
-* Herman to look at and explain current Sentry.IO setup. 
+*  Goals
+    * continue proofreading self-hosted lessons 
+    * continue working on Discord bot
 
 * 13 Dependabot updates
+* Herman to look at and explain current Sentry.IO setup. 
 * Backend update to have `overwritten` as submission status
 * Continuation of deprecating mattermost on backend. 
 * Bump jest to v27.0.5
