@@ -38,12 +38,12 @@ GOAL: Improve Existing Experience
 
 ## July 10 - Sprint Jackfruit: Hosted by Thomas
 *  Goals
-  * continue proofreading self-hosted lessons 
-  * continue working on Discord bot
-  * improve our app error logging
+   * continue proofreading self-hosted lessons 
+   * continue working on Discord bot
+   * improve our app error logging
      * fix sentry integration
      * trial log drain setup
-  * improve graphql test mock data types
+   * improve graphql test mock data types
 
 ## July 3 - Sprint Honeydew:  Hosted by Guilherme
 * New team members!
