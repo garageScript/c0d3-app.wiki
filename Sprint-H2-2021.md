@@ -35,9 +35,23 @@ GOAL: Improve Existing Experience
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
  * Discord Oauth integration
- * provide link for any users to submit PRs for lesson content changes. Example - link at bottom of this page: https://chakra-ui.com/docs/features/style-props
+
+## July 10 - Sprint Jackfruit: Hosted by Thomas
+*  Goals
+  * continue proofreading self-hosted lessons 
+  * continue working on Discord bot
+  * improve our app error logging
+     * fix sentry integration
+     * trial log drain setup
+  * improve graphql test mock data types
 
 ## July 3 - Sprint Honeydew:  Hosted by Guilherme
+* New team members!
+  * [tomrule007](https://github.com/tomrule007)
+  * [bilge](https://www.c0d3.com/profile/bilge)
+* agreed on replacing lodash's `_.get` with the coalescing chain operator `?.` on our codebase
+* new submission selector in review and challenges pages for viewing past submissions
+* 12 Dependabot updates
 
 ## June 26 - Sprint Grapefruit: Hosted by Herman
 *  Goals
