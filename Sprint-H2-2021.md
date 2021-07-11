@@ -36,14 +36,21 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration
 
-## July 10 - Sprint Jackfruit: Hosted by Thomas
-*  Goals
-   * continue proofreading self-hosted lessons 
-   * continue working on Discord bot
-   * improve our app error logging
-     * fix sentry integration
-     * trial log drain setup
+
+## July 17 - Sprint Kiwi: Hosted by Alex
+* Goals
+   * solve self-hosted lessons importing into current curriculum page.
+   * continue working on Discord bot - Try to get Next-auth working.
    * improve graphql test mock data types
+   * Debug failing tests in components/ChallengeMaterial.test.js when not run in band on some machines
+   * Solve setting UTC timezone for test environment on windows 
+   
+
+## July 10 - Sprint Jackfruit: Hosted by Thomas
+* setup Logflare as our logdrain for vercel (with alerts coming to discord)
+* refactor challenge status messages to handle our new multiple submissions
+* Setup sentry.io logging for our server side code
+* Improved mobile view layout on curriculum page reducing white space
 
 ## July 3 - Sprint Honeydew:  Hosted by Guilherme
 * New team members!
