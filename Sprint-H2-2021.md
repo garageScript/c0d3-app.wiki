@@ -41,8 +41,8 @@ GOAL: Improve Existing Experience
    * Integrate self-hosted lessons into current curriculum page.
    * Try to get oauth working.
    * Improve graphql test mock data types.
-   * Debug failing tests in components/ChallengeMaterial.test.js when not run in band on some machines
-   * Solve setting UTC timezone for test environment on windows 
+   * Debug failing tests in components/ChallengeMaterial.test.js when not run in band on some machines.
+   * Solve setting UTC timezone for test environment on windows. 
 
 
 ## July 17 - Sprint Kiwi: Hosted by Alex
