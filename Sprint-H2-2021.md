@@ -36,6 +36,16 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration
 
+## July 31 - Sprint Mango: Hosted by Amay
+* Goals
+   * Add testing challenges to curriculum, and practice exercises for some topics that don't have them
+   * Integrate self-hosted lessons into current curriculum page.
+   * Try to get oauth working.
+   * Improve graphql test mock data types.
+   * Debug failing tests in components/ChallengeMaterial.test.js when not run in band on some machines.
+   * Solve setting UTC timezone for test environment on windows. 
+
+
 ## July 24 - Sprint Lime: Hosted by Charles
 * Goals
    * Integrate self-hosted lessons into current curriculum page.
@@ -43,7 +53,11 @@ GOAL: Improve Existing Experience
    * Improve graphql test mock data types.
    * Debug failing tests in components/ChallengeMaterial.test.js when not run in band on some machines.
    * Solve setting UTC timezone for test environment on windows. 
-
+* Changes
+   * 9 dependabot updates
+   * Updates the way we check if lesson has passed (due to new multiple submissions feature)
+   * Some UI improvements to our form fields and redirects an old broken route
+   * Added robots.txt spec to our website and a nice Apple touch icon 
 
 ## July 17 - Sprint Kiwi: Hosted by Alex
 * Goals
