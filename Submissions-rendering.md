@@ -56,11 +56,9 @@ Unsurprisingly, adding new comment means pushing its line number to the state.
 
 **Potential improvements**:
 
-- Add a way to edit/remove comments 
-  [issue](https://github.com/garageScript/c0d3-app/issues/893)
+- Add a way to edit/remove comments. [Issue](https://github.com/garageScript/c0d3-app/issues/893).
 
-- Improve comment editor
-  [issue](https://github.com/garageScript/c0d3-app/issues/894)
+- Improve comment editor. [Issue](https://github.com/garageScript/c0d3-app/issues/894).
 
 ## CommentBox
 
@@ -81,12 +79,11 @@ is updated it triggers rerender, and a new comment appears on your screen.
 - Use
   [optimistic response](https://www.apollographql.com/docs/react/performance/optimistic-ui/)
   for adding a comment. This way you don't need to wait for round trip to our
-  server and back
+  server and back.
 
-- Make converstaion state persistent 
-  [issue](https://github.com/garageScript/c0d3-app/issues/929)
+- Make converstaion state persistent. [Issue](https://github.com/garageScript/c0d3-app/issues/929).
 
-- Modify only one submission instead of rewriting the whole query
+- Modify only one submission instead of rewriting the whole query.
 
 ## Rendering of previous submissions
 
@@ -112,6 +109,5 @@ time).
 **Potential improvements**:
 
 - Refactor ChallengeMaterial. Split into smaller components and maybe use
-  context to avoid unnecessary prop drilling
-- Add color highlighting to previous iterations
-  [issue](https://github.com/garageScript/c0d3-app/issues/937)
+  context to avoid unnecessary prop drilling.
+- Add color highlighting to previous iterations. [Issue](https://github.com/garageScript/c0d3-app/issues/937).
