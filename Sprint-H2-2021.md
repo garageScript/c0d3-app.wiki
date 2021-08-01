@@ -36,14 +36,6 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration
 
-## July 24 - Sprint Lime: Hosted by Charles
-* Goals
-   * Integrate self-hosted lessons into current curriculum page.
-   * Try to get oauth working.
-   * Improve graphql test mock data types.
-   * Debug failing tests in components/ChallengeMaterial.test.js when not run in band on some machines.
-   * Solve setting UTC timezone for test environment on windows. 
-
 ## August 7 - Sprint Nectarine: Hosted by Amay
 * Goals
    * Merge [Sentry logging update](https://github.com/garageScript/c0d3-app/pull/985) and [Hydration Bugfix](https://github.com/garageScript/c0d3-app/pull/977)
