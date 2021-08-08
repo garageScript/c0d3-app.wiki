@@ -36,9 +36,23 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration
 
-## August 7 - Sprint Nectarine: Hosted by Amay
+## August 14 - Sprint Orange: Hosted by Tom
 * Goals
-   * Merge [Sentry logging update](https://github.com/garageScript/c0d3-app/pull/985) and [Hydration Bugfix](https://github.com/garageScript/c0d3-app/pull/977)
+   * Try to get oauth working.
+   * Integrate self-hosted lessons into current curriculum page.
+   * Improve graphql test mock data types.
+   * Debug failing tests in components/ChallengeMaterial.test.js when not run in band on some machines.
+   * Solve setting UTC timezone for test environment on windows. 
+
+## August 7 - Sprint Nectarine: Hosted by Amay
+* Accomplishments
+  * Merged last sprint's pending pull requests: [Sentry logging update](https://github.com/garageScript/c0d3-app/pull/985) and [Hydration Bugfix](https://github.com/garageScript/c0d3-app/pull/977)
+  * New Feature! Reviewing input textarea now resizes as you type, solving a pet peeve of many of our students!
+    * ![TEXTAREA](https://user-images.githubusercontent.com/17365077/128428111-8720c746-efc0-41fd-a791-567b71b0078a.gif)
+  * Login and Signup pages loads FASTER now because they are now generated statically!
+    * This also makes our snapshots testing easier to write and runs faster.
+  * Upgraded tests to use prisma's deep mock for database data mocking!
+* Goals
    * Try to get oauth working.
    * Integrate self-hosted lessons into current curriculum page.
    * Improve graphql test mock data types.
