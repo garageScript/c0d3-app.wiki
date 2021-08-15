@@ -35,7 +35,7 @@ GOAL: Improve Existing Experience
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
  * Discord Oauth integration
-## August 21 - Sprint Pomegranate: Hosted by _____
+## August 21 - Sprint Pomegranate: Hosted by cko
 * Goals
    * Try to get oauth working.
    * Integrate self-hosted lessons into current curriculum page.
