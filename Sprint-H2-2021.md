@@ -38,7 +38,6 @@ GOAL: Improve Existing Experience
 ## August 21 - Sprint Pomegranate: Hosted by _____
 * Goals
    * Try to get oauth working.
-      - [ ] __________
    * Integrate self-hosted lessons into current curriculum page.
       - [ ] Add slug field to Lessons (allow pretty lesson urls & ability to link mdx lesson content to lesson)
       - [ ] Write tests for `[sublesson]` page and SSG utility functions
