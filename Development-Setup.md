@@ -35,23 +35,9 @@ To begin we will need to set up the code base on your own machine. To do this we
 
 3. Build docker images. Go to docker directory (`cd docker`) and type `docker-compose build`. It will take some time for docker to pull and install everything. In the end you will have one container with a postgres database and one container for mattermost. 
 
-4. Prepare volume directories. Volumes are mappings from containers to your local machine.
+4. Now you can start the docker containers with `docker-compose up -d`. To stop all containers run `docker-compose down`.
 
-  ```sh
-  mkdir -pv ./volumes/app/mattermost/{data,logs,config,plugins,client-plugins}
-  sudo chown -R 2000:2000 ./volumes/app/mattermost/
-  ```
-5. Now you can start the docker containers with `docker-compose up -d`. To stop all containers run `docker-compose down`.
-
-6. Go back to the root directory (`cd ..`) and run `yarn db:init` to create the development database with fake data, needed to run the app. When prompted to reset the database just confirm by pressing `y`.
-
-### Configure Mattermost
-
-1. When you open [http://localhost:8000](http://localhost:8000), you will be greeted with the mattermost login page. Enter any email (this setup won't have an SMTP server, so no actual mails will be sent). First user automatically becomes the server admin. Create new team and enable use of personal access tokens *System Console > Integrations > Custom Integrations*.
-
-2. Generate a personal access token. Close system console, go to team chat (town square) and click on three horizontal bars near your name *Account settings > Security* , then `generate personal access token`. This value will be used as MATTERMOST_ACCESS_TOKEN.
-
-3. Allow new users to join your team. As mattermost admin go to *Team settings/Allow any user with an account on this server to join this team*. 
+5. Go back to the root directory (`cd ..`) and run `yarn db:init` to create the development database with fake data, needed to run the app. When prompted to reset the database just confirm by pressing `y`.
 
 ### Start the app
 
