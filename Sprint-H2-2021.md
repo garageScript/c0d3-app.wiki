@@ -35,8 +35,31 @@ GOAL: Improve Existing Experience
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
  * Discord Oauth integration
-
+## August 21 - Sprint Pomegranate: Hosted by _____
+* Goals
+   * Try to get oauth working.
+      - [ ] __________
+   * Integrate self-hosted lessons into current curriculum page.
+      - [ ] Add slug field to Lessons (allow pretty lesson urls & ability to link mdx lesson content to lesson)
+      - [ ] Write tests for `[sublesson]` page and SSG utility functions
+      - [ ] update db to point to new lesson page
+   * Complete markdown-toolbar for MdInput Component [#1013](https://github.com/garageScript/c0d3-app/pull/1013)
+      - [ ] add hotkey support
+      - [ ] multiline support
+      - [ ] correctly update highlighted text
+      - [ ] write tests
+   * Improve graphql test mock data types.
+   * Debug failing tests in components/ChallengeMaterial.test.js when not run in band on some machines.
+   * Solve setting UTC timezone for test environment on windows. 
 ## August 14 - Sprint Orange: Hosted by Tom
+* New team member! Welcome [InerLeeLofgren](https://github.com/InerLeeLofgren)
+* Accomplishments
+  * 5 dependabot updates
+  * New feature: `login` page return from redirect! Automaticaly return users to original page after logging back in <br> _Example: Logged out user visits `/review/[lesson]` -> gets redirected to `login` -> after login automatically returns to  `/review/[lesson]` (see pr [#1033](https://github.com/garageScript/c0d3-app/pull/1033) for details)_
+  * Improved UI/UX: submission iteration buttons now show the status of the submission with the outline color and selected submission with the solid color fill. <br>
+![submission button states](https://user-images.githubusercontent.com/20666236/129456623-14b822f9-6bc9-40a7-846b-3f8c1712255f.png) <br> _See pr [#1036](https://github.com/garageScript/c0d3-app/pull/1036) for details_
+  * Refactor/Migration: Renamed Lesson field `isPassed` to `passedAt` and converted to Date type to correctly represent that it was holding a timestamp and not a boolean value. Also removed extra unused fields `isTeaching` & `isEnrolled` [YAGNI!](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)  (See pr [#988]( https://github.com/garageScript/c0d3-app/pull/988) for details)
+  * Improved DX (Developer Experience): Added support for nextjs eslint plugin for nextjs specific hints (See pr [#1032](https://github.com/garageScript/c0d3-app/pull/1032) for details)
 * Goals
    * Try to get oauth working.
    * Integrate self-hosted lessons into current curriculum page.
