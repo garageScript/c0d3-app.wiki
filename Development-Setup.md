@@ -33,23 +33,23 @@ To begin we will need to set up the code base on your own machine. To do this we
 
 2. Copy and rename the `.env.example` file to `.env` in your c0d3-app directory (on Linux and MacOS this can be done with `cp .env.example .env`). That file already contains the correct database environment variables for the docker container we use for development. For the API keys ask in engineering chat. Port numbers are completely arbitrary, as long as docker-compose.yml is consistent with this .env file you're good. **Never commit the `.env` file as it may contain secret API keys.**
 
-3. Build docker images. Go to docker directory (`cd docker`) and type `docker-compose build`. It will take some time for docker to pull and install everything. In the end you will have one container with a postgres database and one container for mattermost. 
+3. Now you can start the docker containers with `yarn db:up`. It will take some time for docker to pull and install everything, but at the end you will have a PostgreSQL container up and running. To stop all containers run `yarn db:down`, and to delete all the container data you can use `yarn db:down -v`.
 
-4. Now you can start the docker containers with `docker-compose up -d`. To stop all containers run `docker-compose down`.
-
-5. Go back to the root directory (`cd ..`) and run `yarn db:init` to create the development database with fake data, needed to run the app. When prompted to reset the database just confirm by pressing `y`.
+4. Now run `yarn db:init` to create the development database with fake data, needed to run the app. When prompted to reset the database just confirm by pressing `y`.
 
 ### Start the app
 
-Start the app by running `PORT=4000 yarn dev`. If everything went right you will see the landing page. There are three premade users: 
+Start the app by running `yarn dev`. If everything went right you will see the landing page running at `http://localhost:3000`. 
+
+There are three premade users: 
   - `admin:password` (admin, passed all lessons, can review submissions) 
   - `leetcoder:password` (passed all lessons, has a submission for each challenge, gave stars for admin user)
   - `newbie:password` (fresh new user).
 
 To submit challenges through the c0d3 cli:
 1. Logout `c0d3 logout`.
-2. Login to your local server `c0d3 login --url http://localhost:4000/api/graphql`.
-3. Submit your code `c0d3 submit --url http://localhost:4000/api/graphql`
+2. Login to your local server `c0d3 login --url http://localhost:3000/api/graphql`.
+3. Submit your code `c0d3 submit --url http://localhost:3000/api/graphql`
 It should be visible on your local setup.
 
 To connect to postgres database inside container:
