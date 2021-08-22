@@ -34,10 +34,12 @@ GOAL: Improve Existing Experience
 ### Potential features:
  * API `/auth` will look at the cookie or off token header and send back user information. Challenges: Express-Session is only enabled on `api/graphql`. We need to turn off CORS for this route to enable access for c0d3.com students. 
  * Have CLI check latest version against npm repository
- * Discord Oauth integration
-## August 28 - Sprint Rambutan
+ * Discord Oauth integration - research NextAuth for possible integration
+ * settings page
+
+## August 28 - Sprint Rambutan - hosted by Prox
 * Goals
-   * Try to get oauth working.
+   * Try to get oauth working
    * Integrate self-hosted lessons into current curriculum page.
       - [ ] Write tests for `[sublesson]` page and SSG utility functions
       - [ ] update db to point to new lesson page
@@ -53,9 +55,10 @@ GOAL: Improve Existing Experience
 ## August 21 - Sprint Pomegranate: hosted by cko
 * Accomplishments
    * 13 dependabot updates
-   * added slug field to lesson (for example, url is now /curriculum/js5 instead of /curriculum/24)
+   * added slug field to lesson (for example, url is now /curriculum/js5 instead of /curriculum/24) - dev environment more closely matches production
+   * reduced number of requests by 50% by removing all the unnecessary fetch requests in challenge review count
    * discord bot updated to use lesson slug urls
-   * reorganized validation code
+   * reorganized validation code in helper folder
    * removed outdated steps from development setup wiki
 
 ## August 14 - Sprint Orange: Hosted by Tom
