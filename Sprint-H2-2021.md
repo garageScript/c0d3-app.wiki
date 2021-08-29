@@ -37,11 +37,28 @@ GOAL: Improve Existing Experience
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
 
+## September 4 - Sprint Starfruit - Hosted by tomrule007
+
+
 ## August 28 - Sprint Rambutan - hosted by Prox
+* Accomplishments
+   * 11 dependabotbot updates
+   * tomrule007 updated as on contributor to C0d3
+   * Self hosted lessons
+      * need to address 500 errors
+         * Possible permission issue with vercel lambda functions. 
+         * Query from github alternative - research
+   * Remove duplicate types in @Types
+   * PNG Version of assets for Discord bot
+   * Custom hook useBreakpoint - implemented in LessonTitleCard
+   * Created url to connect discord to c0d3.com account - [Discord oauth Link](https://discord.com/oauth2/authorize?client_id=845470281283665970&redirect_uri=https%3A%2F%2Fc0d3.com%2Fapi%2Fauth%2Fcallback%2Fdiscord&response_type=code&scope=identify%20email%20guilds.join%20gdm.join)
+* Process
+   * Remove goals to issue board - central location
+
 * Goals
-   * Try to get oauth working
+   * Try to get oauth working - Backend in place
    * Integrate self-hosted lessons into current curriculum page.
-      - [ ] Write tests for `[sublesson]` page and SSG utility functions
+      - [x] Write tests for `[sublesson]` page and SSG utility functions
       - [ ] update db to point to new lesson page
    * Complete markdown-toolbar for MdInput Component [#1013](https://github.com/garageScript/c0d3-app/pull/1013)
       - [ ] add hotkey support
