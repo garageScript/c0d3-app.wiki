@@ -36,10 +36,20 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
+## September 11 - Sprint Tomato - Hosted by ________
 
 ## September 4 - Sprint Starfruit - Hosted by tomrule007
-
-
+* Accomplishments
+   * 1 dependabotbot update
+   * Discord connect page is complete [PR #1102](https://github.com/garageScript/c0d3-app/pull/1102)
+      * users can now goto https://www.c0d3.com/discord/connect and link their discord account to their c0d3 account (response page is still a work in progress)
+      * This will allow future features like c0d3 bot sending direct message notifications and profile page displaying users discord username / avatar. <br> _\*Waiting on response page / profile integration before making it a live part of the signup/login user flow._
+   * `userInfo` graphQL query now returns user discord name / avatarURL [PR #1101](https://github.com/garageScript/c0d3-app/pull/1101)
+      * first step of integrating discord information into profile page 
+   * Update `posthog` analytics to use `NEXT_PUBLIC_*` prefix environment variable [PR #1103](https://github.com/garageScript/c0d3-app/pull/1103)
+      * Next.js strips all prefixed keys from hitting the frontend as an extra security step which was preventing our user analytics data from flowing
+   * Refactor comment input box write/preview buttons to be bootstrap tab nav buttons [PR #1107](https://github.com/garageScript/c0d3-app/pull/1107)
+      * Also includes minor change adding placeholder text to preview mode and minHeight to preview mode to reduce layout shifts when switching between write and preview mode. 
 ## August 28 - Sprint Rambutan - hosted by Prox
 * Accomplishments
    * 11 dependabotbot updates
