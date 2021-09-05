@@ -36,11 +36,11 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
-## September 11 - Sprint Tomato - Hosted by ________
+## September 11 - Sprint Tomato - Hosted by Amay
 
 ## September 4 - Sprint Starfruit - Hosted by tomrule007
 * Accomplishments
-   * 1 dependabotbot update
+   * 3 dependabotbot update
    * Discord connect page is complete [PR #1102](https://github.com/garageScript/c0d3-app/pull/1102)
       * users can now goto https://www.c0d3.com/discord/connect and link their discord account to their c0d3 account (response page is still a work in progress)
       * This will allow future features like c0d3 bot sending direct message notifications and profile page displaying users discord username / avatar. <br> _\*Waiting on response page / profile integration before making it a live part of the signup/login user flow._
