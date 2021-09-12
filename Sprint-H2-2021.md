@@ -37,6 +37,10 @@ GOAL: Improve Existing Experience
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
 ## September 11 - Sprint Tomato - Hosted by Amay
+* Accomplishments! 4 PRs merged, 4 dependabot uptase
+  * Verified c0d3.com with Google Search! (But, no data)
+  * Fully migrated to self hosted lessons!
+* Received our first content change PR
 
 ## September 4 - Sprint Starfruit - Hosted by tomrule007
 * Accomplishments
