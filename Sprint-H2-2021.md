@@ -36,8 +36,11 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
+
+## September 18 - Sprint [Ugni](https://en.wikipedia.org/wiki/Ugni) - Hosted by Charles
+
 ## September 11 - Sprint Tomato - Hosted by Amay
-* Accomplishments! 4 PRs merged, 4 dependabot uptase
+* Accomplishments! 4 PRs merged, 4 dependabot updates
   * Verified c0d3.com with Google Search! (But, no data)
   * Fully migrated to self hosted lessons!
 * Received our first content change PR
