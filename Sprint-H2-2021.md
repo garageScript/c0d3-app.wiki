@@ -23,7 +23,6 @@ GOAL: Improve Existing Experience
     * Not being able to comment on reviews -- it should be easier to have a conversation with the reviewer
       * Add `chat with me` button to comment section of challenge review 
     * Students disagree with reviewer
-  * Host lesson docs on c0d3 instead of notion
   * Domain name / server (1 year) gift to students who gets pass JS4
     * DO's API -> create a server instance for students who complete JS4
     * Registrar (DNS) API -> buy domain names
@@ -37,7 +36,12 @@ GOAL: Improve Existing Experience
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
 
+## September 25 - Sprint Valencia Orange - Hosted by Tom
+
 ## September 18 - Sprint [Ugni](https://en.wikipedia.org/wiki/Ugni) - Hosted by Charles
+* Accomplishments - 2 PRs merged
+  * You can now see your Discord info - go to c0d3.com/discord/connect, complete the auth flow, then go to c0d3.com/profile/<username>
+  * typo fix on review challenge page
 
 ## September 11 - Sprint Tomato - Hosted by Amay
 * Accomplishments! 4 PRs merged, 4 dependabot updates
@@ -47,7 +51,7 @@ GOAL: Improve Existing Experience
 
 ## September 4 - Sprint Starfruit - Hosted by tomrule007
 * Accomplishments
-   * 3 dependabotbot update
+   * 3 dependabot update
    * Discord connect page is complete [PR #1102](https://github.com/garageScript/c0d3-app/pull/1102)
       * users can now goto https://www.c0d3.com/discord/connect and link their discord account to their c0d3 account (response page is still a work in progress)
       * This will allow future features like c0d3 bot sending direct message notifications and profile page displaying users discord username / avatar. <br> _\*Waiting on response page / profile integration before making it a live part of the signup/login user flow._
@@ -59,7 +63,7 @@ GOAL: Improve Existing Experience
       * Also includes minor change adding placeholder text to preview mode and minHeight to preview mode to reduce layout shifts when switching between write and preview mode. 
 ## August 28 - Sprint Rambutan - hosted by Prox
 * Accomplishments
-   * 11 dependabotbot updates
+   * 11 dependabot updates
    * tomrule007 updated as on contributor to C0d3
    * Self hosted lessons
       * need to address 500 errors
