@@ -35,7 +35,8 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
-## October 2 - Sprint Watermelon - Hosted by 
+## October 2 - Sprint Watermelon - Hosted by Iner
+
 ## September 25 - Sprint Valencia Orange - Hosted by Tom
 * Accomplishments - 1 PR merged 
   * Refactored logout component into separate component. This allows the discord connect page can use it without duplicating code. [#1132](https://github.com/garageScript/c0d3-app/pull/1132) 
