@@ -35,8 +35,11 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
-
+## October 2 - Sprint Watermelon - Hosted by 
 ## September 25 - Sprint Valencia Orange - Hosted by Tom
+* Accomplishments - 1 PR merged 
+  * Refactored logout component into separate component. This allows the discord connect page can use it without duplicating code. [#1132](https://github.com/garageScript/c0d3-app/pull/1132) 
+  * Settled on a new functional api design for the upcoming markdown toolbar feature. [Design docs](https://github.com/garageScript/c0d3-app/issues/1125) and [proof of concept code sandbox](https://codesandbox.io/s/epic-silence-k8bz0?file=/src/App.js)
 
 ## September 18 - Sprint [Ugni](https://en.wikipedia.org/wiki/Ugni) - Hosted by Charles
 * Accomplishments - 2 PRs merged
