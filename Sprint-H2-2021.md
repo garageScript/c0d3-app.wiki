@@ -35,7 +35,12 @@ GOAL: Improve Existing Experience
  * Have CLI check latest version against npm repository
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
+
+## October 9 - Sprint Ximenia - Hosted by Amay
+
 ## October 2 - Sprint Watermelon - Hosted by Iner
+* Accomplishments - 1 PR Merged
+  * Feature/react managed undo - Allows undo functionality within MdInput component on the Review Page
 
 ## September 25 - Sprint Valencia Orange - Hosted by Tom
 * Accomplishments - 1 PR merged 
