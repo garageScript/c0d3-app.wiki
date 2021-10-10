@@ -36,6 +36,8 @@ GOAL: Improve Existing Experience
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
 
+## October 16 - Sprint Yuzu - Hosted by Amay
+
 ## October 9 - Sprint Ximenia - Hosted by Amay
 * Accomplishments - 0 PRs Merged
 
