@@ -37,6 +37,7 @@ GOAL: Improve Existing Experience
  * settings page
 
 ## October 9 - Sprint Ximenia - Hosted by Amay
+* Accomplishments - 0 PRs Merged
 
 ## October 2 - Sprint Watermelon - Hosted by Iner
 * Accomplishments - 1 PR Merged
