@@ -37,6 +37,8 @@ GOAL: Improve Existing Experience
  * settings page
 
 ## October 16 - Sprint Yuzu - Hosted by Amay
+* Accomplishments - 1 PR Merged
+  * Markdown toolbar to teach you markdown!
 
 ## October 9 - Sprint Ximenia - Hosted by Amay
 * Accomplishments - 0 PRs Merged
