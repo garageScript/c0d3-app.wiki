@@ -36,7 +36,12 @@ GOAL: Improve Existing Experience
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
 
+## Oct 30 - Hosted by Amay
+
 ## October 23 - Sprint [Zucchini](https://en.wikipedia.org/wiki/Zucchini) - Hosted by Charles
+* Accomplishments - 2 PRs Merged
+  * Allow robots to index /profile/<user> pages
+  * Fixed time/date related failing snapshot tests
 
 ## October 16 - Sprint Yuzu - Hosted by Amay
 * Accomplishments - 1 PR Merged
