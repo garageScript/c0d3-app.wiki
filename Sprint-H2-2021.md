@@ -1,10 +1,14 @@
 # Sprint Info
 - Weekly on Saturday, 9pm PST.
 
-GOAL: Improve Existing Experience
-
 # Summary ( May 18 - Oct30)
 This sprint, we have accomplished ALOT! We have bulletpoints and some pictures!
+
+When we started up, our goal was:
+> GOAL: Improve Existing Experience
+
+And we did that! We observed students and solved issues that we thought would improve their learning experience.
+
 * Migrated all lesson docs from notion to our self hosted curriculum
   * ![Migrate all lesson docs from notion to our self hosted curriculum](https://user-images.githubusercontent.com/686933/139568411-c4af8710-e9d0-4371-a802-43f8ac41f874.png)
 * Mobile support
