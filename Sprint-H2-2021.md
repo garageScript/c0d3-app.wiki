@@ -37,6 +37,11 @@ GOAL: Improve Existing Experience
  * settings page
 
 ## Oct 30 - Hosted by Amay
+* Accomplishments - 9 PRs merged
+  * Discord modal - Force students to connect with Discord account.
+  * Prepare repository to upgrade to TypeScript 4.4 - try catch did not have error type, added it in
+  * Seed data to contain proper links (remove notion)
+  * Add header links
 
 ## October 23 - Sprint [Zucchini](https://en.wikipedia.org/wiki/Zucchini) - Hosted by Charles
 * Accomplishments - 2 PRs Merged
