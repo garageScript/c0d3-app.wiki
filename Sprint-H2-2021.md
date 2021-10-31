@@ -4,16 +4,22 @@
 GOAL: Improve Existing Experience
 
 # Summary ( May 18 - Oct30)
-* Migration ALL lesson docs from notion to our self hosted curriculum
+This sprint, we have accomplished ALOT! We have bulletpoints and some pictures!
+* Migrated all lesson docs from notion to our self hosted curriculum
+  * ![Migrate all lesson docs from notion to our self hosted curriculum](https://user-images.githubusercontent.com/686933/139568411-c4af8710-e9d0-4371-a802-43f8ac41f874.png)
 * Mobile support
-* Inline code submission review (with threads!)
-* Completed Mattermost deprecation and migrated to discord
-* Discord Bot - Updates corresponding discord room on user submission / lesson passing
+  * ![Mobile support](https://user-images.githubusercontent.com/686933/139568446-aad23cff-0488-4219-a711-d4e2abf17144.png)
+* Inline code submission review (with threads!) AND improved TextArea with markdown UI
+  * ![Editior, Inline code submission review (with threads!)](https://user-images.githubusercontent.com/686933/139568499-46a92081-a1cf-434c-9362-7004b90f7aca.png)
+* Completed Mattermost deprecation and migrated to discord and launched our Discord Bot that updates corresponding discord room on user submission / lesson passing
+  * ![Discord Bot ](https://user-images.githubusercontent.com/686933/139568527-378efccf-2edd-49e0-8c6f-27636a0de260.png)
 * View past submissions (previously only 1 submission could be viewed, there were no history)
-* Infrastructure - Sentry.io and logflare
-* Faster rendering
-* Improved TextArea with markdown UI
+  * ![Screenshot from 2021-10-30 21-50-50](https://user-images.githubusercontent.com/686933/139568535-3cae9899-14bf-49cc-9432-c3aef291d525.png)
+* Infrastructure Improvements:
+  * Sentry.io, Logflare, Posthog integration
+  * Faster rendering
 * Discord integration (profile page and connecting discord to c0d3 account)
+  * ![discord](https://user-images.githubusercontent.com/686933/139568584-8b2a0592-bfb0-4404-8490-d8cc215e0be6.png)
 * Allow users to view the curriculum without being logged in.
 
 ## Oct 30 - Hosted by Amay
