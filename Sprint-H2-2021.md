@@ -36,6 +36,18 @@ GOAL: Improve Existing Experience
  * Discord Oauth integration - research NextAuth for possible integration
  * settings page
 
+# Summary ( May 18 - Oct30)
+* Migration ALL lesson docs from notion to our self hosted curriculum
+* Mobile support
+* Inline code submission review (with threads!)
+* Completed Mattermost deprecation and migrated to discord
+* Discord Bot - Updates corresponding discord room on user submission / lesson passing
+* View past submissions (previously only 1 submission could be viewed, there were no history)
+* Infrastructure - Sentry.io and logflare
+* Faster rendering
+* Improved TextArea with markdown UI
+* Discord integration (profile page and connecting discord to c0d3 account)
+
 ## Oct 30 - Hosted by Amay
 * Accomplishments - 9 PRs merged
   * Discord modal - Force students to connect with Discord account.
