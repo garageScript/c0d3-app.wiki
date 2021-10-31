@@ -23,7 +23,7 @@ This sprint, we have accomplished ALOT! We have bulletpoints and some pictures!
 * Allow users to view the curriculum without being logged in.
 
 ## Oct 30 - Hosted by Amay
-* Good news! Tom got a job and will be starting on Monday!
+* Good news! Tom got a job as a Fullstack Software engineer and will be starting on Monday!
 * Accomplishments - 9 PRs merged
   * Discord modal - Force students to connect with Discord account.
   * Prepare repository to upgrade to TypeScript 4.4 - try catch did not have error type, added it in
