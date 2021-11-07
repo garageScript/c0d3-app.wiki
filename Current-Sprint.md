@@ -1,4 +1,4 @@
-### Goals:
+### Goals
 * CLI
   * Have CLI check latest version against npm repository
   * Check for most common student mistakes - ie no for/while loops in JS1,2,3
