@@ -2,6 +2,8 @@
 
 # Sprint Aquarius (Nov 27)
 * Onboarded [our new engineer](https://www.c0d3.com/profile/angs0) 
+* Accomplishments
+  * Allows users to opt out of connecting to Discord and continue using the app without connecting to discord.
 
 ### Goals
 * CLI
