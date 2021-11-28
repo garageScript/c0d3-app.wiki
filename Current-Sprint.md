@@ -1,3 +1,8 @@
+# Sprint Constellations
+
+# Sprint Aquarius (Nov 27)
+* Onboarded [our new engineer](https://www.c0d3.com/profile/angs0) 
+
 ### Goals
 * CLI
   * Have CLI check latest version against npm repository
