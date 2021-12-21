@@ -17,7 +17,7 @@ Best practice to follow
   * Local server must be running on port 3000
 * On front end, instead of using throw, use Sentry.captureException instead. (add API link later)
 * On the back end, use internal logger function to log error to sentry
-* Create a Design Doc for any large or complex issues or features.
+* Create a Design Doc for any large or complex issues or features. Need to figure out why you need one? [Read about Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/). [List of design docs](https://github.com/garageScript/c0d3-app/issues?q=is%3Aopen+is%3Aissue+label%3A%22Design+Doc%22)
 
 # React
 * [If you don't have children please do one self closing tag ](https://reactjs.org/docs/jsx-in-depth.html)
