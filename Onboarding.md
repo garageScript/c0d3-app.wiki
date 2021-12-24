@@ -3,8 +3,7 @@
   * > **PRO TIP** - You should always be improving documentation, no matter who wrote the original document, no matter how new you are, no matter how pro you've become.
 
 # Engineering
-
-* Follow this beautifully written [development setup](https://github.com/garageScript/c0d3-app/wiki/Development-Setup) guide. Please update if any information is outdated.
+* Setting up the codebase: Follow this beautifully written [development setup](https://github.com/garageScript/c0d3-app/wiki/Development-Setup) guide. Please update if any information is outdated.
 
 # Best Practices
 ## Testing
