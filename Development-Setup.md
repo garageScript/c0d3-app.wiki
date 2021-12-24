@@ -35,15 +35,16 @@ To begin we will need to set up the code base on your own machine. To do this we
 
 1. Run `yarn install` to install all of the dependencies needed to run the app. 
 
-2. Copy and rename the `.env.example` file to `.env` in your c0d3-app directory (on Linux and MacOS this can be done with `cp .env.example .env`). That file already contains the correct database environment variables for the docker container we use for development. For the API keys ask in engineering chat. Port numbers are completely arbitrary, as long as docker-compose.yml is consistent with this .env file you're good. **Never commit the `.env` file as it may contain secret API keys.**
+2. Copy and rename the `.env.example` file to `.env` in your c0d3-app directory (on Linux and MacOS this can be done with `cp .env.example .env`). That file already contains the correct database environment variables for the docker container we use for development. Port numbers are completely arbitrary, as long as docker-compose.yml is consistent with this .env file you're good. **Never commit the `.env` file as it may contain secret API keys.**
 
-3. Now you can start the docker containers with `yarn db:up`. It will take some time for docker to pull and install everything, but at the end you will have a PostgreSQL container up and running. To stop all containers run `yarn db:down`, and to delete all the container data you can use `yarn db:down -v`.
+3. Now you can start the docker containers with `yarn db:up`. It will take some time for docker to pull and install everything, but at the end you will have a PostgreSQL container up and running. To stop all containers run `yarn db:down`, and to delete all the container data you can use `yarn db:down -v`. 
+    > If you get an error like `PermissionError` using `yarn db:up`, you may need to open the `package.json` file. Inside the file you will need to add `sudo` into the `yarn db:up` command like this `"db:up": "sudo docker-compose ..."` 
 
-4. Now run `yarn db:init` to create the development database with fake data, needed to run the app. When prompted to reset the database just confirm by pressing `y`.
+4. Now run `yarn db:init` to create the development database with fake data, needed to run the app. `yarn db:init` uses prisma migrations and seedData to initialize the development database. Here is the link to the prisma folder [Prisma](https://github.com/garageScript/c0d3-app/tree/master/prisma). When prompted to reset the database just confirm by pressing `y`.
 
 ### Start the app
 
-Start the app by running `yarn dev`. If everything went right you will see the landing page running at `http://localhost:3000`. 
+Start the app by running `yarn dev`. If everything went right you will see the landing page running at `http://localhost:3000`. To run on a different port (3010) you can do `PORT=3010 yarn dev`. 
 
 There are three premade users: 
   - `admin:password` (admin, passed all lessons, can review submissions) 
