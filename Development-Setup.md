@@ -7,9 +7,13 @@ To begin we will need to set up the code base on your own machine. To do this we
 ## Prerequisites
 
 - [Yarn](https://classic.yarnpkg.com/en/)
+-- Package manager for node, this codebase uses this instead of npm
 - [Node](https://nodejs.org/en/)
+-- An application that runs javascript
 - [Docker](https://docs.docker.com/get-docker/)
+-- Runs applications (Postgres, Node, etc) in containers, for example our Postgres database is run in a container using Docker
 - [Docker-compose](https://docs.docker.com/compose/install/)
+-- Runs applications (Postgres, Node, etc) in containers based off the docker-compose.yaml file. Sample yaml file [Yaml File](https://github.com/garageScript/c0d3-app/blob/master/docker/docker-compose.yml)
 
 ## Instructions
 
