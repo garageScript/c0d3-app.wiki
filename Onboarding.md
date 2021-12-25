@@ -5,6 +5,16 @@
 # Engineering
 * Setting up the codebase: Follow this beautifully written [development setup](https://github.com/garageScript/c0d3-app/wiki/Development-Setup) guide. 
 
+## Reviewing Pull Requests
+Like reading and updating documentation, reviewing pull requests is something you should do from the beginning of your engineering career to the end of your engineering career. When you first join a team, reviewing your teammate's existing pull requests could help you quickly familiarize yourself with what your teammates are working on and gives you a good opportunity to ask questions.
+
+c0d3 team requires **2 engineering approvals** and **passing CI/CD builds** before a pull requests can be merged in.
+
+### [Dependabot(https://github.com/dependabot)
+Dependabot will send us pull requests everytime there are are package updates to make sure all of our libraries are up to date. Make sure to stay on top of dependabot pull requests and help us merge in package updates!
+
+Occassionally, some dependabot updates have breaking changes. [Follow this doc](...) to learn how to fix. 
+
 # Best Practices
 ## Testing
 A list of tips for you!
