@@ -23,7 +23,7 @@ This page is created to document votes taken by the engineering team that involv
   * Every c0d3.com user would have to create 2 accounts (c0d3 and discord)
     * This is a big problem, but may be something we have to deal with
 
-## Vote - [Sprint Ofriedheim](https://github.com/garageScript/c0d3-app/wiki/Sprint-H1-2021#april-6---ofriedheim--hosted-by-accurate-amey)
+## Vote - [Sprint Ofriedheim](https://github.com/garageScript/c0d3-app/wiki/Previous-Sprints#april-6---ofriedheim--hosted-by-accurate-amey)
 * [Kondanna](https://github.com/kondanna) - Y
 * [ggwadera](https://github.com/ggwadera) - Y
 * [hwong0305](https://github.com/hwong0305) - Y
