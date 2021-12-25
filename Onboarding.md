@@ -10,7 +10,7 @@ Like reading and updating documentation, reviewing pull requests is something yo
 
 c0d3 team requires **2 engineering approvals** and **passing CI/CD builds** before a pull requests can be merged in.
 
-### [Dependabot(https://github.com/dependabot)
+### [Dependabot](https://github.com/dependabot)
 Dependabot will send us pull requests everytime there are are package updates to make sure all of our libraries are up to date. Make sure to stay on top of dependabot pull requests and help us merge in package updates!
 
 Occassionally, some dependabot updates have breaking changes. [Follow this doc](...) to learn how to fix. 
