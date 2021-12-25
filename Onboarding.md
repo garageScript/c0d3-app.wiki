@@ -13,7 +13,7 @@ c0d3 team requires **2 engineering approvals** and **passing CI/CD builds** befo
 ### [Dependabot](https://github.com/dependabot)
 Dependabot will send us pull requests everytime there are are package updates to make sure all of our libraries are up to date. Make sure to stay on top of dependabot pull requests and help us merge in package updates!
 
-Occassionally, some dependabot updates have breaking changes. [Follow this doc](...) to learn how to fix. 
+Occassionally, some dependabot updates have breaking changes. [Follow this doc](https://github.com/garageScript/c0d3-app/wiki/Dependabot) to learn how to fix. 
 
 # Best Practices
 ## Testing
