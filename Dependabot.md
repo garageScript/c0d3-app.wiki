@@ -20,5 +20,6 @@ If the above does not work, you would have to resolve the issues yourself by fol
 3. `git fetch upstream dependabot-branch-name` to download the dependabot branch
     * You may have to rename `upstream` and `dependabot-branch-name` to the remote variable you set for your main repo's upstream and the dependabot branch, respectively.
 4. Now that you have the code locally, run the test and make the appropriate fixes
+    * **important**! Make sure to run `yarn install` to download the updated library. Otherwise you would just be using the older library. Many of us have forgotten to run `yarn install` and wasted many hours scratching our heads for no reason. 
 5. Send up a pull request, ask in channel for a review
 6. Once your pull request is merged in, close the failing dependabot pull request.
