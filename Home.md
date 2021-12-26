@@ -12,6 +12,14 @@ Found an issue in the content? [How to update content](https://github.com/garage
 
 [All Contributors](https://github.com/garageScript/c0d3-app/graphs/contributors)
 
+# Repositories
+* C0D3
+  * [c0d3 website repo](https://github.com/garageScript/c0d3-app/) - Code and content for [c0d3.com](https://www.c0d3.com)
+  * [Challenges Repo](https://github.com/garageScript/curriculum) - Contains JS0-JS6 challenges
+  * [c0d3 CLI](https://github.com/garageScript/c0d3-cli) - Contains code for `c0d3` CLI. Students use this to submit challenges.
+  * [Discord Bot](https://github.com/garageScript/c0d3r) - c0d3 discord bot, used for updating relevant channels when users submit challenges and pass lessons.
+  * [js5 demo](https://github.com/garageScript/c0d3-js5) - codebase for all JS5 examples and demos.
+
 # Inspirations
 * [Teaching via the socratic method](http://www.garlikov.com/Soc_Meth.html) - Teach through asking questions.
 * [Teaching Tech Together](https://teachtogether.tech/) - Book that tries to show how to be a good teacher
