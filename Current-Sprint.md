@@ -1,6 +1,8 @@
 # Sprint Constellations
 
-# Sprint -- Charles
+# Sprint Bootes (Dec 25)
+* 18 Dependabot package updates
+* 4 Lesson Content updates
 
 # Sprint Aquarius (Nov 27)
 * Onboarded [our new engineer](https://www.c0d3.com/profile/angs0) 
