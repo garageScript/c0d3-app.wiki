@@ -5,11 +5,11 @@ A series of sprints dedicated to the constellations in the sky.
 
 # Sprint C....
 
-# Sprint Bootes (Dec 25)
+# Sprint [Bootes](https://en.wikipedia.org/wiki/Bo%C3%B6tes) (Dec 25)
 * 18 Dependabot package updates
 * 4 Lesson Content updates
 
-# Sprint Aquarius (Nov 27)
+# Sprint [Aquarius](https://en.wikipedia.org/wiki/Aquarius_(constellation)) (Nov 27)
 * Onboarded [our new engineer](https://www.c0d3.com/profile/angs0) 
 * Accomplishments
   * Allows users to opt out of connecting to Discord and continue using the app without connecting to discord.
