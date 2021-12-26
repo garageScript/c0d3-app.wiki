@@ -3,10 +3,18 @@ To keep our packages updated, we use dependabot to send pull requests to our rep
 
 In the image below, there are 2 scenarios:
 * Passing - This means that the update passes our deployment and test check so it has low risk of breaking our builds. After 2 approvals it can be merged
-* Failing - This is a breaking update that causes either our tests or deployment to fail. To remedy this, you would have to pull the change into your development environment and make fixes, then send up a new pull request (and closing the dependabot pull request). 
+* Failing - This is a breaking update that causes either our tests or deployment to fail. To remedy this, you would have to pull the change into your development environment and make fixes, then send up a new pull request (and closing the dependabot pull request). [Full steps](https://github.com/garageScript/c0d3-app/wiki/Dependabot#fixing-breaking-builds)
 
 ![dependabot](https://user-images.githubusercontent.com/686933/147395448-1006d90e-ec0d-4391-bd56-79e8f257e822.png)
 
 # Fixing Breaking Builds
 
-1. 
+![dependabot branch](https://user-images.githubusercontent.com/686933/147395496-7208787f-8543-4a22-b664-2b7014fa2971.png)
+
+1. To help understand what may have caused the build, it helps to look at release notes.
+2. Copy the dependabot branch name (screenshot above)
+3. `git fetch upstream dependabot-branch-name` to download the dependabot branch
+    * You may have to rename `upstream` and `dependabot-branch-name` to the remote variable you set for your main repo's upstream and the dependabot branch, respectively.
+4. Now that you have the code locally, run the test and make the appropriate fixes
+5. Send up a pull request, ask in channel for a review
+6. Once your pull request is merged in, close the failing dependabot pull request.
