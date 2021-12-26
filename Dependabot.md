@@ -9,6 +9,10 @@ In the image below, there are 2 scenarios:
 
 # Fixing Breaking Builds
 
+Make sure you look at the reason why the build is failing by clicking on the details first! Sometimes a failing build could be resolved by just updating the dependabot pull request to your latest codebase by commenting `@dependabot rebase`
+
+If the above does not work, you would have to resolve the issues yourself by following the general steps below: 
+
 ![dependabot branch](https://user-images.githubusercontent.com/686933/147395496-7208787f-8543-4a22-b664-2b7014fa2971.png)
 
 1. To help understand what may have caused the build, it helps to look at release notes.
