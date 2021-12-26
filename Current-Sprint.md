@@ -1,6 +1,7 @@
 Looking for previous sprints? [Click Here](https://github.com/garageScript/c0d3-app/wiki/Previous-Sprints) for sprints held before Nov 27, 2021
 
 # Sprint Constellations
+A series of sprints dedicated to the constellations in the sky.
 
 # Sprint C....
 
