@@ -9,6 +9,7 @@
 * [Review Pull Requests](https://github.com/garageScript/c0d3-app/wiki/Onboarding#reviewing-pull-requests) - Always help your teammates out by reviewing pull requests
   * Keep our codebase updated and protected by [updating libraries via dependabot](https://github.com/garageScript/c0d3-app/wiki/Dependabot)
 * Attend [weekly sprint meetings](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint) - If a time is inconvenient for you, feel free to propose alternatives!
+* Please continue reviewing submissions, especially JS5 and JS6! All js6 submissions can only be reviewed by the engineering team.
 
 ### Reviewing Pull Requests
 Like reading and updating documentation, reviewing pull requests is something you should do from the beginning of your engineering career to the end of your engineering career. When you first join a team, reviewing your teammate's existing pull requests could help you quickly familiarize yourself with what your teammates are working on and gives you a good opportunity to ask questions.
