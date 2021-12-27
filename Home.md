@@ -19,6 +19,7 @@ Found an issue in the content? [How to update content](https://github.com/garage
   * [c0d3 CLI](https://github.com/garageScript/c0d3-cli) - Contains code for `c0d3` CLI. Students use this to submit challenges.
   * [Discord Bot](https://github.com/garageScript/c0d3r) - c0d3 discord bot, used for updating relevant channels when users submit challenges and pass lessons.
   * [js5 demo](https://github.com/garageScript/c0d3-js5) - codebase for all JS5 examples and demos.
+    * Our apps server is managed using [caprover](https://github.com/garageScript/c0d3-app/wiki/Deploying-Apps-to-Our-CapRover-Server)
 
 # Inspirations
 * [Teaching via the socratic method](http://www.garlikov.com/Soc_Meth.html) - Teach through asking questions.
