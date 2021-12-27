@@ -11,6 +11,8 @@
 * Attend [weekly sprint meetings](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint) - If a time is inconvenient for you, feel free to propose alternatives!
 * Please continue reviewing submissions, especially JS5 and JS6! All js6 submissions can only be reviewed by the engineering team.
 * Before starting a big feature or a big change, please write a design doc to document why the change is needed and how you plan to execute the change. Create an issue and label it `design doc`. [List of previous design docs created thus far](https://github.com/garageScript/c0d3-app/issues?q=is%3Aopen+is%3Aissue+label%3A%22Design+Doc%22) 
+  * [Read about Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/)
+  * Common headers you may want to consider when writing your design docs: `Problem`, `Architecture Changes`, `Subtasks`, `Research`.
 
 ### Reviewing Pull Requests
 Like reading and updating documentation, reviewing pull requests is something you should do from the beginning of your engineering career to the end of your engineering career. When you first join a team, reviewing your teammate's existing pull requests could help you quickly familiarize yourself with what your teammates are working on and gives you a good opportunity to ask questions.
