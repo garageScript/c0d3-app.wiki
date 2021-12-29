@@ -15,7 +15,8 @@ If you want to continue and help fix some of the curriculum issues, continue bel
 ## Contribution
 This section will teach you how to contribute! If you get stuck and don't understand any of these steps, please ask on discord. Your questions will help us improve this doc for the future students.
 
-### Prerequisite** - Before you start, please make sure you have fully completed [JS0](https://www.c0d3.com/curriculum/js0) with all challenges approved. JS0 touches on the `git` basics that this guide will not cover.
+### Prerequisite
+Before you start, please make sure you have fully completed [JS0](https://www.c0d3.com/curriculum/js0) with all challenges approved. JS0 touches on the `git` basics that this guide will not cover.
 
 * Make sure you have [yarn](https://classic.yarnpkg.com/lang/en/docs/install/) and nodeJS installed.
 
