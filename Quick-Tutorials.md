@@ -7,4 +7,4 @@ This page serves as a list of code samples to help you navigate certain concepts
 
 # Postgres
 * Dump (backups): `pg_dump -h hostIP databaseName > ~/feb28-2022-c0d3_prod.sql`
-* Connect: `psql -U c0d3_admin -h 161.35.231.13 c0d3_prod`
+* Connect: `psql -U dbuser -h hostIP databaseName`
