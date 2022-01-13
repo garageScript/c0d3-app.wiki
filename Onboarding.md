@@ -17,13 +17,13 @@
 ### Reviewing Pull Requests
 Like reading and updating documentation, reviewing pull requests is something you should do from the beginning of your engineering career to the end of your engineering career. When you first join a team, reviewing your teammate's existing pull requests could help you quickly familiarize yourself with what your teammates are working on and gives you a good opportunity to ask questions.
 
-c0d3 team requires **2 engineering approvals** and **passing CI/CD builds** before a pull requests can be merged in.
+c0d3 team requires **2 engineering approvals** and **passing CI/CD builds** before a pull request can be merged in.
 
-Dependabot will send us pull requests everytime there are are package updates to make sure all of our libraries are up to date. Make sure to stay on top of dependabot pull requests and help us merge in package updates by [following this doc](https://github.com/garageScript/c0d3-app/wiki/Dependabot) 
+Dependabot will send us pull requests every time there are package updates to make sure all of our libraries are up to date. Make sure to stay on top of dependabot pull requests and help us merge in package updates by [following this doc](https://github.com/garageScript/c0d3-app/wiki/Dependabot) 
 
 # Best Practices
 ## Testing
 A list of tips for you!
 ### Front-End
 * When writing tests, please write out the actual changes instead of `toMatchSnapShot()`. If we get lazy and use `toMatchSnapShots` all over the place, our tests slow down significantly and when we update a common component like the `AppNav`, there would be hundreds of snapshots to update.
-* Before building a component, please check the storybook (LINK PLEase) to reuse existing components!
+* Before building a component, please check the storybook (LINK Please) to reuse existing components!
