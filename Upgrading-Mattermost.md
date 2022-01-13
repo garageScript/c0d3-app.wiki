@@ -1,3 +1,6 @@
+# Deprecated
+We migrated to discord, so mattermost is no longer used
+
 To upgrade the Mattermost server that runs [c0d3's chat](https://chat.c0d3.com), follow through these steps. 
 
 Most of the instructions here are from the [Mattermost upgrading guide](https://docs.mattermost.com/administration/upgrade.html), so if something doesn't work first check the official documentation.
