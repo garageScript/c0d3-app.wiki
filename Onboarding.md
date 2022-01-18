@@ -1,6 +1,7 @@
 # Getting Started
 * You first step at any new company you join as an engineer is to improve documentation. Starting from here, try to read through the relevant documentation and setup your codebase. When you get stuck, ask for help and **then edit and improve the document you are reading** to make it easier for the next engineer that joins. 
   * > **PRO TIP** - You should always be improving documentation, no matter who wrote the original document, no matter how new you are, no matter how pro you've become.
+* Made a contribution? [Let all contributors bot know](https://allcontributors.org/docs/en/bot/overview)
 
 # Engineering
 * Setting up the codebase: Follow this beautifully written [development setup](https://github.com/garageScript/c0d3-app/wiki/Development-Setup) guide. 
