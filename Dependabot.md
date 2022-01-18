@@ -1,5 +1,5 @@
 # Notes
-* Updates for Node types ([like this one](https://github.com/garageScript/c0d3-app/pull/1305)) should correspond to node version [configured in vercel](https://vercel.com/docs/runtimes#official-runtimes/node-js/node-js-version). 
+* Updates for Node types ([like this one](https://github.com/garageScript/c0d3-app/pull/1305)) should correspond to node version [configured in vercel](https://vercel.com/docs/runtimes#official-runtimes/node-js/node-js-version). If vercel does not support the version, skip the upgrade.
 
 # Dependabot
 To keep our packages updated, we use dependabot to send pull requests to our repo automatically everytime there is an update. 
