@@ -16,7 +16,7 @@
   * Common headers you may want to consider when writing your design docs: `Problem`, `Architecture Changes`, `Subtasks`, `Research`.
 
 ### Reviewing Pull Requests
-Like reading and updating documentation, reviewing pull requests is something you should do from the beginning of your engineering career to the end of your engineering career. When you first join a team, reviewing your teammate's existing pull requests could help you quickly familiarize yourself with what your teammates are working on and gives you a good opportunity to ask questions.
+Like reading and updating documentation, reviewing pull requests is something you should do from the beginning of your engineering career to the end of your engineering career. When you first join a team, reviewing your teammate's existing pull requests could help you quickly familiarize yourself with what your teammates are working on and gives you a good opportunity to ask questions. **Please ask questions** when you have questions about the pull request! 
 
 c0d3 team requires **2 engineering approvals** and **passing CI/CD builds** before a pull request can be merged in.
 
