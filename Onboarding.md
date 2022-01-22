@@ -1,5 +1,5 @@
 # Getting Started
-* You first step at any new company you join as an engineer is to improve documentation. Starting from here, try to read through the relevant documentation and setup your codebase. When you get stuck, ask for help and **then edit and improve the document you are reading** to make it easier for the next engineer that joins. 
+* You first step at any new company you join as an engineer is to improve documentation. Starting from here, try to read through the relevant documentation and set up your codebase. When you get stuck, ask for help and **then edit and improve the document you are reading** to make it easier for the next engineer that joins. 
   * > **PRO TIP** - You should always be improving documentation, no matter who wrote the original document, no matter how new you are, no matter how pro you've become.
 * Made a contribution? [Let all contributors bot know](https://allcontributors.org/docs/en/bot/overview)
 
@@ -20,7 +20,10 @@ Like reading and updating documentation, reviewing pull requests is something yo
 
 c0d3 team requires **2 engineering approvals** and **passing CI/CD builds** before a pull request can be merged in.
 
-Dependabot will send us pull requests every time there are package updates to make sure all of our libraries are up to date. Make sure to stay on top of dependabot pull requests and help us merge in package updates by [following this doc](https://github.com/garageScript/c0d3-app/wiki/Dependabot) 
+Dependabot will send us pull requests every time there are package updates to make sure all of our libraries are up-to-date. Make sure to stay on top of dependabot pull requests and help us merge in package updates by [following this doc](https://github.com/garageScript/c0d3-app/wiki/Dependabot) 
+
+Note:
+   - Please make sure to test if the live preview of the pull request is working correctly before approving/merging
 
 # Best Practices
 ## Testing
