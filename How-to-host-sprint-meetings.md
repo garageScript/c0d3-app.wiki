@@ -10,5 +10,20 @@ The goal of each sprint is:
 2. Call out big changes. If there are big updates that changes any engineering process, sprint is the time to talk about those to remind the team and make sure everyone is aware of the changes.
 2. General bonding. Since everyone is remote, its nice to get together and hear each other's voice.
 
-# Process
+[Link to current sprints](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint
 
+[Link to previous sprints](https://github.com/garageScript/c0d3-app/wiki/Previous-Sprints)
+
+# Running a sprint
+
+## Before sprint
+
+Ideally, make sure [this current sprint document](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint) is updated first with accomplishments (merged in features / upgrades).
+
+## During sprint
+
+After introductions, here are some ideas of things to go over:
+1. Introduce new members who finished JS6 and were invited to engineering.
+2. Demo (on production) new features / bug fixes that were merged in.
+3. Discuss any process changes (if any) or general engineering updates.
+4. 
