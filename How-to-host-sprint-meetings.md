@@ -10,7 +10,7 @@ The goal of each sprint is:
 2. Call out big changes. If there are big updates that changes any engineering process, sprint is the time to talk about those to remind the team and make sure everyone is aware of the changes.
 2. General bonding. Since everyone is remote, its nice to get together and hear each other's voice.
 
-[Link to current sprints](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint
+[Link to current sprints](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint)
 
 [Link to previous sprints](https://github.com/garageScript/c0d3-app/wiki/Previous-Sprints)
 
