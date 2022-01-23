@@ -31,3 +31,7 @@ After introductions, here are some ideas of things to go over:
 ## After sprint
 
 Update Announcements chatroom so that all users are aware of our updates.
+
+# Best practices
+
+* No need to mention who worked on what during each sprint. The main goal is to highlight what was accomplished as a team.
