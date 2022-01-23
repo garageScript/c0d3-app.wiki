@@ -5,7 +5,15 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
-# Sprint C....
+# Sprint [Canis Major](https://en.wikipedia.org/wiki/Canis_Major) (Jan 23)
+* Onboarded 2 new engineers! [lihas](https://www.c0d3.com/profile/lihas) and [stolethesauce](https://www.c0d3.com/profile/stolethesauce)
+* ~60 Dependabot package updates
+* Accomplishments:
+  * Upgraded NextJS (our core framework) to v12! This is their [biggest release ever](https://nextjs.org/blog/next-12) with many cool features. This upgrade was important to us because alot of our libraries are upgraded to only support native es modules and we couldn't upgrade them because our NextJS framework does not support native es modules. We hope to slowly take advantage of more benefits of this upgrade like using their rust compiler instead of babel.
+    * This upgrade caused a production issue because during live build, a package caused [a backend error](https://github.com/garageScript/c0d3-app/pull/1325) that only happened on our live environment!
+  * Bug Fix: When you login with an error like incorrect password, it will now show you the correct error message! Previously it was showing undefined
+  * Bug Fix: When you review submissions, when you click on preview mode you may notice a big jump in height. This has been fixed!
+* General Updates: Sprint has been moved to 9:30pm PST every saturday!
 
 # Sprint [Bootes](https://en.wikipedia.org/wiki/Bo%C3%B6tes) (Dec 25)
 * 18 Dependabot package updates
