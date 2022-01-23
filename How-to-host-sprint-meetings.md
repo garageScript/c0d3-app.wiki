@@ -23,10 +23,12 @@ Ideally, make sure [this current sprint document](https://github.com/garageScrip
 ## During sprint
 
 After introductions, here are some ideas of things to go over:
+0. Update [this current sprint document](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint) if you haven't done it before the sprint.
 1. Introduce new members who finished JS6 and were invited to engineering.
 2. Demo (on production) new features / bug fixes that were merged in.
 3. Discuss any process changes (if any) or general engineering updates.
 4. Wait for someone to volunteer to lead the next sprint (we should rotate sprint host)
+5. Update [the current sprint document](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint) with discussion conclusions (if needed)
 
 ## After sprint
 
