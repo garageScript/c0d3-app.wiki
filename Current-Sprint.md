@@ -16,7 +16,10 @@ A series of sprints dedicated to the constellations in the sky.
 * Accomplishments
   * Allows users to opt out of connecting to Discord and continue using the app without connecting to discord.
 
-### Goals
+
+--- 
+
+# Goals?
 * CLI
   * Have CLI check latest version against npm repository
   * Check for most common student mistakes - ie no for/while loops in JS1,2,3
