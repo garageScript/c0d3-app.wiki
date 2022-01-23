@@ -5,7 +5,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
-# Sprint [Canis Major](https://en.wikipedia.org/wiki/Canis_Major) (Jan 23)
+# Sprint [Canis Major](https://en.wikipedia.org/wiki/Canis_Major) (Jan 23) - by Angel
 * Onboarded 2 new engineers! [lihas](https://www.c0d3.com/profile/lihas) and [stolethesauce](https://www.c0d3.com/profile/stolethesauce)
 * ~60 Dependabot package updates
 * Accomplishments:
@@ -15,11 +15,11 @@ A series of sprints dedicated to the constellations in the sky.
   * Bug Fix: When you review submissions, when you click on preview mode you may notice a big jump in height. This has been fixed!
 * General Updates: Sprint has been moved to 9:30pm PST every saturday!
 
-# Sprint [Bootes](https://en.wikipedia.org/wiki/Bo%C3%B6tes) (Dec 25)
+# Sprint [Bootes](https://en.wikipedia.org/wiki/Bo%C3%B6tes) (Dec 25) - By Amay
 * 18 Dependabot package updates
 * 4 Lesson Content updates
 
-# Sprint [Aquarius](https://en.wikipedia.org/wiki/Aquarius_(constellation)) (Nov 27)
+# Sprint [Aquarius](https://en.wikipedia.org/wiki/Aquarius_(constellation)) (Nov 27) - By Amay
 * Onboarded [our new engineer](https://www.c0d3.com/profile/angs0) 
 * Accomplishments
   * Allows users to opt out of connecting to Discord and continue using the app without connecting to discord.
