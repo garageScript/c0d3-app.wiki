@@ -18,7 +18,7 @@ The goal of each sprint is:
 
 ## Before sprint
 
-Ideally, make sure [this current sprint document](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint) is updated first with accomplishments (merged in features / upgrades).
+Ideally, make sure [this current sprint document](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint) is updated first with accomplishments (merged in features / upgrades) since the previous sprint.
 
 ## During sprint
 
@@ -26,4 +26,8 @@ After introductions, here are some ideas of things to go over:
 1. Introduce new members who finished JS6 and were invited to engineering.
 2. Demo (on production) new features / bug fixes that were merged in.
 3. Discuss any process changes (if any) or general engineering updates.
-4. 
+4. Wait for someone to volunteer to lead the next sprint (we should rotate sprint host)
+
+## After sprint
+
+Update Announcements chatroom so that all users are aware of our updates.
