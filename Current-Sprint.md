@@ -5,7 +5,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
-# Sprint [Canis Major](https://en.wikipedia.org/wiki/Canis_Major) (Jan 23) - by Angel
+# Sprint [Canis Major](https://en.wikipedia.org/wiki/Canis_Major) (Jan 23) - by Ago3
 * Onboarded 2 new engineers! [lihas](https://www.c0d3.com/profile/lihas) and [stolethesauce](https://www.c0d3.com/profile/stolethesauce)
 * ~60 Dependabot package updates
 * Accomplishments:
