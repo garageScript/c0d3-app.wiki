@@ -7,10 +7,12 @@ This page serves as a list of code samples to help you navigate certain concepts
 
 # Database
 ## Prisma
+[Prisma Docs](https://www.prisma.io/docs/concepts/components/prisma-migrate)
 * If you want to create, update, or destroy a table, here are the steps:
     * Edit `prisma.schema` file
     * Run `prisma migrate dev` on the terminal.
     * [Sample PR](https://github.com/garageScript/c0d3-app/pull/1346) for adding a table, [Sample PR](https://github.com/garageScript/c0d3-app/pull/960) for updating a table
+
 ## Postgres
 * Dump (backups): `pg_dump -h hostIP databaseName > ~/feb28-2022-c0d3_prod.sql`
 * Connect: `psql -U dbuser -h hostIP databaseName`
