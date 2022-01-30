@@ -6,6 +6,11 @@ This page serves as a list of code samples to help you navigate certain concepts
 * Mocking - sometimes you may not want libraries to be run during your tests. To auto mock out libraries, you just have to put the `module-name.js` into the `__mocks__` folder. [code sample for auto mocking](https://github.com/garageScript/c0d3-app/pull/1244).
 
 # Database
+## Prisma
+* If you want to create, update, or destroy a table, here are the steps:
+    * Edit `prisma.schema` file
+    * Run `prisma migrate dev` on the terminal.
+    * [Sample PR](https://github.com/garageScript/c0d3-app/pull/1346) for adding a table
 ## Postgres
 * Dump (backups): `pg_dump -h hostIP databaseName > ~/feb28-2022-c0d3_prod.sql`
 * Connect: `psql -U dbuser -h hostIP databaseName`
