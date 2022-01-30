@@ -38,3 +38,4 @@ Update Announcements chatroom so that all users are aware of our updates.
 # Best practices
 
 * No need to mention who worked on what during each sprint. The main goal is to highlight what was accomplished as a team.
+* No need to assign issues to individuals during sprint. This adds stress, which is unnecessary especially because this project is volunteer based. Everyone should be working on the issues they want to work on at their own discretion.
