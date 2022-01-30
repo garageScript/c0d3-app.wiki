@@ -28,9 +28,8 @@ After introductions, here are some ideas of things to go over:
 2. Introduce new members who finished JS6 and were invited to engineering.
 3. Demo (on production) new features / bug fixes that were merged in.
 4. Discuss any process changes (if any) or general engineering updates.
-5. Wait for someone to volunteer to lead the next sprint (we should rotate sprint host)
+5. Wait for someone to volunteer to lead the next sprint (we should rotate sprint host) and pick a name for the next sprint
 6. Update [the current sprint document](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint) with discussion conclusions (if needed)
-7. Pick a name for the next sprint
 
 ## After sprint
 
