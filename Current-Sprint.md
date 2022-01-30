@@ -5,6 +5,13 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Draco](https://en.wikipedia.org/wiki/Draco_(constellation)) (Jan 30) - by Ago3
+* 23 Dependabot package updates
+* Accomplishments:
+  * Major bootstrap version upgrade! There were quite a few breaking changes, read about bootstrap v5 [upgrades here](https://getbootstrap.com/docs/5.1/migration/). 
+  * Started implementation of [C0D3 Dojo](https://github.com/garageScript/c0d3-app/issues/1192) - with lesson module database table creation.
+* General Updates: Sprint has been moved to 10pm PST every saturday!
+
 # Sprint [Canis Major](https://en.wikipedia.org/wiki/Canis_Major) (Jan 23) - by Ago3
 * Onboarded 2 new engineers! [lihas](https://www.c0d3.com/profile/lihas) and [stolethesauce](https://www.c0d3.com/profile/stolethesauce)
 * ~60 Dependabot package updates
