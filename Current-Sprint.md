@@ -5,6 +5,13 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Sagittarius](https://en.wikipedia.org/wiki/Sagittarius_(astrology)) (Feb 6) - by Flacial
+
+- 32 Dependabot package updates
+- Accomplishments:
+  - Feature: Challenge description can be viewed from within the submission!
+  - Created the GraphQL type definitions for C0D3 Dojo modules
+
 # Sprint [Draco](https://en.wikipedia.org/wiki/Draco_(constellation)) (Jan 30) - by Ago3
 * 23 Dependabot package updates
 * Accomplishments:
