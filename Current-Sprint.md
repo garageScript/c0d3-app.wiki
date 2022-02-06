@@ -5,7 +5,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
-# Sprint [Sagittarius](https://en.wikipedia.org/wiki/Sagittarius_(astrology)) (Feb 6) - by Flacial
+# Sprint [Equuleus](https://en.wikipedia.org/wiki/Equuleus) (Feb 6) - by Flacial
 
 - 32 Dependabot package updates
 - Accomplishments:
