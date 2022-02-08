@@ -30,6 +30,6 @@ Note:
 A list of tips for you!
 ### Front-End
 * When writing tests, please write out the actual changes instead of `toMatchSnapShot()`. If we get lazy and use `toMatchSnapShots` all over the place, our tests slow down significantly and when we update a common component like the `AppNav`, there would be hundreds of snapshots to update.
-* Before building a component, please check the storybook (LINK Please) to reuse existing components!
+* Before building a component, please check the [storybook](https://deploy-preview-1372--youthful-thompson-448332.netlify.app/) to reuse existing components!
 * Accessibility
   * [Use proper headings](https://webaim.org/techniques/semanticstructure/#contentstructure) 
