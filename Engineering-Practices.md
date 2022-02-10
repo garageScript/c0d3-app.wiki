@@ -10,17 +10,17 @@ Best practice to follow
 * Don't have huge PRs -- if you are making a component for example, then make that component and its accompanying stories for one PR, and implement it onto the website the next PR.
 * Do not lower 100% Code Coverage
 * Do not use `a` anchor tags unless it is to a different domain. Must use `Link` component for client side rendering.
-* Frontend - When creating new routes, always use lowercase. Don't use camel case since the route can be case sensitive (i.e. use `https://www.c0d3.com/sendemail` instead of `https://www.c0d3.com/sendEmail`)
-* Storybook - If you build a reusable component, please create a component with all the possible states in your component so other devs know how to use that component.
+* Frontend - When creating new routes, always use lowercase. Don't use camel case since the route can be case-sensitive (i.e. use `https://www.c0d3.com/sendemail` instead of `https://www.c0d3.com/sendEmail`)
+* Storybook - If you build a reusable component, please create a component with all the possible states in your component, so other devs know how to use that component.
 * In the backend - On invalid responses, always throw. [Example signup resolver](https://github.com/garageScript/c0d3-app/pull/170/files)
 * GraphQL - use `yarn generate` when modifying code inside the */graphql/* folder to generate TS code to be used with GraphQL front-end
   * Local server must be running on port 3000
-* On front end, instead of using throw, use Sentry.captureException instead. (add API link later)
+* On front end, instead of using throw, use [Sentry.captureException](https://docs.sentry.io/platforms/javascript/usage/) instead.
 * On the back end, use internal logger function to log error to sentry
 * Create a Design Doc for any large or complex issues or features. Need to figure out why you need one? [Read about Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/). [List of design docs](https://github.com/garageScript/c0d3-app/issues?q=is%3Aopen+is%3Aissue+label%3A%22Design+Doc%22)
 
 # React
-* [If you don't have children, please do one self closing tag](https://reactjs.org/docs/jsx-in-depth.html)
+* [If you don't have children, please do one self-closing tag](https://reactjs.org/docs/jsx-in-depth.html)
 
 # Learning
 * [Setup GraphQL backend in NextJS](https://blog.logrocket.com/building-a-graphql-server-in-next-js/)
