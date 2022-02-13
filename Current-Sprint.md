@@ -5,6 +5,13 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Fornax](https://en.wikipedia.org/wiki/Fornax) (Feb 12) - by Lihas
+
+- 14 DependaBot package updates
+- Accomplishments:
+  - Added support for deleting comments while reviewing submissions
+  - Created a copy button which can be used to copy text to a user's clipboard
+
 # Sprint [Equuleus](https://en.wikipedia.org/wiki/Equuleus) (Feb 6) - by Flacial
 
 - 32 Dependabot package updates
