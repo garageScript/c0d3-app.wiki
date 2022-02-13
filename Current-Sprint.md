@@ -9,8 +9,8 @@ A series of sprints dedicated to the constellations in the sky.
 
 - 14 Dependabot package updates
 - Accomplishments:
-  - Added support for deleting comments while reviewing submissions
-  - Created a copy button which can be used to copy text to a user's clipboard
+  - Added backend support for deleting comments while reviewing submissions
+  - Created a copy button component which can be used to copy text to a user's clipboard
 
 # Sprint [Equuleus](https://en.wikipedia.org/wiki/Equuleus) (Feb 6) - by Flacial
 
