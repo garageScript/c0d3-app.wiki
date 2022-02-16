@@ -87,6 +87,9 @@ There are also various useful graphical database management tools like [pgAdmin]
 - `prepare`: runs automatically after `yarn install`, used to set the git hooks with husky.
 - `vercel-build`: used only when deploying on Vercel, custom build command for deployment.
 
+## Development Goodies - Extensions
+[React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/): It allows you to inspect the React component hierarchies in the Chrome Developer Tools.
+
 # Known problems
 
 Snapshots are failing with:
