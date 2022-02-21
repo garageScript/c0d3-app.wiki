@@ -13,7 +13,7 @@ A series of sprints dedicated to the constellations in the sky.
     - Integrate Copy button component into the UI
     - Minor changes to the `DiffView` component to improve mobile experience
     - Integrate Comment delete button into the UI
-    - Fix: `LessonCard` completion badge styles not applied
+    - Fix: `LessonCard` completion badge styles aren't applied
     - Fix: Lessons progress styles in the profile page weren’t applied
 
 # Sprint [Fornax](https://en.wikipedia.org/wiki/Fornax) (Feb 12) - by Lihas
