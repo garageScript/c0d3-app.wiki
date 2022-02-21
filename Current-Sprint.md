@@ -9,7 +9,7 @@ A series of sprints dedicated to the constellations in the sky.
 
 - 29 Dependabot package updates
 - Accomplishments:
-    - Add modules CRUD operations for C0D3 Dojo
+    - Add modules CRUD operations backend support for C0D3 Dojo
     - Integrate Copy button component into the UI
     - Minor changes to the `DiffView` component to improve mobile experience
     - Integrate Comment delete button into the UI
