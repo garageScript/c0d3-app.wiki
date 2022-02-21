@@ -5,6 +5,17 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Gemini](https://en.wikipedia.org/wiki/Gemini_(constellation)) (Feb 21) - by Flacial
+
+- 29 Dependabot package updates
+- Accomplishments:
+    - Add modules CRUD operations for C0D3 Dojo
+    - Integrate Copy button component into the UI
+    - Minor changes to the `DiffView` component to improve mobile experience
+    - Integrate Comment delete button into the UI
+    - Fix: `LessonCard` completion badge styles not applied
+    - Fix: Lessons progress styles in the profile page weren’t applied
+
 # Sprint [Fornax](https://en.wikipedia.org/wiki/Fornax) (Feb 12) - by Lihas
 
 - 14 Dependabot package updates
