@@ -6,9 +6,9 @@ New to the engineering team? [Onboarding Doc](https://github.com/garageScript/c0
 
 Interested in Stats? [C0d3.com Stats](http://metabase.c0d3.com/public/dashboard/fb82398f-2395-44d5-ac6b-bc7982a70700)
 
-[Current Sprint](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint)
-
 Found an issue in the content? [How to update content](https://github.com/garageScript/c0d3-app/wiki/How-to-update-content)
+
+[Current Sprint](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint)
 
 [All Contributors](https://github.com/garageScript/c0d3-app/graphs/contributors)
 
