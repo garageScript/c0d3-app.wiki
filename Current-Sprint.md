@@ -5,6 +5,18 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Hydra](https://en.wikipedia.org/wiki/Hydra_(constellation)) (Feb 27) - by Flacial
+
+- 5 Dependabot package updates
+- Accomplishments:
+    - Feat: add the ability to collapse submission files
+    - Fix: empty comment get submitted (when “comment” is chosen as the type of the feedback)
+    - Fix: signup page errors weren’t appearing
+    - Feat: add loading spinner to the login/signup button in login/signup pages
+    - Feat: add the ability to scroll horizontally in the `DiffViewer` to improve mobile experience
+    - Fix: signup/login buttons in the nav appear for logged in users
+    - Update: copyright year from 2021 to 2022
+
 # Sprint [Gemini](https://en.wikipedia.org/wiki/Gemini_(constellation)) (Feb 21) - by Flacial
 
 - 29 Dependabot package updates
