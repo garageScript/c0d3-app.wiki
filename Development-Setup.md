@@ -88,7 +88,7 @@ There are also various useful graphical database management tools like [pgAdmin]
 - `vercel-build`: used only when deploying on Vercel, custom build command for deployment.
 
 ## Development Goodies - Extensions
-[React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/): It allows you to inspect the React component hierarchies in the Chrome Developer Tools.
+[React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/): It allows you to inspect the React component hierarchies in the Chrome or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/) Developer Tools.
 
 # Known problems
 
