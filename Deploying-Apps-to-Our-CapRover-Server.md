@@ -4,7 +4,7 @@ We maintain a Digital Ocean server to deploy different services app and our data
 
 # Usage
 
-**Relevant URL and credentials** are for the CapRover dashboard are available with engineering.
+**Relevant URL and credentials** for the CapRover dashboard and admin controls are available with engineering channel
 
 Deploying new apps on the server can be performed in the following ways:
 - [As a docker image (recommended)](#deploying-as-a-docker-image)
