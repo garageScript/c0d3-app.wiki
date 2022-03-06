@@ -4,6 +4,7 @@
 * Made a contribution? [Let all contributors bot know](https://allcontributors.org/docs/en/bot/overview)
 
 # Engineering
+* Read [A Request Journey](https://github.com/garageScript/c0d3-app/wiki/A-request-journey) to get an understand of what happens behind the scenes when you used c0d3.com. It should help you get overview of the codebase.
 * Setting up the codebase: Follow this beautifully written [development setup](https://github.com/garageScript/c0d3-app/wiki/Development-Setup) guide. 
 
 ## Responsibilities
