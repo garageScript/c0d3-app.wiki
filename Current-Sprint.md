@@ -5,6 +5,13 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Indus](https://en.wikipedia.org/wiki/Indus_(constellation)) (March 6) - by Flacial
+
+- 13 Dependabot package updates
+- Accomplishments:
+    - Initialize next-auth to be used for discord integration
+    - fix: profile submission badge broken styles
+
 # Sprint [Hydra](https://en.wikipedia.org/wiki/Hydra_(constellation)) (Feb 27) - by Flacial
 
 - 5 Dependabot package updates
