@@ -7,6 +7,8 @@ A series of sprints dedicated to the constellations in the sky.
 
 # Sprint [Indus](https://en.wikipedia.org/wiki/Indus_(constellation)) (March 6) - by Flacial
 
+Onboarded [Sly](https://github.com/SlyBouhafs) into the engineering team!
+
 - 13 Dependabot package updates
 - Accomplishments:
     - Initialize next-auth to be used for discord integration
