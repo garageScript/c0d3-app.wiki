@@ -58,3 +58,59 @@ What happens when you type `c0d3 submit` into the terminal to submit your code?
 3. The request goes through [the middlewares](https://github.com/garageScript/c0d3-app/blob/master/pages/api/graphql.ts#L26) first and then arrives at [the createSubmission mutation](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/submissionController.ts#L17). 
 
 [Security Bug](https://github.com/garageScript/c0d3-app/issues/1551) needs to be fixed asap
+
+# Other Resolvers
+
+### [Alerts Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/alertController.ts)
+
+This resolver deals with adding and removing alerts for every user. Alerts have two different categories which are info and urgent which can only be added and removed by an admin [here](https://github.com/garageScript/c0d3-app/blob/master/pages/admin/alerts.tsx).
+
+* `addAlert` deals with adding an alert so that when an alert is added, users can see that alert on their dashboard.
+
+* `removeAlert` deals with removing an alert so users won't be able to see it on the dashboard anymore.
+
+### [Admin Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/adminController.ts)
+
+This resolver handles with changing admin rights for users with `changeAdminRights`
+
+### [Auth Resolver]()
+
+This resolver handles with the login, signout, and signup of a user.
+
+* `login` - Handles with logging in a user and updating the session.
+* `logout` - Handles with logging out a user and destroying the session object.
+* `signup` - Handles with signing up a user/creating a user with prisma.
+* `isTokenValid` - Checks if CLI token is valid. Created because of issue highlighted [here](https://github.com/garageScript/c0d3-app/issues/1551).
+
+### [Challenges Resolver]()
+
+This resolver handles creating and updating a challenge on the [admin page]()
+
+* `createChallenge` - Creates a new challenge for a lesson.
+* `updateChallenge` - Updates an existing challenge for a lesson.
+
+### [Lessons Resolver]()
+
+This resolver handles creating and updating a lesson on the [admin page]()
+
+* `createLesson` - Creates a new lesson with its respective content.
+* `updateLesson` - Updates an existing lesson and its content.
+
+### [Password Resolver]()
+
+This resolver deals with requesting and changing a user's password on the [forgot password page]()
+
+* `reqPwReset` - Handles sending an email to a user requesting a password change.
+* `changePw` - Handles with changing a user's password and updating it.
+
+### [Stars Resolver]()
+
+This resolver handles the action of giving a star to a user. When a star is given, a message is also sent to the according Discord channel, notifying who gave a star and who had received a star.
+
+* `setStar` - handles giving a star to a user and sending a message to the correct discord channel.
+
+### [UserInfo Resolver]()
+
+This resolver handles retrieving user information to be displayed on the [profile page]()
+
+* `userInfo` -  returns user information such as username, stars received and given, etc.
