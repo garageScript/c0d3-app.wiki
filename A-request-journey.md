@@ -73,7 +73,7 @@ This resolver deals with adding and removing alerts for every user. Alerts have 
 
 This resolver handles with changing admin rights for users with `changeAdminRights`
 
-### [Auth Resolver]()
+### [Auth Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/authController.ts)
 
 This resolver handles with the login, signout, and signup of a user.
 
@@ -82,34 +82,34 @@ This resolver handles with the login, signout, and signup of a user.
 * `signup` - Handles with signing up a user/creating a user with prisma.
 * `isTokenValid` - Checks if CLI token is valid. Created because of issue highlighted [here](https://github.com/garageScript/c0d3-app/issues/1551).
 
-### [Challenges Resolver]()
+### [Challenges Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/challengesController.ts)
 
-This resolver handles creating and updating a challenge on the [admin page]()
+This resolver handles creating and updating a challenge on the [admin page](https://github.com/garageScript/c0d3-app/blob/master/components/admin/lessons/AdminLessonChallenges.tsx#L38)
 
 * `createChallenge` - Creates a new challenge for a lesson.
 * `updateChallenge` - Updates an existing challenge for a lesson.
 
-### [Lessons Resolver]()
+### [Lessons Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/lessonsController.ts)
 
 This resolver handles creating and updating a lesson on the [admin page]()
 
 * `createLesson` - Creates a new lesson with its respective content.
 * `updateLesson` - Updates an existing lesson and its content.
 
-### [Password Resolver]()
+### [Password Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/passwordController.ts)
 
 This resolver deals with requesting and changing a user's password on the [forgot password page]()
 
 * `reqPwReset` - Handles sending an email to a user requesting a password change.
 * `changePw` - Handles with changing a user's password and updating it.
 
-### [Stars Resolver]()
+### [Stars Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/starsController.ts)
 
 This resolver handles the action of giving a star to a user. When a star is given, a message is also sent to the according Discord channel, notifying who gave a star and who had received a star.
 
 * `setStar` - handles giving a star to a user and sending a message to the correct discord channel.
 
-### [UserInfo Resolver]()
+### [UserInfo Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/userInfoController.ts)
 
 This resolver handles retrieving user information to be displayed on the [profile page]()
 
