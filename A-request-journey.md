@@ -91,14 +91,14 @@ This resolver handles creating and updating a challenge on the [admin page](http
 
 ### [Lessons Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/lessonsController.ts)
 
-This resolver handles creating and updating a lesson on the [admin page]()
+This resolver handles creating and updating a lesson on the [admin page](https://github.com/garageScript/c0d3-app/blob/master/components/admin/lessons/AdminLessonInfo.tsx)
 
 * `createLesson` - Creates a new lesson with its respective content.
 * `updateLesson` - Updates an existing lesson and its content.
 
 ### [Password Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/passwordController.ts)
 
-This resolver deals with requesting and changing a user's password on the [forgot password page]()
+This resolver deals with requesting and changing a user's password on the [forgot password page](https://github.com/garageScript/c0d3-app/blob/master/pages/forgotpassword.tsx)
 
 * `reqPwReset` - Handles sending an email to a user requesting a password change.
 * `changePw` - Handles with changing a user's password and updating it.
@@ -111,6 +111,6 @@ This resolver handles the action of giving a star to a user. When a star is give
 
 ### [UserInfo Resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/userInfoController.ts)
 
-This resolver handles retrieving user information to be displayed on the [profile page]()
+This resolver handles retrieving user information to be displayed on the [profile page](https://github.com/garageScript/c0d3-app/blob/master/pages/profile/%5Busername%5D.tsx)
 
 * `userInfo` -  returns user information such as username, stars received and given, etc.
