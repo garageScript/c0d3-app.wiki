@@ -12,7 +12,7 @@
   * Keep our codebase updated and protected by [updating libraries via dependabot](https://github.com/garageScript/c0d3-app/wiki/Dependabot)
 * Attend [weekly sprint meetings](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint) - If a time is inconvenient for you, feel free to propose alternatives!
 * Please continue reviewing submissions, especially JS5 and JS6! All js6 submissions can only be reviewed by the engineering team.
-* Before starting a big feature or a big change, please write a design doc to document why the change is needed and how you plan to execute the change. Create an issue and label it `design doc`. [List of previous design docs created thus far](https://github.com/garageScript/c0d3-app/issues?q=is%3Aopen+is%3Aissue+label%3A%22Design+Doc%22) 
+* Before starting a big feature or a big change, please write a design doc to **document why the change is needed** and **how you plan to execute the change**. Also it would be helpful to link to any documentation for the research you have done. Create an issue and label it `design doc`. [List of previous design docs created thus far](https://github.com/garageScript/c0d3-app/issues?q=is%3Aopen+is%3Aissue+label%3A%22Design+Doc%22) 
   * [Read about Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/)
   * Common headers you may want to consider when writing your design docs: `Problem`, `Architecture Changes`, `Subtasks`, `Research`.
 
