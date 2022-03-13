@@ -5,7 +5,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
-# Sprint [Leo](https://en.wikipedia.org/wiki/Leo_(constellation)) (March 12) - by Lihas
+# Sprint [Leo](https://en.wikipedia.org/wiki/Leo_(constellation)) (March 13) - by Lihas
 
 - 11 Dependabot package updates
 - Accomplishments:
