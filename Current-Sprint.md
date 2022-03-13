@@ -5,6 +5,17 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Leo](https://en.wikipedia.org/wiki/Leo_(constellation)) (March 12) - by Lihas
+
+- 11 Dependabot package updates
+- Accomplishments:
+    - fix: module resolver now includes lessons and users table when adding/deleting modules
+    - update: login/signup resolvers now return the userId which was done to help with the next-auth integration
+    - fix: accordion component is rendered without cutting off when body height is long
+    - update: `queryResolvers` directory was renamed to `resolvers` for refactoring purposes
+    - fix: resolved a security issue with submissions, now submissions are based on cliTokenId instead of userId. To learn more about this 
+           issue, you can find the discussion [here](https://github.com/garageScript/c0d3-app/issues/1551)
+
 # Sprint [Indus](https://en.wikipedia.org/wiki/Indus_(constellation)) (March 6) - by Flacial
 
 Onboarded [Sly](https://github.com/SlyBouhafs) into the engineering team!
