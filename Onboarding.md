@@ -32,5 +32,7 @@ A list of tips for you!
 ### Front-End
 * When writing tests, please write out the actual changes instead of `toMatchSnapShot()`. If we get lazy and use `toMatchSnapShots` all over the place, our tests slow down significantly and when we update a common component like the `AppNav`, there would be hundreds of snapshots to update.
 * Before building a component, please check the [storybook](https://deploy-preview-1430--youthful-thompson-448332.netlify.app/) to reuse existing components!
+* CSS classnames - follow [BEM Syntax](https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/). In a nutshell, `.block--modifier__element`
+  * Examples: `.person--female__hand` and `.person__hand--left`
 * Accessibility
   * [Use proper headings](https://webaim.org/techniques/semanticstructure/#contentstructure) 
