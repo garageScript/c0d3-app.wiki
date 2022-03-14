@@ -27,6 +27,14 @@ Note:
    - Please make sure to test if the live preview of the pull request is working correctly before approving/merging
 
 # Best Practices
+
+## Pull requests
+
+Each contributor must merge their own PRs unless it's an urgent bug fix.
+  - Benefits
+    - Every engineer takes ownership of their own readiness/pull requests
+    - Avoid potential mishaps (where a Do Not Merge flag was forgotten to be placed and PR gets merged in before its ready)
+
 ## Testing
 A list of tips for you!
 ### Front-End
