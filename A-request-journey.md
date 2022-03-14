@@ -2,7 +2,11 @@
 
 This document's goal is to help you understand the inner workings of the codebase by explaining what happens when a request is sent to https://c0d3.com. 
 
-# [https://c0d3.com/](https://c0d3.com/)
+# Web app
+
+Please start with the `c0d3.com` request, it is the most complete and has the most details. All subsequent request journeys are short high level descriptions
+
+## [https://c0d3.com/](https://c0d3.com/)
 
 **What happens when you type `https://c0d3.com` into your browser url bar and hit enter?**
 
@@ -34,6 +38,19 @@ This document's goal is to help you understand the inner workings of the codebas
 10. The request goes to `/api/graphql` (mentioned above) and makes its way to [submissions resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/submissionController.ts#L103), where Prisma is used to query the submissions for the given lesson.
 
 Done! Page is now completely loaded!
+
+## Sign In
+1. User clicks [sign in](https://github.com/garageScript/c0d3-app/blob/7461a30e6613470150edf662ade1a6a89bad8173/pages/login.tsx#L135) on the client side
+2. The request eventually arrives at the [graphql resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/authController.ts#L54), which either throws an error or sets the `session` cookie and returns the user information.
+3. When the client side receives the response, it [sets the corresponding errors](https://github.com/garageScript/c0d3-app/blob/7461a30e6613470150edf662ade1a6a89bad8173/pages/login.tsx#L130) if there are errors. If not, the [`localStorage` is updated and user redirected to `/curriculum`](https://github.com/garageScript/c0d3-app/blob/7461a30e6613470150edf662ade1a6a89bad8173/pages/login.tsx#L118).
+
+## Sign Up
+1. User clicks [sign up](https://github.com/garageScript/c0d3-app/blob/4b140cb4926a4c92ffcbc782a972e44b64185fc2/pages/signup.tsx#L161) on the client side
+2. A request eventually arrives at the [graphql resolver](https://github.com/garageScript/c0d3-app/blob/master/helpers/controllers/authController.ts#L103), which either throws an error or returns the user information.
+3. When the client side receives the response, it [sets the corresponding errors](https://github.com/garageScript/c0d3-app/blob/4b140cb4926a4c92ffcbc782a972e44b64185fc2/pages/signup.tsx#L178) if there are errors. If not, the [user shown the signup success component](https://github.com/garageScript/c0d3-app/blob/4b140cb4926a4c92ffcbc782a972e44b64185fc2/pages/signup.tsx#L206).
+4. The signup success component prompts user to [set their password](https://github.com/garageScript/c0d3-app/blob/4b140cb4926a4c92ffcbc782a972e44b64185fc2/pages/confirm/%5Btoken%5D.tsx#L38).
+5. When the user types their password and hits submit, a request goes to graphql resolver, which would either throw error or [sets the user cookie](https://github.com/garageScript/c0d3-app/blob/4b140cb4926a4c92ffcbc782a972e44b64185fc2/helpers/controllers/passwordController.ts#L101) and returns a success message.
+6. Once successful, user is shown a [success message](https://github.com/garageScript/c0d3-app/blob/master/pages/confirm/%5Btoken%5D.tsx#L20) with a button to continue to the curriculum page.
 
 # CLI
 
