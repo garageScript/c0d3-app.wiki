@@ -8,6 +8,8 @@ Interested in Stats? [C0d3.com Stats](http://metabase.c0d3.com/public/dashboard/
 
 Found an issue in the content? [How to update content](https://github.com/garageScript/c0d3-app/wiki/How-to-update-content)
 
+Want to contribute? Follow [development setup guide](https://github.com/garageScript/c0d3-app/wiki/Development-Setup).
+
 [Current Sprint](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint)
 
 [All Contributors](https://github.com/garageScript/c0d3-app/graphs/contributors)
