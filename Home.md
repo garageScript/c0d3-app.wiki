@@ -1,18 +1,18 @@
 Welcome to the c0d3.com wiki! Please refer the side bar to jump to direct wiki page
 
-Main site: https://www.c0d3.com
+- Main site: https://www.c0d3.com
 
-New to the engineering team? [Onboarding Doc](https://github.com/garageScript/c0d3-app/wiki/Onboarding)
+- New to the engineering team? [Onboarding Doc](https://github.com/garageScript/c0d3-app/wiki/Onboarding)
 
-Interested in Stats? [C0d3.com Stats](http://metabase.c0d3.com/public/dashboard/fb82398f-2395-44d5-ac6b-bc7982a70700)
+- Interested in Stats? [C0d3.com Stats](http://metabase.c0d3.com/public/dashboard/fb82398f-2395-44d5-ac6b-bc7982a70700)
 
-Found an issue in the content? [How to update content](https://github.com/garageScript/c0d3-app/wiki/How-to-update-content)
+- Found an issue in the content? [How to update content](https://github.com/garageScript/c0d3-app/wiki/How-to-update-content)
 
-Want to contribute? Follow [development setup guide](https://github.com/garageScript/c0d3-app/wiki/Development-Setup).
+- Want to contribute? Follow [development setup guide](https://github.com/garageScript/c0d3-app/wiki/Development-Setup).
 
-[Current Sprint](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint)
+- Our [Current Sprint](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint)
 
-[All Contributors](https://github.com/garageScript/c0d3-app/graphs/contributors)
+- See [All Contributors](https://github.com/garageScript/c0d3-app/graphs/contributors)
 
 # Repositories
 * C0D3
