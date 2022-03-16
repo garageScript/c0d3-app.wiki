@@ -61,6 +61,10 @@ To connect to postgres database inside container:
 1. Open bash console inside postgres container `docker exec -it c0d3_db /bin/bash`.
 2. Connect to postgres `psql -U c0d3_admin -d c0d3`. 
 
+
+To explore and manipulate the data in Prisma:
+- Run `npx prisma studio`
+
 If you have psql installed locally you can type `psql -U c0d3_admin -h localhost -p 5432 -d c0d3` with the same result.
 
 There are also various useful graphical database management tools like [pgAdmin](https://www.pgadmin.org/) and [dBeaver](https://dbeaver.io/).
