@@ -37,6 +37,11 @@ Each contributor must merge their own PRs unless it's an urgent bug fix.
 
 ## Testing
 A list of tips for you!
+
+### General
+
+* _Always_ use [expect.assertions](https://jestjs.io/docs/expect#expectassertionsnumber) to verify that all the assertions (e.g, `expect(1).toBe(1)`) are called during a test.
+
 ### Front-End
 * When writing tests, please write out the actual changes instead of `toMatchSnapShot()`. If we get lazy and use `toMatchSnapShots` all over the place, our tests slow down significantly and when we update a common component like the `AppNav`, there would be hundreds of snapshots to update.
   * Example of [what you should not to do](https://github.com/garageScript/c0d3-app/blob/master/__tests__/pages/admin/users.test.js#L66). In that example, it is taking snapshots repeatedly to make sure search filters are working. Instead, it is better to select the results and expect the number of results to be X.
