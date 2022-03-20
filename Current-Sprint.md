@@ -5,6 +5,16 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Mensa](https://en.wikipedia.org/wiki/Mensa_(constellation)) (March 20) - by Flacial
+
+-  ~15 Dependabot package updates
+
+- Achievements:
+  - Front end mutations for module componentsMessage
+  - fix: Admin dropdown styles (centered and without underline now)
+  - Organize GraphQL resolvers
+  - style: Improve DiffViewer styles
+
 # Sprint [Leo](https://en.wikipedia.org/wiki/Leo_(constellation)) (March 13) - by Lihas
 
 - 11 Dependabot package updates
