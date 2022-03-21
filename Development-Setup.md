@@ -106,7 +106,8 @@ Snapshots are failing with:
 Or `yarn autofix` is failing with `Component definition is missing display name` in `containers/withQueryLoader.tsx` error.
 
 You most likely installed a new module by using npm instead of yarn. While in theory these tools should be interchangeable, in practice it can result in such weird errors. Recloning git repo should help.  
-  
+
+If you get an error with `code: 'ERR_OSSL_EVP_UNSUPPORTED'` when running the storybook, run this command: `export NODE_OPTIONS=--openssl-legacy-provider`
 
 ### You are now all set up on your machine! Keep up the great work and thank you for your contributions 
 👍
