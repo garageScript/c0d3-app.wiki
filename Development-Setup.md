@@ -96,7 +96,7 @@ There are also various useful graphical database management tools like [pgAdmin]
 
 # Known problems
 
-Snapshots are failing with:
+- Snapshots are failing with:
 
 `
     - colSpan={5} +   colSpan={4}     `                                                    
@@ -107,7 +107,9 @@ Or `yarn autofix` is failing with `Component definition is missing display name`
 
 You most likely installed a new module by using npm instead of yarn. While in theory these tools should be interchangeable, in practice it can result in such weird errors. Recloning git repo should help.  
 
-If you get an error with `code: 'ERR_OSSL_EVP_UNSUPPORTED'` when running the storybook, run this command: `export NODE_OPTIONS=--openssl-legacy-provider`
+- If you get an error with `code: 'ERR_OSSL_EVP_UNSUPPORTED'` when running the storybook, run this command: `export NODE_OPTIONS=--openssl-legacy-provider`.
+
+- If for some reason the database doesn't get populated, `run npx ts-node -O '{"module":"commonjs"}' prisma/seed.ts`.
 
 ### You are now all set up on your machine! Keep up the great work and thank you for your contributions 
 👍
