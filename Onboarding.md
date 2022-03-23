@@ -28,6 +28,14 @@ Note:
 
 # Best Practices
 
+## Git
+
+- To pull a branch from another contributor's repo
+  - `git remote add user_name git@github.com:user_name/repo_name.git`
+  - `git fetch user_name`
+  - `git switch -c name_for_their_branch user_name/their_branch`
+
+
 ## Pull requests
 
 - Each contributor must merge their own PRs unless it's an urgent bug fix.
