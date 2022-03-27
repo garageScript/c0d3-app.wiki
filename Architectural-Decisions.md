@@ -45,7 +45,7 @@ Register Input
 
 If the username or email is unavailable, the user should see immediate feedback below in the input
 
-![Register Input Error](https://user-images.githubusercontent.com/35906419/160295567-acaeb6c3-ecca-4030-8a58-e3350f384bc3.png)
+![Register errors](https://user-images.githubusercontent.com/35906419/160295675-4e3b493b-2e5d-472b-96cd-e00c6f6260d2.png)
 
 The user should see one of two error messages:
 
@@ -137,7 +137,7 @@ Server returns
 
 ## Errors
 
-![Login errors](https://user-images.githubusercontent.com/35906419/160295611-06f110f7-68f3-45af-9b85-37de6532990d.png)
+![Login errors](https://user-images.githubusercontent.com/35906419/160295691-1fc36872-24c6-4822-a949-7c1149ed8c59.png)
 
 Errors are returned from the server and displayed on a warning `div` 
 
