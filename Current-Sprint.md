@@ -5,6 +5,20 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Norma](https://en.wikipedia.org/wiki/Norma_(constellation)) - Mar 26 by Amay
+This week concludes Sprint Norma! This constellation is in the southern hemisphere, so people living in silicon valley will never be able to see this constellation  unless they take a vacation to south america, australia, or antartica!
+
+[relewa](https://www.c0d3.com/profile/relewa) has finished the curriculum and joined our engineering team.
+
+This sprint's Achievements:
+  - 15 Package updates
+  - You can now login with Discord! No more username / password input! (To make this work you must first connect your discord account).
+  - Bug fix: There was a bug in the admin page that makes it impossible to edit any lesson / challenge text because the cursor jumps to the end on every keystroke. This has been fixed!
+  - UI fix: CSS fixes to polish a few UI issues (specifically, copy code button and the progress card padding).
+  - Feature: Our backend now keeps track of which CLI version students are using to submit code. This way, if we do a major upgrade to the CLI, we would be able to notify the students using the older version.
+
+Engineering changes: We noticed alot of code duplication when writing server side graphql return types for the different queries, so we started using graphql fragments! Read about fragments here: https://www.apollographql.com/docs/react/data/fragments/
+
 # Sprint [Mensa](https://en.wikipedia.org/wiki/Mensa_(constellation)) (March 20) - by Flacial
 
 -  ~15 Dependabot package updates
