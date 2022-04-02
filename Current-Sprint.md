@@ -17,7 +17,7 @@ This sprint's achievements:
 - Next-Auth: Set req.user from the session in getSession.
 - ref(@types): remove SignInReturn type.
 - Added fragments to graphql queries.
-- Feat: c0d3er bot New /user slash command, this will allow to get the user Discord username by their c0d3 username. Thanks to @VOID for the help!
+- Feat: c0d3er bot New `/lookup` slash command, this will allow to get the user Discord username by their c0d3 username. Thanks to @VOID for the help!
 
 # Sprint [Norma](https://en.wikipedia.org/wiki/Norma_(constellation)) - Mar 26 by Amay
 This week concludes Sprint Norma! This constellation is in the southern hemisphere, so people living in silicon valley will never be able to see this constellation  unless they take a vacation to south america, australia, or antartica!
