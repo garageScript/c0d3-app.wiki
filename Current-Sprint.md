@@ -5,6 +5,20 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Ophiuchus](https://en.wikipedia.org/wiki/Ophiuchus) - Apr 02 by Sly
+
+This week concludes sprint Ophiuchus! This constellation lies in the southern sky, on the celestial equator. Its name means “the serpent bearer” in Greek and it can be seen at latitudes between +80° and -80°.
+    
+    - 20 Dependabot package updates.
+
+This sprint's achievements:
+    - Feat: Added AdminLessonNav Component. This will help with organizing the lessons editing process later.
+    - Next-Auth: Wrap MyApp with SessionProvider.
+    - Next-Auth: Set req.user from the session in getSession.
+    - ref(@types): remove SignInReturn type.
+    - Added fragments to graphql queries.
+    - Feat: c0d3er bot New /user slash command, this will allow to get the user Discord username by their c0d3 username. Thanks to @VOID for the help!
+
 # Sprint [Norma](https://en.wikipedia.org/wiki/Norma_(constellation)) - Mar 26 by Amay
 This week concludes Sprint Norma! This constellation is in the southern hemisphere, so people living in silicon valley will never be able to see this constellation  unless they take a vacation to south america, australia, or antartica!
 
