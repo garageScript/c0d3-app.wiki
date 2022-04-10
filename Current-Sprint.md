@@ -5,6 +5,30 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Phoenix](https://en.wikipedia.org/wiki/Phoenix_(constellation)) - April 10 by Flacial
+
+- 16 Dependabot package updates
+
+This sprint's achievements:
+
+C0D3
+
+- fix: setup page ([https://www.c0d3.com/docs/setup](https://www.c0d3.com/docs/setup)) broken link that redirects to JS0 *(thanks to @chris.dev for reporting)*
+- fix: typo in JS1 part 2 *thanks to @zhenghongjie for reporting*
+- fix: storybook - storyshots snapshot keeps regenerating components props
+    - Whenever we try to push our changes to the repo, the file keeps regenerating the props such as `id`. The solution was to give one of the components an `id` so it won't be regenerated every time
+
+C0D3-CLI
+
+- feat(git): auto-detect checkout from non-master branch
+    - The CLI will now throw an error if the student didn’t checkout from master. A new Wiki page has been created to help on fixing this issue: [https://github.com/garageScript/c0d3-cli/wiki/Students-issues](https://github.com/garageScript/c0d3-cli/wiki/Students-issues)
+    
+
+C0D3r (discord bot)
+
+- feat(bot): replace "/user find" with "/lookup"
+    - The command to get a student’s username on Discord based on their C0D3 username
+
 # Sprint [Ophiuchus](https://en.wikipedia.org/wiki/Ophiuchus) - Apr 02 by Sly
 
 This week concludes sprint Ophiuchus! This constellation lies in the southern sky, on the celestial equator. Its name means “the serpent bearer” in Greek and it can be seen at latitudes between +80° and -80°.
