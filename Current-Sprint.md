@@ -14,7 +14,7 @@ This sprint's achievements:
 C0D3
 
 - fix: setup page ([https://www.c0d3.com/docs/setup](https://www.c0d3.com/docs/setup)) broken link that redirects to JS0 *(thanks to @chris.dev for reporting)*
-- fix: typo in JS1 part 2 *thanks to @zhenghongjie for reporting*
+- fix: typo in JS1 part 2 *(thanks to @zhenghongjie for reporting)*
 - fix: storybook - storyshots snapshot keeps regenerating components props
     - Whenever we try to push our changes to the repo, the file keeps regenerating the props such as `id`. The solution was to give one of the components an `id` so it won't be regenerated every time
 
