@@ -34,11 +34,12 @@ To begin we will need to set up the code base on your own machine. To do this we
 ### Setting up the project
 
 1. Run `yarn install` to install all of the dependencies needed to run the app. 
+  - If it failed with `The engine "node" is incompatible with this module` run it with `yarn install --ignore-engines` *(special case for `nextAuth` package)*
 
-2. Copy and rename the `.env.example` file to `.env` in your c0d3-app directory (on Linux and MacOS this can be done with `cp .env.example .env`). That file already contains the correct database environment variables for the docker container we use for development. Port numbers are completely arbitrary, as long as docker-compose.yml is consistent with this .env file you're good. **Never commit the `.env` file as it may contain secret API keys.**
+2. Copy and rename the `.env.example` file to `.env` in your c0d3-app directory (on Linux and macOS this can be done with `cp .env.example .env`). That file already contains the correct database environment variables for the docker container we use for development. Port numbers are completely arbitrary, as long as docker-compose.yml is consistent with this .env file you're good. **Never commit the `.env` file as it may contain secret API keys.**
 
-3. Now you can start the docker containers with `yarn db:up`. It will take some time for docker to pull and install everything, but at the end you will have a PostgreSQL container up and running. To stop all containers run `yarn db:down`, and to delete all the container data you can use `yarn db:down -v`. 
-    > If you get an error like `PermissionError` using `yarn db:up`, you may need to open the `package.json` file. Inside the file you will need to add `sudo` into the `yarn db:up` command like this `"db:up": "sudo docker-compose ..."` 
+3. Now you can start the docker containers with `yarn db:up`. It will take some time for docker to pull and install everything, but in the end, you will have a PostgreSQL container up and running. To stop all containers run `yarn db:down`, and to delete all the container data you can use `yarn db:down -v`. 
+    > If you get an error like `PermissionError` using `yarn db:up`, you may need to open the `package.json` file. Inside the fil,e you will need to add `sudo` into the `yarn db:up` command like this `"db:up": "sudo docker-compose ..."` 
 
 4. Now run `yarn db:init` to create the development database with fake data, needed to run the app. `yarn db:init` uses prisma migrations and seedData to initialize the development database. Here is the link to the prisma folder [Prisma](https://github.com/garageScript/c0d3-app/tree/master/prisma). When prompted to reset the database just confirm by pressing `y`.
 
@@ -46,7 +47,7 @@ To begin we will need to set up the code base on your own machine. To do this we
 
 Start the app by running `yarn dev`. If everything went right you will see the landing page running at `http://localhost:3000`. To run on a different port (3010) you can do `PORT=3010 yarn dev`. 
 
-There are three premade users: 
+There are three pre-made users: 
   - `admin:password` (admin, passed all lessons, can review submissions) 
   - `leetcoder:password` (passed all lessons, has a submission for each challenge, gave stars for admin user)
   - `newbie:password` (fresh new user).
@@ -105,7 +106,7 @@ There are also various useful graphical database management tools like [pgAdmin]
                       `
 Or `yarn autofix` is failing with `Component definition is missing display name` in `containers/withQueryLoader.tsx` error.
 
-You most likely installed a new module by using npm instead of yarn. While in theory these tools should be interchangeable, in practice it can result in such weird errors. Recloning git repo should help.  
+You most likely installed a new module by using npm instead of yarn. While in, theory these tools should be interchangeable, in practice, it can result in such weird errors. Recloning the git repo should help.  
 
 - If you get an error with `code: 'ERR_OSSL_EVP_UNSUPPORTED'` when running the storybook, run this command: `export NODE_OPTIONS=--openssl-legacy-provider`.
 
