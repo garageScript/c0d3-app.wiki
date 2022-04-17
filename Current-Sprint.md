@@ -10,9 +10,9 @@ A series of sprints dedicated to the constellations in the sky.
 - 11 Dependabot package updates.
 
 - This sprint's achievements:
-    - C0D3: Refactor: Export repeated strings into an enum.
-    - C0D3-CLI: fix: apk installing python by its alias
-    - C0D3-JS5: We updated the selfiequeen demo for js5 to reflect the requirements.
+  - C0D3: Refactor: Export repeated strings into an enum.
+  - C0D3-CLI: fix: apk installing python by its alias
+  - C0D3-JS5: We updated the selfiequeen demo for js5 to reflect the requirements.
 
 
 # Sprint [Phoenix](https://en.wikipedia.org/wiki/Phoenix_(constellation)) - April 10 by Flacial
