@@ -5,6 +5,16 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Reticulus](https://en.wikipedia.org/wiki/Reticulum) - April 17 by Sly
+
+- 11 Dependabot package updates.
+
+- This sprint's achievements:
+    - C0D3: Refactor: Export repeated strings into an enum.
+    - C0D3-CLI: fix: apk installing python by its alias
+    - C0D3-JS5: We updated the selfiequeen demo for js5 to reflect the requirements.
+
+
 # Sprint [Phoenix](https://en.wikipedia.org/wiki/Phoenix_(constellation)) - April 10 by Flacial
 
 - 16 Dependabot package updates
