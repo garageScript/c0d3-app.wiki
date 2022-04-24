@@ -5,6 +5,28 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Scorpius](https://en.wikipedia.org/wiki/Scorpius) - April 24 by Flacial
+
+General
+- 22 package updates
+- New app design specification
+
+C0D3
+- Updates
+  - feat: diff-viewer (where you code appears) file title is now truncated
+      - Ellipsis will appear if the title is longer than the container’s width.
+  - feat: Add Next.js router addon for storybook
+      - It’ll help us mock Next.js router (e.g., useRouter)
+  - feat: Create Breadcrumbs component
+      - It’ll be used for Admin and Mentor pages (related to C0D3 DOJO)
+  - feat: Redesign inputs form
+  - feat: Redesign App navigation bar
+
+- Fixes/Refactor:
+  - feat: Move the toolbar component to ReactDiffViewer toolbar prop
+  - feat: Update admin navigation component styles
+  - refactor: Export diff-viewer toolbar component to a function
+
 # Sprint [Reticulus](https://en.wikipedia.org/wiki/Reticulum) - April 17 by Sly
 
 - 11 Dependabot package updates.
