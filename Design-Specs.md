@@ -1,10 +1,25 @@
 # Mock based on Design
 [Design Link](https://scene.zeplin.io/project/5e19606fd539a701e62f9d70)
 # Global Style
-* Color
-  * primary: `rgb(84, 64, 216)` | `#5440d8`
-* Font: [Roboto](https://fonts.google.com/specimen/Roboto)
-* Brand Font: [PT Mono](https://fonts.google.com/specimen/PT+Mono)
+
+* Colors
+	* Primary: `hsl(248, 66%, 55%)` | `#5440d8`
+	* Text
+		* Dark purple: `hsl(248, 56%, 16%)` | `#181240`
+		* Gray purple: `hsl(249, 11%, 37%)` | `#575469`
+		* Light: `hsl(0, 0%, 100%)` | `#ffffff`
+	* Background
+		* purple: `hsl(248, 66%, 55%)` | `#5440d8`
+		* Green: `hsl(170, 66%, 38%)` | `#21a18c`
+		* Light Gray: `hsl(0, 0%, 96%)` | `#f5f5f5`
+		* Light Purple: `hsl(232, 100%, 97%)` | `#f0f2ff`
+		* White: `hsl(0, 0%, 100%)` | `#ffffff`
+		* Dark Gray: `hsl(248, 10%, 42%)` | `#636076`
+* Font: [Inter](https://fonts.google.com/specimen/Inter)
+* Brand Font: [PT Mono](https://fonts.google.com/specimen/PT+Mono)
+* Code Font: [Fira Code](https://fonts.google.com/specimen/Fira+Code?query=fira+code)
+* Display Font: [Rubik](https://fonts.google.com/specimen/Rubik)
+
 # Page Breakdown
 ## Landing
 ### Components - Shared
