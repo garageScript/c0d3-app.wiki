@@ -5,6 +5,22 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Taurus](https://en.wikipedia.org/wiki/Taurus_(constellation)) - May 1 by Lihas
+
+General
+- 10 package updates
+
+C0D3
+- Updates
+  - feat: Add text and color scss files based on updated design
+
+- Fixes/Refactor
+  - feat: Breadcrumbs dropdown not passing/storing the lesson ID
+  - feat: PT-MONO font wasn't loading properly 
+  - feat: Change to the appropriate discord environment variables
+  - feat: Update AppNav tests to fix a production bug
+
+
 # Sprint [Scorpius](https://en.wikipedia.org/wiki/Scorpius) - April 24 by Flacial
 
 General
