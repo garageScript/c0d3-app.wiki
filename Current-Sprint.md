@@ -5,6 +5,21 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Ursa Major](https://en.wikipedia.org/wiki/Ursa_Major) - May 9 by Sly
+
+This sprints achievements:
+
+- General
+	- Updated 4 dependencies.
+- Features:
+	- Create module inputs component
+	- Add Rubik font
+	- Add Fira Code font
+	- Add Inter bold font
+	- Add PTMono bold font
+- Updates:
+	- Add format to PT MONO font
+
 # Sprint [Taurus](https://en.wikipedia.org/wiki/Taurus_(constellation)) - May 1 by Lihas
 
 General
