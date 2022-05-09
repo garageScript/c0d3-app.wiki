@@ -9,8 +9,8 @@ A series of sprints dedicated to the constellations in the sky.
 
 This sprints achievements:
 
-- General
-	- Updated 4 dependencies.
+
+- Updated 4 dependencies.
 - Features:
 	- Create module inputs component
 	- Add Rubik font
