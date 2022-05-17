@@ -5,6 +5,12 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint [Virgo](https://en.wikipedia.org/wiki/Virgo_(constellation)) - May 17 by Amay
+
+Achievements:
+- Improved discord notifications
+- Admin Module navigation
+
 # Sprint [Ursa Major](https://en.wikipedia.org/wiki/Ursa_Major) - May 9 by Sly
 
 This sprints achievements:
