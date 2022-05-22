@@ -11,6 +11,7 @@ Achievements:
 - 16 Dependabot package updates
 - fix: Stories not working
 - feat: Update our text elements (h1, h2, h3, code, small and large paragraphs) styles
+- fix: Connect to discord modal appears for connected users
 
 # Sprint [Virgo](https://en.wikipedia.org/wiki/Virgo_(constellation)) - May 17 by Amay
 
