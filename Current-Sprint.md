@@ -5,6 +5,13 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
+# Sprint Unknown - May 22 by Flacial
+
+Achievements:
+- 16 Dependabot package updates
+- fix: Stories not working
+- feat: Update our text elements (h1, h2, h3, code, small and large paragraphs) styles
+
 # Sprint [Virgo](https://en.wikipedia.org/wiki/Virgo_(constellation)) - May 17 by Amay
 
 Achievements:
