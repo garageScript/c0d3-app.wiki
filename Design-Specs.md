@@ -1,5 +1,7 @@
 # Mock based on Design
-[Design Link](https://scene.zeplin.io/project/5e19606fd539a701e62f9d70)
+[Current Design](https://www.figma.com/file/f9xRyl1bJOjtBRd8zFORzg/c0d3?node-id=204%3A4486) 
+
+[Old Design Link](https://scene.zeplin.io/project/5e19606fd539a701e62f9d70)
 # Global Style
 
 * Colors
