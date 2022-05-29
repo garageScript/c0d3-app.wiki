@@ -1,5 +1,7 @@
 # Sprint Info
-- Weekly on Saturday, 9pm PST.
+- Weekly on Sundays.
+
+# [Sprint Constellations](https://github.com/garageScript/c0d3-app/wiki/Sprint-Constellations)
 
 # Summary ( May 18 - Oct30)
 This sprint, we have accomplished ALOT! We have bulletpoints and some pictures!
