@@ -1,7 +1,7 @@
 # Sprint Constellations
 A series of sprints dedicated to the constellations in the sky.
 
-# Sprint Unknown - May 22 by Flacial
+# Final sprint - May 22 by Flacial
 
 Achievements:
 - 16 Dependabot package updates
@@ -37,7 +37,7 @@ General
 
 C0D3
 - Updates
-  - feat: Add text and color scss files based on updated design
+  - feat: Add text and color CSS files based on updated design
 
 - Fixes/Refactor
   - feat: Breadcrumbs dropdown not passing/storing the lesson ID
@@ -75,7 +75,7 @@ C0D3
 - This sprint's achievements:
   - C0D3: Refactor: Export repeated strings into an enum.
   - C0D3-CLI: fix: apk installing python by its alias
-  - C0D3-JS5: We updated the selfiequeen demo for js5 to reflect the requirements.
+  - C0D3-JS5: We updated the selfie queen demo for js5 to reflect the requirements.
 
 
 # Sprint [Phoenix](https://en.wikipedia.org/wiki/Phoenix_(constellation)) - April 10 by Flacial
@@ -94,7 +94,7 @@ C0D3
 C0D3-CLI
 
 - feat(git): auto-detect checkout from non-master branch
-    - The CLI will now throw an error if the student didn’t checkout from master. A new Wiki page has been created to help on fixing this issue: [https://github.com/garageScript/c0d3-cli/wiki/Students-issues](https://github.com/garageScript/c0d3-cli/wiki/Students-issues)
+    - The CLI will now throw an error if the student didn’t checkout from the master. A new Wiki page has been created to help on fixing this issue: [https://github.com/garageScript/c0d3-cli/wiki/Students-issues](https://github.com/garageScript/c0d3-cli/wiki/Students-issues)
     
 
 C0D3r (discord bot)
@@ -114,21 +114,21 @@ This sprint's achievements:
 - Next-Auth: Set req.user from the session in getSession.
 - ref(@types): remove SignInReturn type.
 - Added fragments to graphql queries.
-- Feat: c0d3er bot New `/lookup` slash command, this will allow to get the user Discord username by their c0d3 username. Thanks to @VOID for the help!
+- Feat: c0d3er bot New `/lookup` slash command, this will allow getting the user Discord username by their c0d3 username. Thanks to @VOID for the help!
 
 # Sprint [Norma](https://en.wikipedia.org/wiki/Norma_(constellation)) - Mar 26 by Amay
-This week concludes Sprint Norma! This constellation is in the southern hemisphere, so people living in silicon valley will never be able to see this constellation  unless they take a vacation to south america, australia, or antartica!
+This week concludes Sprint Norma! This constellation is in the southern hemisphere, so people living in silicon valley will never be able to see this constellation unless they take a vacation to South America, Australia, or Antarctica!
 
 [relewa](https://www.c0d3.com/profile/relewa) has finished the curriculum and joined our engineering team.
 
 This sprint's Achievements:
   - 15 Package updates
-  - You can now login with Discord! No more username / password input! (To make this work you must first connect your discord account).
-  - Bug fix: There was a bug in the admin page that makes it impossible to edit any lesson / challenge text because the cursor jumps to the end on every keystroke. This has been fixed!
-  - UI fix: CSS fixes to polish a few UI issues (specifically, copy code button and the progress card padding).
+  - You can now log in with Discord! No more username/password input! (To make this work you must first connect your discord account).
+  - Bugfix: There was a bug in the admin page that makes it impossible to edit any lesson/challenge text because the cursor jumps to the end on every keystroke. This has been fixed!
+  - UI fix: CSS fixes to polish a few UI issues (specifically, the copy code button and the progress card padding).
   - Feature: Our backend now keeps track of which CLI version students are using to submit code. This way, if we do a major upgrade to the CLI, we would be able to notify the students using the older version.
 
-Engineering changes: We noticed alot of code duplication when writing server side graphql return types for the different queries, so we started using graphql fragments! Read about fragments here: https://www.apollographql.com/docs/react/data/fragments/
+Engineering changes: We noticed a lot of code duplication when writing server-side graphql return types for the different queries, so we started using graphql fragments! Read about fragments here: https://www.apollographql.com/docs/react/data/fragments/
 
 # Sprint [Mensa](https://en.wikipedia.org/wiki/Mensa_(constellation)) (March 20) - by Flacial
 
@@ -149,7 +149,7 @@ Engineering changes: We noticed alot of code duplication when writing server sid
     - fix: accordion component is rendered without cutting off when body height is long
     - update: `queryResolvers` directory was renamed to `resolvers` for refactoring purposes
     - fix: resolved a security issue with submissions, now submissions are based on cliTokenId instead of userId. To learn more about this 
-           issue, you can find the discussion [here](https://github.com/garageScript/c0d3-app/issues/1551)
+           the issue, you can find the discussion [here](https://github.com/garageScript/c0d3-app/issues/1551)
 
 # Sprint [Indus](https://en.wikipedia.org/wiki/Indus_(constellation)) (March 6) - by Flacial
 
@@ -165,10 +165,10 @@ Onboarded [Sly](https://github.com/SlyBouhafs) into the engineering team!
 - 5 Dependabot package updates
 - Accomplishments:
     - Feat: add the ability to collapse submission files
-    - Fix: empty comment get submitted (when “comment” is chosen as the type of the feedback)
+    - Fix: empty comment gets submitted (when “comment” is chosen as the type of the feedback)
     - Fix: signup page errors weren’t appearing
     - Feat: add loading spinner to the login/signup button in login/signup pages
-    - Feat: add the ability to scroll horizontally in the `DiffViewer` to improve mobile experience
+    - Feat: add the ability to scroll horizontally in the `DiffViewer` to improve the mobile experience
     - Fix: signup/login buttons in the nav appear for logged in users
     - Update: copyright year from 2021 to 2022
 
@@ -177,24 +177,24 @@ Onboarded [Sly](https://github.com/SlyBouhafs) into the engineering team!
 - 29 Dependabot package updates
 - Accomplishments:
     - Add modules CRUD operations backend support for C0D3 Dojo
-    - Integrate Copy button component into the UI
-    - Minor changes to the `DiffView` component to improve mobile experience
-    - Integrate Comment delete button into the UI
+    - Integrate the Copy button component into the UI
+    - Minor changes to the `DiffView` component to improve the mobile experience
+    - Integrate the Comment delete button into the UI
     - Fix: `LessonCard` completion badge styles aren't applied
-    - Fix: Lessons progress styles in the profile page weren’t applied
+    - Fix: Lessons progress styles on the profile page weren’t applied
 
 # Sprint [Fornax](https://en.wikipedia.org/wiki/Fornax) (Feb 12) - by Lihas
 
 - 14 Dependabot package updates
 - Accomplishments:
   - Added backend support for deleting comments while reviewing submissions
-  - Created a copy button component which can be used to copy text to a user's clipboard
+  - Created a copy button component that can be used to copy text to a user's clipboard
 
 # Sprint [Equuleus](https://en.wikipedia.org/wiki/Equuleus) (Feb 6) - by Flacial
 
 - 32 Dependabot package updates
 - Accomplishments:
-  - Feature: Challenge description can be viewed from within the submission!
+  - Feature: The challenge description can be viewed from within the submission!
   - Created the GraphQL type definitions for C0D3 Dojo modules
 
 # Sprint [Draco](https://en.wikipedia.org/wiki/Draco_(constellation)) (Jan 30) - by Ago3
@@ -208,7 +208,7 @@ Onboarded [Sly](https://github.com/SlyBouhafs) into the engineering team!
 * Onboarded 2 new engineers! [lihas](https://www.c0d3.com/profile/lihas) and [stolethesauce](https://www.c0d3.com/profile/stolethesauce)
 * ~60 Dependabot package updates
 * Accomplishments:
-  * Upgraded NextJS (our core framework) to v12! This is their [biggest release ever](https://nextjs.org/blog/next-12) with many cool features. This upgrade was important to us because alot of our libraries are upgraded to only support native es modules and we couldn't upgrade them because our NextJS framework does not support native es modules. We hope to slowly take advantage of more benefits of this upgrade like using their rust compiler instead of babel.
+  * Upgraded NextJS (our core framework) to v12! This is their [biggest release ever](https://nextjs.org/blog/next-12) with many cool features. This upgrade was important to us because a lot of our libraries are upgraded to only support native es modules and we couldn't upgrade them because our NextJS framework does not support native es modules. We hope to slowly take advantage of more benefits of this upgrade like using their rust compiler instead of babel.
     * This upgrade caused a production issue because during live build, a package caused [a backend error](https://github.com/garageScript/c0d3-app/pull/1325) that only happened on our live environment!
   * Bug Fix: When you login with an error like incorrect password, it will now show you the correct error message! Previously it was showing undefined
   * Bug Fix: When you review submissions, when you click on preview mode you may notice a big jump in height. This has been fixed!
