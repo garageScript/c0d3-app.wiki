@@ -4,14 +4,24 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Aether](https://en.wikipedia.org/wiki/Aether_(mythology)) — June 5 By Flacial
+
+Achievements:
+
+- **General**
+	- Updated 16 dependencies.
+	- Added a section about reusing branches on the setup page (https://www.c0d3.com/docs/setup#reusing-your-branches).
+- **Fixes**
+	- The main app font was not loading because the font file name was incorrect.
+
 ## Sprint [Achlys](https://en.wikipedia.org/wiki/Achlys) — May 29 By Sly
 
 Achievements:
 - **General**:
 	- Updated 12 dependencies.
 - **Fixes**:
-	- Low accessibility metrics: After the fix, accessibility score went from 64% to 95%.
-	- Freeze mock object: Freeze the `useSessionReturn` object so it can't be mutated by tests.
+	- Low accessibility metrics: After the fix, the accessibility score went from 64% to 95%.
+	- Freeze mock object: Freeze the `useSessionReturn` object, so it can't be mutated by tests.
 	- Connect to discord modal appears for connected users: This fixes the issue where the modal keeps showing for connected users.
 - **Features**:
 	- Next-Auth: Add JWT and Session callbacks: This adds JWT and Session callbacks. It will help us set the user object into the session.
