@@ -12,8 +12,8 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 	- Fixed lessons typos.  
 - **Features**:  
 	- Redesigned adminLessonSideNav  
-	- refactor render prop into a functional component  
-	- refactor auto-fill order input in AdminLessonInputs component  
+	- Refactor render prop into a functional component  
+	- Refactor auto-fill order input in AdminLessonInputs component  
 
 ## Sprint [Aether](https://en.wikipedia.org/wiki/Aether_(mythology)) — June 5 By Flacial
 
