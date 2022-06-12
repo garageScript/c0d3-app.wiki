@@ -4,6 +4,17 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Aion](https://en.wikipedia.org/wiki/Aion_(deity)) — June 12 By Sly
+
+- **General:**  
+	- Updated 22 dependencies.  
+- **Fixes:**  
+	- Fixed lessons typos.  
+- **Features**:  
+	- Redesigned adminLessonSideNav  
+	- refactor render prop into a functional component  
+	- refactor auto-fill order input in AdminLessonInputs component  
+
 ## Sprint [Aether](https://en.wikipedia.org/wiki/Aether_(mythology)) — June 5 By Flacial
 
 Achievements:
