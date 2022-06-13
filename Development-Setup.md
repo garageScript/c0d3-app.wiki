@@ -110,7 +110,7 @@ You most likely installed a new module by using npm instead of yarn. While in, t
 
 - If you get an error with `code: 'ERR_OSSL_EVP_UNSUPPORTED'` when running the storybook, run this command: `export NODE_OPTIONS=--openssl-legacy-provider`.
 
-- If for some reason the database doesn't get populated, run `npx ts-node -O '{"module":"commonjs"}' prisma/seed.ts`.
+- If for some reason the database doesn't get populated, run `npx ts-node -O '{"module":"commonjs"}' prisma/seed.ts`
   - `-O`: override compiler options
   - `'{"module":"commonjs"}'`: compile it to commonJS instead of ESM
 
