@@ -1,5 +1,5 @@
 # Intro
-Best practice to follow
+Best practice to follow for engineering team
 * when you run `npm run test`, there's a column called `Uncovered Lines` that tells you which lines are not tested
 
 # Development
@@ -21,6 +21,11 @@ Best practice to follow
 
 # React
 * [If you don't have children, please do one self-closing tag](https://reactjs.org/docs/jsx-in-depth.html)
+
+# CSS
+* Use [variables](https://github.com/garageScript/c0d3-app/blob/master/scss/__variables.module.scss) in your CSS instead of [hard coded values](https://github.com/garageScript/c0d3-app/pull/1989/files#r900925571). The first benefit of using variables is that if we need to change the background or text color of the page, we just change the variable (alot of sites do holiday themeing). Another benefit is that it prevents us from getting to a place where we have different colors for the same text. 
+* **Do NOT** Copy auto generated css from design tool, because it includes alot of unnecessary properties that are already set by default. Copying auto generated css will cause our CSS to be very bloated and unmanageable. [Example](https://github.com/garageScript/c0d3-app/pull/1989/files#r900926248)
+* Padding and margins for css should use `px` so that UI elements look consistent across all devices and screen sizes. [Example of wrong usage](https://github.com/garageScript/c0d3-app/pull/1989/files#r900925224) 
 
 # Learning
 * [Setup GraphQL backend in NextJS](https://blog.logrocket.com/building-a-graphql-server-in-next-js/)
