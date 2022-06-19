@@ -1,6 +1,5 @@
 # Intro
 Best practice to follow for engineering team
-* when you run `npm run test`, there's a column called `Uncovered Lines` that tells you which lines are not tested
 
 # Development
 * All of your commits **must be** tagged with an issue number. If your commit fixes / resolves an issue, make sure it says in your commit. For example: 
@@ -19,13 +18,27 @@ Best practice to follow for engineering team
 * On the back end, use internal logger function to log error to sentry
 * Create a Design Doc for any large or complex issues or features. Need to figure out why you need one? [Read about Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/). [List of design docs](https://github.com/garageScript/c0d3-app/issues?q=is%3Aopen+is%3Aissue+label%3A%22Design+Doc%22)
 
-# React
+# FrontEnd
+* Before building a component, please check the [storybook](https://deploy-preview-1430--youthful-thompson-448332.netlify.app/) to reuse existing components!
+* Accessibility
+  * [Use proper headings](https://webaim.org/techniques/semanticstructure/#contentstructure) 
+
+## React
 * [If you don't have children, please do one self-closing tag](https://reactjs.org/docs/jsx-in-depth.html)
 
-# CSS
+## CSS
 * Use [variables](https://github.com/garageScript/c0d3-app/blob/master/scss/__variables.module.scss) in your CSS instead of [hard coded values](https://github.com/garageScript/c0d3-app/pull/1989/files#r900925571). The first benefit of using variables is that if we need to change the background or text color of the page, we just change the variable (alot of sites do holiday themeing). Another benefit is that it prevents us from getting to a place where we have different colors for the same text. 
 * **Do NOT** Copy auto generated css from design tool, because it includes alot of unnecessary properties that are already set by default. Copying auto generated css will cause our CSS to be very bloated and unmanageable. [Example](https://github.com/garageScript/c0d3-app/pull/1989/files#r900926248)
 * Padding and margins for css should use `px` so that UI elements look consistent across all devices and screen sizes. [Example of wrong usage](https://github.com/garageScript/c0d3-app/pull/1989/files#r900925224) 
+* CSS classnames - follow [BEM Syntax](https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/). In a nutshell, `.block--modifier__element`
+  * Examples: `.person--female__hand` and `.person__hand--left`
+
+# Testing
+* when you run `npm run test`, there's a column called `Uncovered Lines` that tells you which lines are not tested
+* When writing tests, please write out the actual changes instead of `toMatchSnapShot()`. If we get lazy and use `toMatchSnapShots` all over the place, our tests slow down significantly and when we update a common component like the `AppNav`, there would be hundreds of snapshots to update.
+  * Example of [what you should not do](https://github.com/garageScript/c0d3-app/blob/master/__tests__/pages/admin/users.test.js#L66). In that example, it is taking snapshots repeatedly to make sure search filters are working. Instead, it is better to select the results and expect the number of results to be X.
+* _Always_ use [expect.assertions](https://jestjs.io/docs/expect#expectassertionsnumber) to verify that all the assertions (e.g, `expect(1).toBe(1)`) are called during a test.
+  * If async code is being used, there's only one assertion, and the assertions count is more than 1. Use [expect.hasAssertions](https://jestjs.io/docs/expect#expecthasassertions).
 
 # Learning
 * [Setup GraphQL backend in NextJS](https://blog.logrocket.com/building-a-graphql-server-in-next-js/)
