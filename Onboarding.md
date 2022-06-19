@@ -27,7 +27,9 @@ Note:
    - Please make sure to test if the live preview of the pull request is working correctly before approving/merging
 
 # Best Practices
+When you code, make sure to follow [our best practice guidelines](https://github.com/garageScript/c0d3-app/wiki/Engineering-Practices)
 
+# General Knowledge
 ## Git
 
 - To pull a branch from another contributor's repo
@@ -35,27 +37,9 @@ Note:
   - `git fetch user_name`
   - `git switch -c name_for_their_branch user_name/their_branch`
 
-
 ## Pull requests
 
 - Each contributor must merge their own PRs unless it's an urgent bug fix.
   - Benefits
     - Every engineer takes ownership of their own readiness/pull requests
     - Avoid potential mishaps (where a Do Not Merge flag was forgotten to be placed and PR gets merged in before its ready)
-
-## Testing
-A list of tips for you!
-
-### General
-
-* _Always_ use [expect.assertions](https://jestjs.io/docs/expect#expectassertionsnumber) to verify that all the assertions (e.g, `expect(1).toBe(1)`) are called during a test.
-  * If async code is being used, there's only one assertion, and the assertions count is more than 1. Use [expect.hasAssertions](https://jestjs.io/docs/expect#expecthasassertions).
-
-### Front-End
-* When writing tests, please write out the actual changes instead of `toMatchSnapShot()`. If we get lazy and use `toMatchSnapShots` all over the place, our tests slow down significantly and when we update a common component like the `AppNav`, there would be hundreds of snapshots to update.
-  * Example of [what you should not do](https://github.com/garageScript/c0d3-app/blob/master/__tests__/pages/admin/users.test.js#L66). In that example, it is taking snapshots repeatedly to make sure search filters are working. Instead, it is better to select the results and expect the number of results to be X.
-* Before building a component, please check the [storybook](https://deploy-preview-1430--youthful-thompson-448332.netlify.app/) to reuse existing components!
-* CSS classnames - follow [BEM Syntax](https://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/). In a nutshell, `.block--modifier__element`
-  * Examples: `.person--female__hand` and `.person__hand--left`
-* Accessibility
-  * [Use proper headings](https://webaim.org/techniques/semanticstructure/#contentstructure) 
