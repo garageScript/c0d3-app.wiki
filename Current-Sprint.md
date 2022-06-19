@@ -6,13 +6,13 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 ## Sprint [Ananke](https://en.wikipedia.org/wiki/Ananke) — June 19 - Flacial
 
-General:
-    Updated 10 dependencies
-Fixes:
-    Add a missing solution for a JS2 exercise
-Features:
-    Created a part of the new Admin lessons page for managing DOJO modules
-    Add flagged exercise-related columns to the database Exercise table (flaggedBy, flaggedAt, flagReason...etc)
+- General:
+    - Updated 10 dependencies
+- Fixes:
+    - Add a missing solution for a JS2 exercise
+- Features:
+    - Created a part of the new Admin lessons page for managing DOJO modules
+    - Add flagged exercise-related columns to the database Exercise table (flaggedBy, flaggedAt, flagReason...etc)
 
 ## Sprint [Aion](https://en.wikipedia.org/wiki/Aion_(deity)) — June 12 By Sly
 
