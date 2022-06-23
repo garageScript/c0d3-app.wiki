@@ -114,5 +114,11 @@ You most likely installed a new module by using npm instead of yarn. While in, t
   - `-O`: override compiler options
   - `'{"module":"commonjs"}'`: compile it to commonJS instead of ESM
 
+If you get the following error on Windows:
+```
+title="November 6, 2000 12:00 AM"
+title="November 5, 2000 7:00 PM"
+```
+[Upgrade node](https://github.com/nvm-sh/nvm#usage) to v16.15.1 
 ### You are now all set up on your machine! Keep up the great work and thank you for your contributions 
 👍
