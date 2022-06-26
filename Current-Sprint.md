@@ -4,6 +4,18 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Angelos](https://en.wikipedia.org/wiki/Angelos_(mythology)) — June 26 - Flacial
+
+- **General:**
+  - Updated 13 dependencies
+
+- **Features:**
+  - Create a Lesson card that will be used to represent a Lesson in the new Lessons page
+
+- **Fixes:**
+  - Remove URL parameters (e.g, `/[id]`) from the Breadcrumb component items
+  - Generate useDeleteExercise. The package GraphQL code-gen that we use to generate GraphQL types and hooks require us to manually create the mutation/query document in order to create a React hook
+
 ## Sprint [Ananke](https://en.wikipedia.org/wiki/Ananke) — June 19 - Flacial
 
 - General:
