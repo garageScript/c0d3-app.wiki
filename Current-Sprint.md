@@ -4,6 +4,16 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Chaos](https://en.wikipedia.org/wiki/Chaos_(cosmogony)) — July 3 - Harry
+
+- **General:**
+  - Updated 15 dependencies
+
+- **Features:**
+  - Added ability to change color of copy button(copy code)
+  - Created Exercise card which will represent individual Exercise on new Exercises page
+  - Added flag and unflag mutations for Exercises
+  
 ## Sprint [Angelos](https://en.wikipedia.org/wiki/Angelos_(mythology)) — June 26 - Flacial
 
 - **General:**
