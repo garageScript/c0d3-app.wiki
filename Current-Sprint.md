@@ -7,7 +7,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 ## Sprint [Chaos](https://en.wikipedia.org/wiki/Chaos_(cosmogony)) — July 3 - Harry
 
 - **General:**
-  - Updated 15 dependencies
+  - Updated 19 dependencies
 
 - **Features:**
   - Added ability to change color of copy button(copy code)
