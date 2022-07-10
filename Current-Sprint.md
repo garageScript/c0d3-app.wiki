@@ -4,6 +4,19 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Chronos](https://en.wikipedia.org/wiki/Chronos) — July 10 - Flacial
+
+**General**
+- Updated 22 dependencies
+
+**Features/c0d3**
+- Create a GraphQL query document to get the flagged exercises
+- Update the `sendSubmission` type to stop taking `cliToken` field (c0d3-cli doesn't need to send the `cliToken` now)
+
+**Features/c0d3-cli**
+- Stop sending the `cliToken` in the mutation that creates the submission as it's now sent in the authorization header
+- Add Sentry to capture errors. If any unhandled error occurred, we shall now know about it!
+
 ## Sprint [Chaos](https://en.wikipedia.org/wiki/Chaos_(cosmogony)) — July 3 - Harry
 
 - **General:**
