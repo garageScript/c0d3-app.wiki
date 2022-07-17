@@ -4,6 +4,16 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Demeter](https://en.wikipedia.org/wiki/Demeter) — July 17 - Harry
+
+**General**
+- Updated 15 dependencies
+
+**Fixes/bugs:
+- Fixed lessonSlug test case that was failing at random times.
+- Streamlined lesson content style which added margins and indentations for collapsible content(i.e. answers).
+- Updated routing, which now uses lessonSlug instead of lessonID for reviewing challenge submissions links.
+
 ## Sprint [Chronos](https://en.wikipedia.org/wiki/Chronos) — July 10 - Flacial
 
 **General**
