@@ -36,6 +36,7 @@ When you code, make sure to follow [our best practice guidelines](https://github
   - `git remote add user_name git@github.com:user_name/repo_name.git`
   - `git fetch user_name`
   - `git switch -c name_for_their_branch user_name/their_branch`
+- Use `git mv` to rename or move files/directories
 
 ## Pull requests
 
