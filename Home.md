@@ -1,14 +1,16 @@
-Welcome to the c0d3.com wiki! Please refer the side bar to jump to direct wiki page
+# Home
+
+Welcome to the c0d3.com wiki! Please refer to the sidebar to jump to the direct wiki page
 
 - Main site: https://www.c0d3.com
 
 - New to the engineering team? [Onboarding Doc](https://github.com/garageScript/c0d3-app/wiki/Onboarding)
 
-- Interested in Stats? [C0d3.com Stats](http://metabase.c0d3.com/public/dashboard/fb82398f-2395-44d5-ac6b-bc7982a70700)
+- Interested in Stats? [c0d3.com stats](http://metabase.c0d3.com/public/dashboard/fb82398f-2395-44d5-ac6b-bc7982a70700)
 
 - Found an issue in the content? [How to update content](https://github.com/garageScript/c0d3-app/wiki/How-to-update-content)
 
-- Want to contribute? Follow [development setup guide](https://github.com/garageScript/c0d3-app/wiki/Development-Setup).
+- Want to contribute? Follow [Development setup guide](https://github.com/garageScript/c0d3-app/wiki/Development-Setup).
 
 - Our [Current Sprint](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint)
 
