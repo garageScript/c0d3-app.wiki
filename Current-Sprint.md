@@ -4,6 +4,20 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Erebus](https://en.wikipedia.org/wiki/Erebus) — July 24 - Flacial
+
+**General**
+
+Updated 22 dependencies
+
+**Features/c0d3**
+
+- Started refactoring our component folder structure to have all the component files under the same directory.
+
+**Features/c0d3-cli**
+
+- Auto-detect file issues before submitting
+
 ## Sprint [Demeter](https://en.wikipedia.org/wiki/Demeter) — July 17 - Harry
 
 **General**
