@@ -17,6 +17,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 - Moved all AdminLessonInputs component files into it’s own folder
 - Upgraded Prisma to version 4.0
 - Created a new Admin Lessons page.
+- Added cross-env for better compatibility running scripts between Windows and Mac/Linux users
 
 **Fix**
 - Fixed issue for lessonSlugs page where matching snapshots previously did not work
