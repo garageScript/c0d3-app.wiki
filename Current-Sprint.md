@@ -4,6 +4,27 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Erinyes](https://en.wikipedia.org/wiki/Erinyes) — July 31 - Harry
+
+**C0D3:**
+
+**General**
+Updated 9 dependencies
+Reverted 1 dependency(Bootstrap from 5.2.0 to 5.1.3)
+
+**Features**
+Refactored component folder structure for ChallengeMaterial, Card, and Breadcrumbs
+Moved all AdminLessonInputs component files into it’s own folder
+Upgraded Prisma to version 4.0
+Created a new Admin Lessons page.
+Fix
+Fixed issue for lessonSlugs page where matching snapshots previously did not work
+ 
+**MyProxy:**
+
+**Fixes**
+Fixed ssh key update path so that MyProxy gets all old keys right.
+
 ## Sprint [Erebus](https://en.wikipedia.org/wiki/Erebus) — July 24 - Flacial
 
 **General**
