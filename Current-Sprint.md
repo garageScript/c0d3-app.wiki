@@ -6,7 +6,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 ## Sprint [Erinyes](https://en.wikipedia.org/wiki/Erinyes) — July 31 - Harry
 
-###**C0D3:**
+### **C0D3:**
 
 **General**
 - Updated 9 dependencies
