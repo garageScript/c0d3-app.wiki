@@ -9,8 +9,8 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 **C0D3:**
 
 **General**
-Updated 9 dependencies
-Reverted 1 dependency(Bootstrap from 5.2.0 to 5.1.3)
+- Updated 9 dependencies
+- Reverted 1 dependency(Bootstrap from 5.2.0 to 5.1.3)
 
 **Features**
 - Refactored component folder structure for ChallengeMaterial, Card, and Breadcrumbs
