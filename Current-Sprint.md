@@ -24,7 +24,9 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 ### **MyProxy:**
 
 **Fix**
-- Fixed ssh key update path so that MyProxy gets all old keys right.
+- Fixed ssh key update path so that MyProxy gets all old keys right. Ssh keys used to reset periodically. Each time a new key got added, old keys were removed involuntarily from the ssh organization file. We used to manually fix by copying old keys into the ssh organization file. 
+
+
 
 ## Sprint [Erebus](https://en.wikipedia.org/wiki/Erebus) — July 24 - Flacial
 
