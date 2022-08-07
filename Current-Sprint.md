@@ -17,6 +17,12 @@ Features
 Fixes
 - Fix a typo in js3/preflight (Thanks @code4christ for fixing it!)
 
+**C0D3-CLI**
+
+Features
+- Verify if the challenge file to be submitted is equal to the selected challenge to submit to.
+  - If you modified `1.js`, and tried to submit to the 2nd challenge the select menu that appears after executing `c0d3 submit`, it'll throw an error and explain how you could solve it.
+
 ## Sprint [Erinyes](https://en.wikipedia.org/wiki/Erinyes) — July 31 - Harry
 
 ### **C0D3:**
