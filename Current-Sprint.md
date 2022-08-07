@@ -4,6 +4,19 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Eros](https://en.wikipedia.org/wiki/Eros) — Aug 7 - Flacial
+
+**General**
+- ~14 dependabot package updates
+
+**C0D3**
+
+Features
+- Set password from signup page instead of going to a different page
+
+Fixes
+- Fix a typo in js3/preflight (Thanks @code4christ for fixing it!)
+
 ## Sprint [Erinyes](https://en.wikipedia.org/wiki/Erinyes) — July 31 - Harry
 
 ### **C0D3:**
