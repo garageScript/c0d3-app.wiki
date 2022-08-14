@@ -4,6 +4,20 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Gaia](https://en.wikipedia.org/wiki/Gaia) — Aug 14 - Harry
+
+**C0D3**
+
+General
+- Updated 10 dependencies
+
+Features
+- Refactored Component folder structure for ContributorCard, ConnectToDiscordModal, and CommentBox
+
+**C0D3 CLI**
+- Added feature that listed files submitted if user tries to submit more than 1 file.
+- Bumped from v2.3.1 to v2.3.2
+
 ## Sprint [Eros](https://en.wikipedia.org/wiki/Eros) — Aug 7 - Flacial
 
 **General**
