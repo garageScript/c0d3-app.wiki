@@ -18,6 +18,9 @@ Features
 - Added feature that listed files submitted if user tries to submit more than 1 file.
 - Bumped from v2.3.1 to v2.3.2
 
+**FreeDomains**
+- Solved the issues with SSH keys where users got denied permission when trying to push changes to their repos 
+
 ## Sprint [Eros](https://en.wikipedia.org/wiki/Eros) — Aug 7 - Flacial
 
 **General**
