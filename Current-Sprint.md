@@ -9,7 +9,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 **C0D3**
 
 General
-- Updated 10 dependencies
+- Updated 12 dependencies
 
 Features
 - Refactored Component folder structure for ContributorCard, ConnectToDiscordModal, and CommentBox
