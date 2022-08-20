@@ -95,6 +95,10 @@ There are also various useful graphical database management tools like [pgAdmin]
 ## Development Goodies - Extensions
 [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/): It allows you to inspect the React component hierarchies in the Chrome or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/) Developer Tools.
 
+## Known problems
+
+Encountered an issue? Check the [Troubleshooting page](https://github.com/garageScript/c0d3-app/wiki/Troubleshooting)
+
 ---
 ### You are now all set up on your machine! Keep up the great work and thank you for your contributions 
 👍
