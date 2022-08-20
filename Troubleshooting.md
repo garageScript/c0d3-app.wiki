@@ -2,6 +2,22 @@
 
 Here's a list of the most common errors and how you could fix them
 
+## Setup
+
+# Known problems
+
+- You most likely installed a new module by using npm instead of yarn. While in, theory these tools should be interchangeable, in practice, it can result in such weird errors. Recloning the git repo should help.  
+
+- If you get an error with `code: 'ERR_OSSL_EVP_UNSUPPORTED'` when running the storybook, run this command: `export NODE_OPTIONS=--openssl-legacy-provider` on linux/osx, on Powershell: `$env:NODE_OPTIONS="--openssl-legacy-provider"`
+  - This error mostly exist in node v17. Downgrading to v16 could help
+
+- If you get the following error on Windows:
+  ```
+  title="November 6, 2000 12:00 AM"
+  title="November 5, 2000 7:00 PM"
+  ```
+  [Upgrade node](https://github.com/nvm-sh/nvm#usage) to >= v16.15.1 
+
 ## Testing
 
 ### Prerequisites
