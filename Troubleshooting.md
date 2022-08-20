@@ -130,3 +130,5 @@ const dummyLessonsData: Lesson[] = [
   }
 ]
 ```
+
+This isn't the most efficient way to create fake data for our queries. [Here's one solution](https://github.com/garageScript/c0d3-app/issues/1822)
