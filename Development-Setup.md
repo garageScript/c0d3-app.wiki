@@ -95,30 +95,6 @@ There are also various useful graphical database management tools like [pgAdmin]
 ## Development Goodies - Extensions
 [React Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi/): It allows you to inspect the React component hierarchies in the Chrome or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/) Developer Tools.
 
-# Known problems
-
-- Snapshots are failing with:
-
-`
-    - colSpan={5} +   colSpan={4}     `                                                    
-`
-                      - href="#"                                                             +             href="/#" 
-                      `
-Or `yarn autofix` is failing with `Component definition is missing display name` in `containers/withQueryLoader.tsx` error.
-
-You most likely installed a new module by using npm instead of yarn. While in, theory these tools should be interchangeable, in practice, it can result in such weird errors. Recloning the git repo should help.  
-
-- If you get an error with `code: 'ERR_OSSL_EVP_UNSUPPORTED'` when running the storybook, run this command: `export NODE_OPTIONS=--openssl-legacy-provider`.
-
-- If for some reason the database doesn't get populated, run `npx ts-node -O '{"module":"commonjs"}' prisma/seed.ts`
-  - `-O`: override compiler options
-  - `'{"module":"commonjs"}'`: compile it to commonJS instead of ESM
-
-If you get the following error on Windows:
-```
-title="November 6, 2000 12:00 AM"
-title="November 5, 2000 7:00 PM"
-```
-[Upgrade node](https://github.com/nvm-sh/nvm#usage) to v16.15.1 
+---
 ### You are now all set up on your machine! Keep up the great work and thank you for your contributions 
 👍
