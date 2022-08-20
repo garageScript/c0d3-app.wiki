@@ -10,7 +10,7 @@ Welcome to the c0d3.com wiki! Please refer to the sidebar to jump to the direct 
 
 - Found an issue in the content? [How to update content](https://github.com/garageScript/c0d3-app/wiki/How-to-update-content)
 
-- Want to contribute? [Development setup guide](https://github.com/garageScript/c0d3-app/wiki/Development-Setup).
+- Want to contribute? [Development setup guide](https://github.com/garageScript/c0d3-app/wiki/Development-Setup)
 
 - Our [Current Sprint](https://github.com/garageScript/c0d3-app/wiki/Current-Sprint)
 
