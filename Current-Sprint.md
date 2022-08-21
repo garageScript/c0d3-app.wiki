@@ -16,6 +16,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 	- [Update Error page components](https://github.com/garageScript/c0d3-app/pull/2183): New updates to the error component to be more uniform and reusable.
 	- [Create addExercise hook](https://github.com/garageScript/c0d3-app/pull/2190) : This PR creates a hook for addExercise mutation to make it possible to add exercises.
 	- [Redesign ExercisePreview Card](https://github.com/garageScript/c0d3-app/pull/2191): Updated the Exercise preview to match the new design.
+	- [withUserContainer helper](https://github.com/garageScript/c0d3-app/pull/2166): This PR will creates a helper method to use with any resolvers that checks for user id.
 	- Various typo fixes on curriculum!
 
 ## Sprint [Gaia](https://en.wikipedia.org/wiki/Gaia) — Aug 14 - Harry
