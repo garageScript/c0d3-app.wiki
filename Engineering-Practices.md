@@ -3,7 +3,7 @@ Best practice to follow for the engineering team
 
 # Development
 * You must break down an issue into multiple PRs if the issue is complex.
-  * `git commit -m 'update #42 - creates new service function to create login session'`
+  * `git commit -m 'update - creates new service function to create login session'`
 * Don't have huge PRs -- if you are making a component for example, then make that component and its accompanying stories for one PR, and implement it onto the website for the next PR.
 * Do not lower 100% Code Coverage
 * Do not use `a` anchor tags unless it is to a different domain. Must use `Link` component for client-side rendering.
