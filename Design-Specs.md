@@ -57,7 +57,7 @@ Nav Links: **Home**, Lessons, Community, Profile
 * LessonCard
   * Toggle On/Off state
 * SideNavLinks
-* SideNavTitle# 
+* SideNavTitle
 * StatusCard
 
 ## Lesson Challenge
