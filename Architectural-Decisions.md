@@ -5,8 +5,8 @@
 # c0d3.com Scale / High Availability
 To understand how to scale, we decided to focus on the following components:
 * c0d3.com - the main site for users to learn, study, review submissions.
-* chat.c0d3.com - chat site for users to ask for help and chat with other users (users will spend the majority of their time here)
-* git.c0d3.com - repository management for user's projects. It will use for central authentication systems.
+* ~~chat.c0d3.com - chat site for users to ask for help and chat with other users (users will spend the majority of their time here)~~
+* ~~git.c0d3.com - repository management for user's projects. It will use for central authentication systems.~~
 
 ## Problems to address
 * In v1 of c0d3.com, there are 3 accounts created for each user (chat, gitlab, and c0d3.com). This created a problem where users end up with different usernames/passwords across chat, GitLab, and c0d3.com. 
