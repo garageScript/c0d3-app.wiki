@@ -4,6 +4,15 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Hecate](https://en.wikipedia.org/wiki/Hecate) — Aug 28 - Flacial
+
+- **General:**
+    - Update 18 dependencies
+
+- **Changelog:**    
+    - Fixed several typos in JS3 ([#2218](https://github.com/garageScript/c0d3-app/pull/2218)) ([#2205](https://github.com/garageScript/c0d3-app/pull/2205))
+    - Created a helper function that checks for existence of an admin and/or user for certain resolvers ([#2219](https://github.com/garageScript/c0d3-app/pull/2219))
+
 ## Sprint [Hades](https://en.wikipedia.org/wiki/Hades) — Aug 21 - Sly
 
 - **General**:
