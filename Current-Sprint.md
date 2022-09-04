@@ -4,6 +4,23 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Spring [Hemera](https://en.wikipedia.org/wiki/Hemera) - Sept 4 - Harry
+
+- **General:**
+   - Updated 5 dependencies
+
+- **Features:**
+   - [Added resolver to unlink Discord account](https://github.com/garageScript/c0d3-app/pull/2244)
+   - [Fixed bugs with AdminLessonSideNav component and added vertical scrollbar](https://github.com/garageScript/c0d3-app/pull/2236)
+   - [Created QueryInfo component that shows if an admin or mentor page has been updated successfully, is loading, or failed](https://github.com/garageScript/c0d3-app/pull/2196)
+   -[Updated DropdownMenu component to set selected option as the active item.](https://github.com/garageScript/c0d3-app/pull/2189)
+
+- **Fix:**
+   - [Alerts can now be dismissed.](https://github.com/garageScript/c0d3-app/pull/2216)
+   - [Removed unnecessary forgot-password full page load](https://github.com/garageScript/c0d3-app/pull/2247)
+   - [Remove full page load link from confirm/[token] page](https://github.com/garageScript/c0d3-app/pull/2248)
+
+
 ## Sprint [Hecate](https://en.wikipedia.org/wiki/Hecate) — Aug 28 - Flacial
 
 - **General:**
