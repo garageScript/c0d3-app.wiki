@@ -7,7 +7,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 ## Spring [Hemera](https://en.wikipedia.org/wiki/Hemera) - Sept 4 - Harry
 
 - **General:**
-   - Updated 5 dependencies
+   - Updated 7 dependencies
 
 - **Features:**
    - [Added resolver to unlink Discord account](https://github.com/garageScript/c0d3-app/pull/2244)
