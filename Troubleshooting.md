@@ -25,7 +25,7 @@ Here's a list of the most common errors and how you could fix them
 
 ### Found multiple elements with the text: {TEXT}
 
-This error occurs when multiple elements in the document has the same text.
+This error occurs when multiple elements in the document has the same text. First we'll see the good solution then the BETTER one.
 
 To fix it, you could try `screen.getAll*(TEXT)` (e.g., `screen.getAllByText(TEXT)`) then select the index for the element.
 
@@ -56,13 +56,22 @@ const dropdownBtn = await screen.findAllByText('Select a module')[1]
 await userEvent.click(dropdownBtn)
 ```
 
-Fun fact, this solution didn't work for us. We had to get the element by its ID. So, here's an alternative if that didn't work:
+**A better way** is to give the component `data-testid` prop and find it by it:
+
+```jsx
+<DropdownMenu>
+  <DropdownToggle data-testid="dropdown-toggle">
+    Select a module
+  </DropdownToggle>
+</DropdownMenu>
+````
+
+Then in the test file:
 
 ```js
-const dropdownBtn = container.querySelector('#dropdown-lesson')
+const dropdownBtn = await screen.findByTestId('dropdown-toggle')
 await userEvent.click(dropdownBtn)
 ```
-
 
 ### Assertion fails when an async code is ran before it
 
@@ -146,3 +155,87 @@ const dummyLessonsData: Lesson[] = [
 ```
 
 This isn't the most efficient way to create fake data for our queries. [Here's one solution](https://github.com/garageScript/c0d3-app/issues/1822)
+
+### `% Funcs` column in Jest coverage is low
+
+This happens when some of the *functions* are not used. Dead functions. 
+
+To find these functions, open the HTML page under `coverage/lcov-report/index.html` and go to the test file.
+
+In our case, it was under `/coverage/lcov-report/pages/admin/lessons/[lessonSlug]/[pageName]/index.tsx.html`.
+
+Press `n` to go to the next uncovered line. 
+
+In our case, they were these lines from the [QueryInfo component](https://github.com/garageScript/c0d3-app/blob/5a7829867344db573fe17040a383048f2cec889f/components/QueryInfo/QueryInfo.tsx#L15-L18):
+
+![image](https://user-images.githubusercontent.com/35906419/189483612-7f844dd8-4655-4888-b55e-156a98624b39.png)
+
+In order for these lines to be covered, they need to be used. To achieve this, we'll write two test cases that closes (dismiss) the alert by clicking the `X` icon.
+
+```js
+it('Should close success alert', async () => {
+  expect.assertions(1)
+
+  render(
+    <MockedProvider mocks={mocks}>
+      <LessonPage />
+    </MockedProvider>
+  )
+
+  // Used to make the queries resolve
+  await act(() => new Promise(res => setTimeout(res, 0)))
+
+  await fillOutIntroductionForms()
+  fireEvent.click(screen.getByText('Save changes'))
+
+  await act(() => new Promise(res => setTimeout(res, 0)))
+
+  // The label text for the X icon is "Close alert"
+  await userEvent.click(await screen.findByLabelText('Close alert'))
+
+  expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+})
+
+it('Should close error alert', async () => {
+  expect.assertions(1)
+
+  render(
+    <MockedProvider mocks={mocksWithError}>
+      <LessonPage />
+    </MockedProvider>
+  )
+
+  // Used to make the queries resolve
+  await act(() => new Promise(res => setTimeout(res, 0)))
+
+  await fillOutIntroductionForms()
+  fireEvent.click(screen.getByText('Save changes'))
+
+  await act(() => new Promise(res => setTimeout(res, 0)))
+
+  // The label text for the X icon is "Close alert"
+  await userEvent.click(await screen.findByLabelText('Close alert'))
+
+  expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+})
+```
+
+By adding these tests that'll make the functions for `onDismissData` and `onDismissError` be called, the column `% Funcs` is now `100%`.
+
+### The query doesn't remain in loading state
+
+In order for it to remain in the loading state, we must declare the `delay` property
+
+```js
+const updateLessonMutationMockWithLoading = {
+  request: { query: UPDATE_LESSON, variables: js1 },
+  result: jest.fn(() => ({
+    data: {
+      updateLesson: js1
+    }
+  })),
+  delay: 100_000_000_000_000 // ~3170 years
+}
+```
+
+The `delay` property prevent the query from resolving for x milliseconds.
