@@ -4,6 +4,26 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Spring [Iacchus](https://en.wikipedia.org/wiki/Iacchus) - Sept 11 - Flacial
+
+**General:**    
+
+- Updated 7 dependencies 
+
+**Changelog:**
+
+ - [Added backend support for Editing comments](https://github.com/garageScript/c0d3-app/pull/2256)
+ - [Created the structure of DOJO Exercises page](https://github.com/garageScript/c0d3-app/pull/2258)
+ - [Added the ability to unlink discord](https://github.com/garageScript/c0d3-app/pull/2259)
+ - [Remove username from the app navigation bar](https://github.com/garageScript/c0d3-app/pull/2274)
+ - [Ignore `storybook-static/ ` when pushing to GitHub](https://github.com/garageScript/c0d3-app/pull/2277)
+ - [Make `AdminLessonNav` component more generic and rename it to `NavCard`](https://github.com/garageScript/c0d3-app/pull/2272)
+
+**Fixes:**
+
+- [Hide the lesson submissions when there's none.](https://github.com/garageScript/c0d3-app/pull/2273)
+- [Set the `Button` background color to transparent on focus & active states
+
 ## Spring [Hemera](https://en.wikipedia.org/wiki/Hemera) - Sept 4 - Harry
 
 - **General:**
