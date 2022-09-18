@@ -4,7 +4,30 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
-## Spring [Iacchus](https://en.wikipedia.org/wiki/Iacchus) - Sept 11 - Flacial
+## Sprint [Melinoë](https://en.wikipedia.org/wiki/Melino%C3%AB) - Sept 18 - Harry
+
+**General:**
+- Updated 14 dependencies
+
+**Changelog:**
+
+**Features:**
+ - [Created New Dojo Exercises Card component](https://github.com/garageScript/c0d3-app/pull/2323)
+ - [Created add-exercise page](https://github.com/garageScript/c0d3-app/pull/2285)
+ - [Added New Button Component, mainly to be used in DOJO](https://github.com/garageScript/c0d3-app/pull/2316)
+ - [Updated Admin Lesson Page Links to new lesson pages](https://github.com/garageScript/c0d3-app/pull/2306)
+ - [Updated QueryInfo component to take custom error message](https://github.com/garageScript/c0d3-app/pull/2297)
+ - [Add exercise preview cards to DOJO exercises page](https://github.com/garageScript/c0d3-app/pull/2281) 
+
+**Fixes:**
+ - [Updated Iprops Interface on _app.tsx for compatibility with Next version 12.3.0](https://github.com/garageScript/c0d3-app/pull/2286) 
+ - [Rename __variables.module.scss to _variables.module.scss so 'jump-to-source' works](https://github.com/garageScript/c0d3-app/pull/2283)
+ - [Changed Modal components from Modal.Body(react-bootstrap/Modal library) to ModalBody(react-bootstrap), Modal.Header to ModalHeader, etc. in SubmissionComments component](https://github.com/garageScript/c0d3-app/pull/2284)
+ - [Fixed issue where unlink/connect discord button appears for profiles that aren't the user's](https://github.com/garageScript/c0d3-app/pull/2319)
+ - [Update user dropdown menu toggle button from div element to a button element](https://github.com/garageScript/c0d3-app/pull/2322)
+
+
+## Sprint [Iacchus](https://en.wikipedia.org/wiki/Iacchus) - Sept 11 - Flacial
 
 **General:**    
 
