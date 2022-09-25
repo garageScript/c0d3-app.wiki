@@ -4,6 +4,21 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Moirai](https://en.wikipedia.org/wiki/Moirai) - Sept 25 - Flacial
+
+- General
+  - Updated 7 dependencies
+- Features
+  - [Add exercise card component to DOJO](https://github.com/garageScript/c0d3-app/pull/2323)
+  - [Integrate the backend with DOJO exercises frontend](https://github.com/garageScript/c0d3-app/pull/2335)
+  - [Change the type of the exercises to non-nullable and fix react key bug](https://github.com/garageScript/c0d3-app/pull/2336)
+  - [Make DOJO exercises list responsive](https://github.com/garageScript/c0d3-app/pull/2342)
+  - [Make DOJO exercise card responsive](https://github.com/garageScript/c0d3-app/pull/2344)
+  - [Make the new button component responsive](https://github.com/garageScript/c0d3-app/pull/2346)
+- Fixes
+  - [Fix misleading error message when the user isn't found](https://github.com/garageScript/c0d3-app/pull/2327)
+  - [Fix buttons styles after bootstrap update](https://github.com/garageScript/c0d3-app/pull/2329)
+
 ## Sprint [Melinoë](https://en.wikipedia.org/wiki/Melino%C3%AB) - Sept 18 - Harry
 
 **General:**
