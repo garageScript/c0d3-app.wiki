@@ -3,6 +3,30 @@ Looking for previous sprints? [Click Here](https://github.com/garageScript/c0d3-
 Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-app/wiki/How-to-host-sprint-meetings)
 
 # Sprint Primordial/Chthonic Greek deities
+## Sprint [Moirai](https://en.wikipedia.org/wiki/Nyx) - Oct 2 - Harry
+
+- General
+  - Updated 17 dependencies
+
+-Features 
+  -[Fixed overflowing text between 768px and 991px on DOJO exercise card](https://github.com/garageScript/c0d3-app/pull/2348)
+  -[Show next question button after user answers exercise correctly](https://github.com/garageScript/c0d3-app/pull/2349)
+  -[Enabled playground for preview deployments](https://github.com/garageScript/c0d3-app/pull/2354)
+  -[Mark exercise answered based on user answers](https://github.com/garageScript/c0d3-app/pull/2351)
+  -[Created Discussions card component initial design](https://github.com/garageScript/c0d3-app/pull/2339)
+  -[Added DOJO exercise submissions to backend](https://github.com/garageScript/c0d3-app/pull/2370)
+  -[Created main mentor page](https://github.com/garageScript/c0d3-app/pull/2367)
+  -[Persist exercise submissions when user submits exercise submission. Answered questions now get stored on backend](https://github.com/garageScript/c0d3-app/pull/2381)
+  
+-Fixes:
+  -[Fixed username.test inconsistent test results](https://github.com/garageScript/c0d3-app/pull/2369)
+  -[Fixed broken AppNav buttons style on mobile](https://github.com/garageScript/c0d3-app/pull/2363)
+
+-Refactor:
+  -[Simplified exercises list mapping to a single location](https://github.com/garageScript/c0d3-app/pull/2355)
+  -[Removed 'any' type in DiffView and ReviewCard](https://github.com/garageScript/c0d3-app/pull/2373)
+
+
 
 ## Sprint [Moirai](https://en.wikipedia.org/wiki/Moirai) - Sept 25 - Flacial
 
