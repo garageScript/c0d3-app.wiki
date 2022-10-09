@@ -3,6 +3,30 @@ Looking for previous sprints? [Click Here](https://github.com/garageScript/c0d3-
 Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-app/wiki/How-to-host-sprint-meetings)
 
 # Sprint Primordial/Chthonic Greek deities
+
+## Sprint [Ourea](https://en.wikipedia.org/wiki/Ourea) - Oct 9 - Flacial
+
+**General**
+
+ - Updated 9 packages
+
+**Features**
+
+ - [Add markdown support to DOJO exercise page](https://github.com/garageScript/c0d3-app/pull/2389)
+ - [Display a message that indicates the completion of the exercises upon reaching the last exercise](https://github.com/garageScript/c0d3-app/pull/2391)
+ - [Add the ability to go back to the mentor page once the mentor is done creating exercises](https://github.com/garageScript/c0d3-app/pull/2393)
+
+**Improvements**
+
+- [Add exercise page path (`/exercises`) as constant](https://github.com/garageScript/c0d3-app/pull/2403)
+- [Create LessonTabs component. It'll serve as a way to quickly switch between lesson pages such such challenges, exercises, and mentor exercises.](https://github.com/garageScript/c0d3-app/pull/2394)
+- [Remove unnecessary prop from Exercise component](https://github.com/garageScript/c0d3-app/pull/2389)
+- [Rename `ExerciseItem` type to `ExerciseListItem`](https://github.com/garageScript/c0d3-app/pull/2389)
+
+**Fixes**
+
+ - [NavCard navigation items text no longer wraps](https://github.com/garageScript/c0d3-app/pull/2392)
+
 ## Sprint [Moirai](https://en.wikipedia.org/wiki/Nyx) - Oct 2 - Harry
 
 **General**
