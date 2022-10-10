@@ -26,6 +26,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 **Fixes**
 
  - [NavCard navigation items text no longer wraps](https://github.com/garageScript/c0d3-app/pull/2392)
+ - [Fix an issue where students couldn't submit an HTML file for JS3/10](https://github.com/garageScript/c0d3-cli/pull/63)
 
 ## Sprint [Moirai](https://en.wikipedia.org/wiki/Nyx) - Oct 2 - Harry
 
