@@ -4,6 +4,17 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Persephone](https://en.wikipedia.org/wiki/Persephone) - Oct 16 - Harry
+
+**General**
+
+- Updated 12 dependencies
+
+**Improvements**
+- [Removed unnecesary TODO tag](https://github.com/garageScript/c0d3-app/pull/2409)
+- [Update AdminLessonCardExercise types and getExercises query](https://github.com/garageScript/c0d3-app/pull/2410)
+
+
 ## Sprint [Ourea](https://en.wikipedia.org/wiki/Ourea) - Oct 9 - Flacial
 
 **General**
