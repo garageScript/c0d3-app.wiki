@@ -4,6 +4,22 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Phanes](https://en.wikipedia.org/wiki/Phanes) - Oct 23 - Flacial
+
+**General**
+- Updated 10 dependencies
+
+**Fixes**
+
+ - [Student account suddenly disconnect from Discord upon page refresh](https://github.com/garageScript/c0d3-app/pull/2432)
+
+**Improvements** 
+
+- [Include Discord user info in the session query](https://github.com/garageScript/c0d3-app/pull/2431)
+- [Add necessary fields to getExercises query](https://github.com/garageScript/c0d3-app/pull/2433)
+- [Create ExerciseComment database table](https://github.com/garageScript/c0d3-app/pull/2404)
+- [Redesign AdminLessonExerciseCard to look good on mobile](https://github.com/garageScript/c0d3-app/pull/2437)
+
 ## Sprint [Persephone](https://en.wikipedia.org/wiki/Persephone) - Oct 16 - Harry
 
 **General**
