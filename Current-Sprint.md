@@ -4,6 +4,28 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Pontus](https://en.wikipedia.org/wiki/Pontus) - Oct 30 - Flacial
+
+**General**
+
+- Updated 15 dependencies 
+
+**Features**
+
+- [Create the page for managing flagged exercises](https://github.com/garageScript/c0d3-app/pull/2448)
+
+**Fixes**
+
+- [Temporary fix for flaky snapshot](https://github.com/garageScript/c0d3-app/pull/2461) 
+
+**Improvements**
+
+- [Create a query to get all the Challenges](https://github.com/garageScript/c0d3-app/pull/2459)
+- [Add the ability to add exercise comments in the backend](https://github.com/garageScript/c0d3-app/pull/2468) 
+- [Create a query to get all the Modules](https://github.com/garageScript/c0d3-app/pull/2471)
+
+
+
 ## Sprint [Phanes](https://en.wikipedia.org/wiki/Phanes) - Oct 23 - Flacial
 
 **General**
