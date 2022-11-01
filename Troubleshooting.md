@@ -4,16 +4,19 @@ Here's a list of the most common errors and how you could fix them
 
 ## Setup
 
-- You most likely installed a new module by using npm instead of yarn. While in, theory these tools should be interchangeable, in practice, it can result in such weird errors. Recloning the git repo should help.  
+- You most likely installed a new module by using npm instead of yarn. While in, theory these tools should be interchangeable, in practice, they can result in such weird errors. Recloning the git repo should help.  
 
 - If you get an error with `code: 'ERR_OSSL_EVP_UNSUPPORTED'` when running the storybook, run this command: `export NODE_OPTIONS=--openssl-legacy-provider` on linux/osx, on Powershell: `$env:NODE_OPTIONS="--openssl-legacy-provider"`
-  - This error mostly exist in node v17. Downgrading to v16 could help
+
+  - This error mostly exists in node v17. Downgrading to v16 could help
 
 - If you get the following error on Windows:
+
   ```
   title="November 6, 2000 12:00 AM"
   title="November 5, 2000 7:00 PM"
   ```
+
   [Upgrade node](https://github.com/nvm-sh/nvm#usage) to >= v16.15.1 
 
 ## Testing
@@ -21,11 +24,12 @@ Here's a list of the most common errors and how you could fix them
 ### Prerequisites
 
 `screen` is an object that has all the [queries](https://testing-library.com/docs/queries/about) to retrieve elements from the DOM. 
+
 - Import it with `import { screen } from '@testing-library/react'`
 
 ### Found multiple elements with the text: {TEXT}
 
-This error occurs when multiple elements in the document has the same text. First we'll see the good solution then the BETTER one.
+This error occurs when multiple elements in the document have the same text. First, we'll see the good solution and then the BETTER one.
 
 To fix it, you could try `screen.getAll*(TEXT)` (e.g., `screen.getAllByText(TEXT)`) then select the index for the element.
 
@@ -73,13 +77,14 @@ const dropdownBtn = await screen.findByTestId('dropdown-toggle')
 await userEvent.click(dropdownBtn)
 ```
 
-### Assertion fails when an async code is ran before it
+### Assertion fails when an async code is run before it
 
 This happens when when the component has an `async` code that executes when a certain action happen (e.g., click a button).
 
 To fix it, we can use an `waitFor` or if it's an element we're looking for, we can use `screen.find*` (e.g, `screen.findByText`):
 
 `findByText`
+
 ```js
 it('should successfully add an exercise', async () => {
     const submitButton = screen.queryByText('Save exercise')
@@ -115,6 +120,7 @@ If you added the following field to the query, you must add it for each lesson o
 
 
 `getApp.ts`
+
 ```
 // ...
 modules {
@@ -127,6 +133,7 @@ modules {
 ```
 
 `lessonData.ts`
+
 ```js
 const dummyLessonsData: Lesson[] = [
   // Some lesson
@@ -222,7 +229,7 @@ it('Should close error alert', async () => {
 
 By adding these tests that'll make the functions for `onDismissData` and `onDismissError` be called, the column `% Funcs` is now `100%`.
 
-### The query doesn't remain in loading state
+### The query doesn't remain in the loading state
 
 In order for it to remain in the loading state, we must declare the `delay` property
 
@@ -238,4 +245,123 @@ const updateLessonMutationMockWithLoading = {
 }
 ```
 
-The `delay` property prevent the query from resolving for x milliseconds.
+The `delay` property prevents the query from resolving for x milliseconds.
+
+### Modules state conflict
+
+Sometimes, you might want to test how a module behaves when it's using global objects such as `process.env`.
+
+In our codebase, the [GraphQL middleware](https://github.com/garageScript/c0d3-app/blob/027d006d8f2b3a5e8229b6198b76eceadee206c6/pages/api/graphql.ts) is a good example of the issue. In this [line](https://github.com/garageScript/c0d3-app/blob/027d006d8f2b3a5e8229b6198b76eceadee206c6/pages/api/graphql.ts#L12), we're using `process.env` to check if the environment the app is running on is either Vercel's preview deployment or local development.
+
+It's being used in these [lines](https://github.com/garageScript/c0d3-app/blob/027d006d8f2b3a5e8229b6198b76eceadee206c6/pages/api/graphql.ts#L23-L26). Based on `isDevEnv` value truthiness, it's enabling the GraphQL Playground.
+
+In the test file, we'd want to have two tests:
+
+1. To check if the GraphQL Playground object is passed correctly
+
+   - ```js
+     {
+         playground: {
+           settings: {
+             'request.credentials': 'include'
+           }
+         },
+         introspection: isDevEnv
+       }
+     ```
+
+2. To check if it's not enabled when `process.env.VERCEL_ENV` and `process.env.NODE_ENV` is false
+
+Our test file will look something like this:
+
+```js
+// ...imports
+
+describe('graphql api', () => {
+  const OLD_ENV = { ...process.env };
+  let apolloServerInput;
+
+  // Setting the process.env object back before each test
+  beforeEach(() => {
+    process.env = OLD_ENV;
+
+    // Mock (new ApolloServer()) function
+    asm.ApolloServer = function (data) {
+      // Sets apolloServerInput to whatever is being passed as ApolloServer options
+      apolloServerInput = data;
+      // ...
+    };
+  });
+
+  // Setting the process.env object back after each test
+  afterEach(() => {
+    process.env = OLD_ENV;
+  });
+
+  it('test1', () => {
+    process.env = { ...process.env, VERCEL_ENV: 'preview', NODE_ENV: 'development' };
+
+    // Import the file we'd want to execute
+    require('api/graphql.ts');
+
+    expect(apolloServerInput.someOption).toBeTruthy();
+  });
+  
+  it('test2', () => {
+    process.env = { ...process.env, VERCEL_ENV: '', NODE_ENV: '' };
+
+    // Import the file we'd want to execute
+    require('api/graphql.ts');
+
+    expect(apolloServerInput.someOption).toBeFalsey();
+  });
+});
+```
+
+
+
+When `test1` runs, the `process.env` that `api/graphql.ts` reads is set to `{ ...otherProps, VERCEL_ENV: 'preview', NODE_ENV: 'development' }`.
+
+Based on the functions `beforeEach` and `afterEach`, the `process.env` value should return back to its original value that doesn't have `VERCEL_ENV` and `NODE_ENV`; which happens.
+
+When `test2` runs, the file isn't re-imported or in other words, doesn't re-execute its code because, in some sense, it got cached. `test2` fails because `apolloServerInput` value is still the same value set in `test1`.
+
+To prevent the module or file from being cached, Jest provides a useful function called `isolateModules`. 
+
+`isolateModules` creates a sandbox registry for the modules that are loaded inside the callback function. This is useful to isolate specific modules for every test so that the local module state doesn't conflict between tests.
+
+To fix our code, we'll wrap both the body of the test with `jest.isolateModules`:
+
+```js
+describe('graphql api', () => {
+  // ...
+  it('Should enable GraphQL Playground', () => {
+    jest.isolateModules(() => {
+      process.env = {
+        ...process.env,
+        VERCEL_ENV: 'preview',
+        NODE_ENV: 'development',
+      };
+
+      // Import the file we'd want to execute
+      require('api/graphql.ts');
+
+      expect(apolloServerInput.someOption).toBeTruthy();
+    });
+  });
+
+  it('Should not enable GraphQL Playground', () => {
+    jest.isolateModules(() => {
+      process.env = { ...process.env, VERCEL_ENV: '', NODE_ENV: '' };
+
+      // Import the file we'd want to execute
+      require('api/graphql.ts');
+
+      expect(apolloServerInput.someOption).toBeFalsey();
+    });
+  });
+});
+
+```
+
+Now, whenever `api/graphql.ts` is imported, it's treated like a new import with a different state, and it'll execute its code.
