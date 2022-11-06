@@ -11,7 +11,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 **Features**
 
-- [Included session in GraphQl Playground requests so that users don't have to change settings after each deployment (https://github.com/garageScript/c0d3-app/pull/2474)
+- [Included session in GraphQl Playground requests so that users don't have to change settings after each deployment] (https://github.com/garageScript/c0d3-app/pull/2474)
 - [Added GraphQL queries to getExerciseComments and getChildComments](https://github.com/garageScript/c0d3-app/pull/2480)
 - [Added getExerciseComments and getChildComments query files and generated hooks](https://github.com/garageScript/c0d3-app/pull/2485)
 - [Added info alert to inform users that have passed a lesson that there is nothing to review](https://github.com/garageScript/c0d3-app/pull/2492)
