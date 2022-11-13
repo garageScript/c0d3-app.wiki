@@ -4,6 +4,25 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Thalassa](https://en.wikipedia.org/wiki/Thalassa) - Nov 13 - Flacial
+
+**General**
+
+- Updated 11 dependencies 
+
+**Features**
+
+- [Create challenges page](https://github.com/garageScript/c0d3-app/pull/2491)
+  - This page will be used to add/update lessons challenges
+- [Add an Info Alert when there's nothing to review](https://github.com/garageScript/c0d3-app/pull/2492)
+  - Now when there's nothing to review, it shows an alert that tells you that.
+
+**Improvements**
+
+- [ci(github-action): Add preview deployment initializing workflow](https://github.com/garageScript/c0d3-app/pull/2494)
+  - Whenever a PR is merged that udpates `schema.prisma` file, we'd end up ssh-ing into the preview deployment database server and manually update the database. Now whenever a PR is merged, a GitHub-action workflow automate this for us.
+- [WIP: Replace loads get method `._get` with a proper typed value using optional chaining `?.`](https://github.com/garageScript/c0d3-app/pull/2506)
+
 ## Sprint [Tartarus](https://en.wikipedia.org/wiki/Tartarus) - Nov 6 - Harry
 
 **General**
