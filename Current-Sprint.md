@@ -9,7 +9,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 **General**
 - Updated 10 dependencies
 
-**Fixes:
+**Fixes**:
 - [Fixed Typos in JS1 and JS2](https://github.com/garageScript/c0d3-app/pull/2516) 
 - [Fixed Mismatching item names in AdminLessonSideNav component](https://github.com/garageScript/c0d3-app/pull/2515)
 - [WIP-4: Replace ._get with proper typed value](https://github.com/garageScript/c0d3-app/pull/2514)
