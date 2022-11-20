@@ -4,6 +4,18 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Triptolemus](https://en.wikipedia.org/wiki/Triptolemus) - Nov 20 - Harry
+
+**General**
+- Updated 10 dependencies
+
+**Fixes:
+- [Fixed Typos in JS1 and JS2](https://github.com/garageScript/c0d3-app/pull/2516) 
+- [Fixed Mismatching item names in AdminLessonSideNav component](https://github.com/garageScript/c0d3-app/pull/2515)
+- [WIP-4: Replace ._get with proper typed value](https://github.com/garageScript/c0d3-app/pull/2514)
+- [WIP-3: Replace ._get with proper typed value](https://github.com/garageScript/c0d3-app/pull/2513)
+
+
 ## Sprint [Thalassa](https://en.wikipedia.org/wiki/Thalassa) - Nov 13 - Flacial
 
 **General**
