@@ -4,6 +4,15 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
+## Sprint [Trophonius](https://en.wikipedia.org/wiki/Trophonius) - Nov 20 - Harry
+
+**General**
+- Updated 11 Dependencies
+
+**Fix**
+- [Align text & icon to the center](https://github.com/garageScript/c0d3-app/pull/2531)
+
+
 ## Sprint [Triptolemus](https://en.wikipedia.org/wiki/Triptolemus) - Nov 20 - Harry
 
 **General**
