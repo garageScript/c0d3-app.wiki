@@ -4,7 +4,33 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Sprint Primordial/Chthonic Greek deities
 
-## Sprint [Trophonius](https://en.wikipedia.org/wiki/Trophonius) - Nov 20 - Harry
+## Sprint [Uranus](https://en.wikipedia.org/wiki/Uranus_(mythology)) - Dec 4 - Flacial
+
+**General**
+
+- Updated 9 Dependencies
+- Mitigated an attack to one of our servers that is responsible to provide dummy data whenever Vercel tries to deploy a PR preview. The server had weak security, and therefore it was an easy target.
+
+**Features**
+
+- [Create the page for adding new lessons](https://github.com/garageScript/c0d3-app/pull/2538)
+
+**Fixes**
+
+- [Highlight HTML syntax when reviewing submissions](https://github.com/garageScript/c0d3-app/pull/2551)
+- [Disallow alerts from being dismissed in the admin/alerts page](https://github.com/garageScript/c0d3-app/pull/2530)
+- [Fix a typo in JS3 page 3](https://github.com/garageScript/c0d3-app/pull/2560)
+
+**Improvements**
+
+- [Hide sentry source map from the HTML in production](https://github.com/garageScript/c0d3-app/pull/2534)
+- [Update the preview-db GitHub action to connect to the server with a private key](https://github.com/garageScript/c0d3-app/pull/2567)
+- [Seed the database with dummy modules and exercises](https://github.com/garageScript/c0d3-app/issues/2296)
+- [Add the ability to pass custom Dropdown toggle style/component](https://github.com/garageScript/c0d3-app/pull/2556)
+
+
+
+## Sprint [Trophonius](https://en.wikipedia.org/wiki/Trophonius) - Nov 27 - Harry
 
 **General**
 - Updated 12 Dependencies
