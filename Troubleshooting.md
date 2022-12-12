@@ -1,4 +1,4 @@
-Here's a list of the most common errors and how you could fix them
+Here's a list of the most common errors you might encounter and how you could fix them.
 
 ## Setup
 
