@@ -23,6 +23,10 @@ Here's a list of the most common errors and how you could fix them
 
 ### Prerequisites
 
+Understand both of these docs
+1. [How to test React Component using Apollo queries](https://www.apollographql.com/docs/react/development-testing/testing/#testing-the-loading-and-success-states)
+2. [Handling async methods (e.g, sending a GraphQL query)](https://testing-library.com/docs/dom-testing-library/api-async/)
+
 `screen` is an object that has all the [queries](https://testing-library.com/docs/queries/about) to retrieve elements from the DOM. 
 
 - Import it with `import { screen } from '@testing-library/react'`
