@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Here's a list of the most common errors and how you could fix them
 
 ## Setup
