@@ -5,7 +5,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 ## Sprint [Bit-Array](https://en.wikipedia.org/wiki/Bit_array) - Dec 18 - Harry
 
 ### General: 
-- Updated 12 dependencies
+- Updated 11 dependencies
 
 ### Fixes:
 - [Incorrect message when there are no flagged exercise](https://github.com/garageScript/c0d3-app/pull/2607)
@@ -13,6 +13,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 ### Features:
 - [Add removed column to the exercises table](https://github.com/garageScript/c0d3-app/pull/2614)
+- [Bump TypeScript to v4.8](https://github.com/garageScript/c0d3-app/issues/2317)
 
 
 # Data Structures Cycle
