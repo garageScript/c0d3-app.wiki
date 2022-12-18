@@ -5,7 +5,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 ## Sprint [Bit-Array](https://en.wikipedia.org/wiki/Bit_array) - Dec 18 - Harry
 
 ### General: 
-- Updated 9 dependencies
+- Updated 12 dependencies
 
 ### Fixes:
 - [Incorrect message when there are no flagged exercise](https://github.com/garageScript/c0d3-app/pull/2607)
