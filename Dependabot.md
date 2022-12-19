@@ -26,3 +26,11 @@ If the above does not work, you would have to resolve the issues yourself by fol
     * **important**! Make sure to run `yarn install` to download the updated library. Otherwise you would just be using the older library. Many of us have forgotten to run `yarn install` and wasted many hours scratching our heads for no reason. 
 5. Send up a pull request, ask in channel for a review
 6. Once your pull request is merged in, close the failing dependabot pull request.
+
+# Engineer steps for merging dependbot PRs
+
+1. Confirm the PR doesn't break anything by going through the release notes, changelog, and commits
+2. Confirm it passes the CI/CD checks
+3. Be careful if it's a bootstrap or next-auth update. We don't have enough tests to catch the breaking changes that these might introduce.
+4. Let dependabot *literally* handle merging new changes to the PR. Manual merging might introduce conflicts, and it'll be hard to deal with.
+5. If everything looks fine, comment `@dependabot merge`. It'll merge it once the CI/CD checks pass.
