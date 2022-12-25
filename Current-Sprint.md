@@ -6,13 +6,13 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 ## Sprint [Bitmap](https://en.wikipedia.org/wiki/Bitmap) - Dec 18 - Harry
 
-### General:
+### General
 - Updated 13 dependencies.
 
-### Fixes:
+### Fixes
 - [Prevent Bootstrap from overriding our styles](https://github.com/garageScript/c0d3-app/pull/2640)
 
-### Features:
+### Features
 - [Add resolver for updating user names](https://github.com/garageScript/c0d3-app/pull/2642)
 - [feat(WIP): Create part of User Settings page](https://github.com/garageScript/c0d3-app/pull/2633)
 - [Change all headings font to Rubik](https://github.com/garageScript/c0d3-app/pull/2631)
@@ -21,14 +21,14 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 ## Sprint [Bit-Array](https://en.wikipedia.org/wiki/Bit_array) - Dec 18 - Harry
 
-### General: 
+### General
 - Updated 11 dependencies
 
-### Fixes:
+### Fixes
 - [Incorrect message when there are no flagged exercise](https://github.com/garageScript/c0d3-app/pull/2607)
 - [Fix flaky test snapshot](https://github.com/garageScript/c0d3-app/pull/2603)
 
-### Features:
+### Features
 - [Add removed column to the exercises table](https://github.com/garageScript/c0d3-app/pull/2614)
 - [Bump TypeScript to v4.8](https://github.com/garageScript/c0d3-app/issues/2317)
 
