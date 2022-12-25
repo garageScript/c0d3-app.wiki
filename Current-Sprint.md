@@ -4,7 +4,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Data Structures sprint cycle
 
-## Sprint [Bitmap](https://en.wikipedia.org/wiki/Bitmap) - Dec 18 - Harry
+## Sprint [Bitmap](https://en.wikipedia.org/wiki/Bitmap) - Dec 25 - Sly
 
 ### General
 - Updated 13 dependencies.
