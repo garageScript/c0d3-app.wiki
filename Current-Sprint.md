@@ -2,6 +2,23 @@ Looking for previous sprints? [Click Here](https://github.com/garageScript/c0d3-
 
 Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-app/wiki/How-to-host-sprint-meetings)
 
+# Data Structures sprint cycle
+
+## Sprint [Bitmap](https://en.wikipedia.org/wiki/Bitmap) - Dec 18 - Harry
+
+### General:
+- Updated 13 dependencies.
+
+### Fixes:
+- [Prevent Bootstrap from overriding our styles](https://github.com/garageScript/c0d3-app/pull/2640)
+
+### Features:
+- [Add resolver for updating user names](https://github.com/garageScript/c0d3-app/pull/2642)
+- [feat(WIP): Create part of User Settings page](https://github.com/garageScript/c0d3-app/pull/2633)
+- [Change all headings font to Rubik](https://github.com/garageScript/c0d3-app/pull/2631)
+- [Change init-preview-db workflow trigger to  pull_request_target](https://github.com/garageScript/c0d3-app/pull/2619)
+- [Add functionality to the Basic Settings](https://github.com/garageScript/c0d3-app/pull/2644)
+
 ## Sprint [Bit-Array](https://en.wikipedia.org/wiki/Bit_array) - Dec 18 - Harry
 
 ### General: 
@@ -16,7 +33,19 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 - [Bump TypeScript to v4.8](https://github.com/garageScript/c0d3-app/issues/2317)
 
 
-# Data Structures Cycle
+## Sprint [Array](https://en.wikipedia.org/wiki/Array) - Dec 11 - Flacial
+
+### General
+- Updated ~20 Dependencies
+
+### Features
+- [Replace our authentication and authorization system with next-auth package](https://github.com/garageScript/c0d3-app/pull/2543)
+- [Create ExerciesReportCard component](https://github.com/garageScript/c0d3-app/pull/2587)
+- [student feature: Add the ability to report exercises](https://github.com/garageScript/c0d3-app/pull/2600)
+
+### Fixes
+- [Remove exercise deletion query info after an exercise is deleted](https://github.com/garageScript/c0d3-app/pull/2602)
+
 
 --- 
 
