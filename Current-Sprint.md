@@ -4,6 +4,23 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Data Structures sprint cycle
 
+## Sprint [Matrix](https://en.wikipedia.org/wiki/Matrix_(mathematics)) - Jan 1 - Flacial
+
+**General**
+- Updated 5 Dependencies
+
+**Features**
+- [Add database pooling using Pgbouncer](https://github.com/garageScript/c0d3-app/pull/2645)
+Vercel is serverless, which means, our app with multiple instances of Prisma running at any time can cause all possible connections to the database to be occupied, leading to request failures.
+
+The solution we implemented is to use a connection pooler called Pgbouncer to manage connections between the app and the database.
+
+- [Make it possible for the backend to update the user info such as username or password](https://github.com/garageScript/c0d3-app/issues/2641)
+
+**Fixes**
+- [Prevent users from setting an already used username](https://github.com/garageScript/c0d3-app/pull/2651)
+- [Update the Exercise model with the correct fields for a removed exercise](https://github.com/garageScript/c0d3-app/pull/2660)
+
 ## Sprint [Bitmap](https://en.wikipedia.org/wiki/Bitmap) - Dec 25 - Sly
 
 ### General
