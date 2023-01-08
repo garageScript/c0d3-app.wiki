@@ -4,6 +4,21 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Data Structures sprint cycle
 
+## Sprint [Doubly Linked List](https://en.wikipedia.org/wiki/Doubly_linked_list) - Jan 8 - Harry
+
+**General**
+- Updated 8 dependencies
+
+**Content**
+- [Fix typos in JS2](https://github.com/garageScript/c0d3-app/pull/2662)
+
+**Features**
+- [Created a resolver for updating user password](https://github.com/garageScript/c0d3-app/pull/2656)
+- [Create removeExercise resolver](https://github.com/garageScript/c0d3-app/pull/2657)
+- [Refactor rendering conditions and handle already used account error](https://github.com/garageScript/c0d3-app/pull/2663)
+- [Replace deleteExercise with removeExercise resolver in the client](https://github.com/garageScript/c0d3-app/pull/2668)
+
+
 ## Sprint [Matrix](https://en.wikipedia.org/wiki/Matrix_(mathematics)) - Jan 1 - Flacial
 
 **General**
