@@ -4,6 +4,18 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Data Structures sprint cycle
 
+## Sprint [Array List](https://en.wikipedia.org/wiki/Dynamic_array) – Jan 15 – Sly
+
+**General:**
+- Updated 11 dependencies.
+
+**Fixes**:
+- [[fix: Handle flagging an already flagged exercise](https://github.com/garageScript/c0d3-app/pull/2693)](https://github.com/garageScript/c0d3-app/pull/2693)
+
+**Features:**
+- [[feat: Create password section in settings/user](https://github.com/garageScript/c0d3-app/pull/2681)](https://github.com/garageScript/c0d3-app/pull/2681)
+- [[feat: Allow using password inputs](https://github.com/garageScript/c0d3-app/pull/2673)](https://github.com/garageScript/c0d3-app/pull/2673)
+
 ## Sprint [Doubly Linked List](https://en.wikipedia.org/wiki/Doubly_linked_list) - Jan 8 - Harry
 
 **General**
