@@ -4,7 +4,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Data Structures sprint cycle
 
-## Sprint [Array List](https://en.wikipedia.org/wiki/Dynamic_array) – Jan 15 – Sly
+## Sprint [Array List](https://en.wikipedia.org/wiki/Dynamic_array) – Jan 15 - Sly
 
 **General:**
 - Updated 11 dependencies.
