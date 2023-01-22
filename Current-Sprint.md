@@ -4,6 +4,12 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Data Structures sprint cycle
 
+## Sprint [Singly linked List](https://en.wikipedia.org/wiki/Linked_list) - Jan 22 – Flacial
+
+**General:**
+- Updated 11 dependencies.
+
+
 ## Sprint [Array List](https://en.wikipedia.org/wiki/Dynamic_array) - Jan 15 – Sly
 
 **General:**
