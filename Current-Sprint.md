@@ -4,6 +4,17 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Data Structures sprint cycle
 
+## Sprint [AVL Tree](https://en.wikipedia.org/wiki/AVL_tree) - Feb 5 – Sly
+
+**General:**
+- Updated 19 dependencies
+
+**Fixes:**
+- [Fix the c0d3 url in bot discord DMs](https://github.com/garageScript/c0d3-app/pull/2736)
+
+**Features:**
+- [Create editExerciseComment mutation and update some snapshots for tests](https://github.com/garageScript/c0d3-app/pull/2731)
+
 ## Sprint [Zipper](https://en.wikipedia.org/wiki/Zipper_(data_structure)) - Jan 29 - Harry
 
 **General:**
