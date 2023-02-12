@@ -9,7 +9,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 **General:**
 - Updated 7 dependencies
 
-**Fixes:**
+**Fixes(c0d3-js5):**
 - [Mismatch in the `login` resolver return type](https://github.com/garageScript/c0d3-js5/pull/13)
 
 ## Sprint [AVL Tree](https://en.wikipedia.org/wiki/AVL_tree) - Feb 5 – Sly
