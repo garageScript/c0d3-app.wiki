@@ -4,6 +4,11 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Data Structures sprint cycle
 
+## Sprint [Red-Black Tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree) - Feb 19 – Harry
+**General:**
+-Updated 10 dependencies
+
+
 ## Sprint [Binary Search Tree](https://en.wikipedia.org/wiki/Binary_search_tree) - Feb 11 – Flacial
 
 **General:**
