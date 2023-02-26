@@ -6,7 +6,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 # Data Structures sprint cycle
 
 
-## Sprint [Heap](https://en.wikipedia.org/wiki/Heap_(data_structure)) – Feb 26 – Sly
+## Sprint [Heap](https://en.wikipedia.org/wiki/Heap_(data_structure)) - Feb 26 – Sly
 
 **General**:
  - Updated 15 dependencies
