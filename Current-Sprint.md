@@ -2,7 +2,19 @@ Looking for previous sprints? [Click Here](https://github.com/garageScript/c0d3-
 
 Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-app/wiki/How-to-host-sprint-meetings)
 
+
 # Data Structures sprint cycle
+
+
+## Sprint [Sprint Heap](https://en.wikipedia.org/wiki/Heap_(data_structure)) – Feb 26 – Sly
+
+**General**:
+ - Updated 15 dependencies
+
+**Fixes:**
+ - [[Set GitHub CI node version to v16](https://github.com/garageScript/c0d3-app/pull/2772)](https://github.com/garageScript/c0d3-app/pull/2772)
+ - Setup swap memory on Freedomains.dev server to mitigate out of memory issues until we find a reliable solution.
+
 
 ## Sprint [Red-Black Tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree) - Feb 19 – Harry
 **General:**
@@ -17,6 +29,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 **Fixes(c0d3-js5):**
 - [Mismatch in the `login` resolver return type](https://github.com/garageScript/c0d3-js5/pull/13)
 
+
 ## Sprint [AVL Tree](https://en.wikipedia.org/wiki/AVL_tree) - Feb 5 – Sly
 
 **General:**
@@ -28,6 +41,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 **Features:**
 - [Create editExerciseComment mutation and update some snapshots for tests](https://github.com/garageScript/c0d3-app/pull/2731)
 
+
 ## Sprint [Zipper](https://en.wikipedia.org/wiki/Zipper_(data_structure)) - Jan 29 - Harry
 
 **General:**
@@ -35,6 +49,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 **Features:**
 - [Create linked accounts section](https://github.com/garageScript/c0d3-app/pull/2706)
+
 
 ## Sprint [Singly linked List](https://en.wikipedia.org/wiki/Linked_list) - Jan 22 – Flacial
 
@@ -53,6 +68,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 **Features:**
 - [Create password section in settings/user](https://github.com/garageScript/c0d3-app/pull/2681)
 - [Allow using password inputs](https://github.com/garageScript/c0d3-app/pull/2673)
+
 
 ## Sprint [Doubly Linked List](https://en.wikipedia.org/wiki/Doubly_linked_list) - Jan 8 - Harry
 
@@ -86,6 +102,7 @@ The solution we implemented is to use a connection pooler called Pgbouncer to ma
 - [Prevent users from setting an already used username](https://github.com/garageScript/c0d3-app/pull/2651)
 - [Update the Exercise model with the correct fields for a removed exercise](https://github.com/garageScript/c0d3-app/pull/2660)
 
+
 ## Sprint [Bitmap](https://en.wikipedia.org/wiki/Bitmap) - Dec 25 - Sly
 
 ### General
@@ -100,6 +117,7 @@ The solution we implemented is to use a connection pooler called Pgbouncer to ma
 - [Change all headings font to Rubik](https://github.com/garageScript/c0d3-app/pull/2631)
 - [Change init-preview-db workflow trigger to  pull_request_target](https://github.com/garageScript/c0d3-app/pull/2619)
 - [Add functionality to the Basic Settings](https://github.com/garageScript/c0d3-app/pull/2644)
+
 
 ## Sprint [Bit-Array](https://en.wikipedia.org/wiki/Bit_array) - Dec 18 - Harry
 
