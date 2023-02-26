@@ -9,12 +9,12 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 ## Sprint [Sprint Heap](https://en.wikipedia.org/wiki/Heap_(data_structure)) – Feb 26 – Sly
 
 **General**:
- - Updated 15 dependencies
+    - Updated 15 dependencies
 
 **Fixes:**
- - [[Set GitHub CI node version to v16](https://github.com/garageScript/c0d3-app/pull/2772)](https://github.com/garageScript/c0d3-app/pull/2772)
- - Setup swap memory on Freedomains.dev server to mitigate out of memory issues until we find a reliable solution.
-
+    - [Set GitHub CI node version to v16](https://github.com/garageScript/c0d3-app/pull/2772)
+    - Setup swap memory on Freedomains.dev server to mitigate out of memory issues until we find a reliable solution.
+    - Reverted: [Add next-auth middleware to protect pages](https://github.com/garageScript/c0d3-app/pull/2756) until next-auth middleware push an upstream fix.
 
 ## Sprint [Red-Black Tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree) - Feb 19 – Harry
 **General:**
