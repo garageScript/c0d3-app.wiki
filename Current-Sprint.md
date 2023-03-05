@@ -5,6 +5,10 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Data Structures sprint cycle
 
+## Sprint [Binary heap](https://en.wikipedia.org/wiki/Binary_heap) - Mar 5 – Flacial
+
+**General**:
+ - Updated 11 dependencies
 
 ## Sprint [Heap](https://en.wikipedia.org/wiki/Heap_(data_structure)) - Feb 26 – Sly
 
