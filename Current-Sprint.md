@@ -5,7 +5,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Data Structures sprint cycle
 
-## Sprint [Aerowalk](https://www.quakeworld.nu/wiki/Aerowalk)
+## Sprint [Aerowalk](https://www.quakeworld.nu/wiki/Aerowalk) - Mar 27 — Flacial
 
 **General:**
 - Updated 12 dependencies.
