@@ -11,7 +11,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 - Updated 12 dependencies.
 
 **Features:**
-- [Add code highlighting for our challenges to improve their readability](#2840)
+- [Add code highlighting for our challenges to improve their readability](https://github.com/garageScript/c0d3-app/pull/2840)
 - [Create a helper that redirects users to the login page if they're unautheticated](https://github.com/garageScript/c0d3-app/pull/2818)
 
 ## Sprint [Beap](https://en.wikipedia.org/wiki/Beap) – Mar 19 — Sly
