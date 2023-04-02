@@ -4,8 +4,15 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
-## Sprint 
+## Sprint [Blackout](https://callofdutymaps.com/black-ops-4/blackout/) - April 2 — Flacial
 
+**General:**
+- Updated 1 dependecy
+- Scott Hallock joined the team
+
+**Fixes:**
+- [We use a bot in our c0d3-app repo to add contributors and the scope of their contributions. Its configuration got malformed and we longer can add contributors. This has been fixed!](https://github.com/garageScript/c0d3-app/pull/2873)
+- [When someone tries to type in the `MdInput` stories, it doesn't work. This has been fixed by @scotth and he introduced a new and better way of declaring a story that reduces code redundancy.](https://github.com/garageScript/c0d3-app/pull/2871)
 
 ## Sprint [Aerowalk](https://www.quakeworld.nu/wiki/Aerowalk) - Mar 27 — Flacial
 
