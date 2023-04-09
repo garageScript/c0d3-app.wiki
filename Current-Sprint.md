@@ -4,6 +4,17 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
+## Sprint [Caspian Border](https://battlefield.fandom.com/wiki/Caspian_Border) - April 9 — Flacial
+
+**General:**
+- Updated 2 dependencies
+
+**Fixes:**
+  - [A runtime error was caused by breaking one of React hook rules that says we can't call a hook inside another hook. This caused non-signed-in users to view a 500 error page instead of going to the |Settings page or lesson review page](#2876)
+  - [In the Settings page that's under development, when a user tries to update their first and last name only, they weren't able to unless they also update their username. Now they can!](https://github.com/garageScript/c0d3-app/pull/2878)
+  - [When running the tests, a console error occurs because `act()` calls were overlapping](https://github.com/garageScript/c0d3-app/pull/2887)
+  - [When running the tests, a console error occurs because we are calling a `setState` action before the page is rendered](https://github.com/garageScript/c0d3-app/pull/2889)
+
 ## Sprint [Blackout](https://callofdutymaps.com/black-ops-4/blackout/) - April 2 — Flacial
 
 **General:**
