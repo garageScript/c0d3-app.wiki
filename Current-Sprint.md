@@ -4,6 +4,31 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
+## Sprint [Exposure](https://www.ea.com/games/battlefield/battlefield-2042/game-overview/maps/exposure) - April 23 — Flacial
+
+**General:**
+- Updated 5 dependencies
+
+**Fixes:**
+- Our Storybook build stage broke by upgrading packages ([#2910](https://github.com/garageScript/c0d3-app/pull/2910), [#2926](https://github.com/garageScript/c0d3-app/pull/2926)) that weren't compatible with our Storybook
+
+**Features:**
+- [The 12th PR of the ongoing project that aims at improving our codebase structure. This week, we created folders for — `Footer`, `Input`, `InputGroup`, `Layout`, `LoadingSpinner`](https://github.com/garageScript/2919)
+- [Highlight code in challenge descriptions and submission comments](https://github.com/garageScript/2909)
+
+## Sprint [Dust](https://counterstrike.fandom.com/wiki/Dust) - April 17 — ScottH
+
+**General:**
+- Updated 5 dependencies
+
+**Fixes:**
+- [Fixed an inconsistent styling issue on the C0D3 website landing page](https://github.com/garageScript/2894) 
+
+**Features:**
+- [Continued the effort to consolidate component files into their own folders for the improved organization](https://github.com/garageScript/2897)
+- [Integrated the OpenAPI GPT model into our Discord bot](https://github.com/garageScript/c0d3r/pull/39)
+- [Added dev tools such as ESLint and Prettier to the c0d3 bot repository](https://github.com/garageScript/c0d3r/pull/40)
+
 ## Sprint [Caspian Border](https://battlefield.fandom.com/wiki/Caspian_Border) - April 9 — Flacial
 
 **General:**
