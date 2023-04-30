@@ -4,6 +4,17 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
+## Sprint [Fort](https://wiki.teamfortress.com/wiki/2Fort) - Apr 30 - Scott
+
+**General**
+- Updated 11 dependencies 
+
+**Other**
+- [Upgrade netlify node version to v16](https://github.com/garageScript/c0d3-app/pull/2949)
+- [deps: Upgrade discord.js from v12 to v14](https://github.com/garageScript/c0d3-app/pull/2947)
+- [WIP(13): Component folder structure](https://github.com/garageScript/c0d3-app/pull/2931)
+- [WIP(14): Component folder structure](https://github.com/garageScript/c0d3-app/pull/2938)
+
 ## Sprint [Exposure](https://www.ea.com/games/battlefield/battlefield-2042/game-overview/maps/exposure) - April 23 — Flacial
 
 **General:**
