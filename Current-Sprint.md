@@ -4,6 +4,11 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
+## Sprint [Guts of Carnivora](https://borderlands.fandom.com/wiki/Guts_of_Carnivora) - Mar 7 - Flacial
+
+**General**
+- Updated 5 dependencies
+
 ## Sprint [Fort](https://wiki.teamfortress.com/wiki/2Fort) - Apr 30 - Scott
 
 **General**
