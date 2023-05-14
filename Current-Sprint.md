@@ -4,6 +4,11 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
+## Sprint [Hainan Resort](https://battlefield.fandom.com/wiki/Hainan_Resort) - Mar 14 - Flacial
+
+**General**
+- Updated 6 dependencies
+
 ## Sprint [Guts of Carnivora](https://borderlands.fandom.com/wiki/Guts_of_Carnivora) - Mar 7 - Flacial
 
 **General**
