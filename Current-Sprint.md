@@ -4,6 +4,22 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
+## Sprint [Invasion](https://callofdutymaps.com/modern-warfare-2/invasion/) — Mar 21 — Flacial
+
+### General
+
+- Update 5 dependencies
+
+### Major features
+
+- New account setting page! From this page, you can change your c0d3 username, full name, and password, or manage your Discord account. You can access it from the profile dropdown menu or by going to https://c0d3.com/settings/account
+- [Reviewers will now receive a notification when a student replies to their comment](https://github.com/garageScript/c0d3-app/pull/2997)
+
+### Other features
+
+- [Display an error message when there's an error receiving user info](https://github.com/garageScript/c0d3-app/pull/2985)
+- [Make the settings page accessible from the profile dropdown menu](https://github.com/garageScript/c0d3-app/pull/2991)
+
 ## Sprint [Hainan Resort](https://battlefield.fandom.com/wiki/Hainan_Resort) - Mar 14 - Flacial
 
 **General**
