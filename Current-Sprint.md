@@ -4,7 +4,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
-## Sprint [Jungle](https://callofdutymaps.com/black-ops/jungle/) — Mar 28 — Sly
+## Sprint [Jungle](https://callofdutymaps.com/black-ops/jungle/) - Mar 28 — Sly
 
 ### General
 
