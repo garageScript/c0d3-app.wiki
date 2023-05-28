@@ -4,6 +4,19 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
+## Sprint [Jungle](https://callofdutymaps.com/black-ops/jungle/) — Mar 28 — Sly
+
+### General
+
+- Updated **15** dependencies
+
+### Changes
+
+- [Make the lesson images rounded](https://github.com/garageScript/c0d3-app/pull/3025)
+- [Transition AppNav buttons](https://github.com/garageScript/c0d3-app/pull/3023)
+- [Multiple dropdown items are active](https://github.com/garageScript/c0d3-app/pull/3027)
+- [Add a message indicating there are no exercises](https://github.com/garageScript/c0d3-app/pull/3024)
+
 ## Sprint [Invasion](https://callofdutymaps.com/modern-warfare-2/invasion/) — Mar 21 — Flacial
 
 ### General
