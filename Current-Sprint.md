@@ -4,6 +4,16 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
+## Sprint [Kings Canyon](https://apexlegends.fandom.com/wiki/Kings_Canyon) - June 4 — Flacial
+
+### General
+
+- Updated **9** dependencies
+
+### Changes
+
+- [Updated a GraphQL query fields to include the challenge ID](https://github.com/garageScript/c0d3-app/pull/3034)
+
 ## Sprint [Jungle](https://callofdutymaps.com/black-ops/jungle/) - Mar 28 — Sly
 
 ### General
