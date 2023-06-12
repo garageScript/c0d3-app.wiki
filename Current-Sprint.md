@@ -2,7 +2,7 @@ Looking for previous sprints? [Click Here](https://github.com/garageScript/c0d3-
 
 Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-app/wiki/How-to-host-sprint-meetings)
 
-# Games maps sprint cycle
+# Game maps sprint cycle
 
 ## Sprint [Lockdown](https://callofduty.fandom.com/wiki/Lockdown) - June 11 — Flacial
 
