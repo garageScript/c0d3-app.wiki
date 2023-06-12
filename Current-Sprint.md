@@ -4,6 +4,16 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Games maps sprint cycle
 
+## Sprint [Lockdown](https://callofduty.fandom.com/wiki/Lockdown) - June 11 — Flacial
+
+### General
+
+- Updated **6** dependencies
+
+### Fixes
+- [When running husky post-merge script, `grep` causes a premature termination if it couldn't find the provided pattern, this is no longer an issue when we changed it to `git grep`!](https://github.com/garageScript/c0d3-app/pull/3054)
+- [On some occasions, adding a lengthy code block in a submission comment causes the submission content to overflow. This has been fixed!](https://github.com/garageScript/c0d3-app/pull/3048)
+
 ## Sprint [Kings Canyon](https://apexlegends.fandom.com/wiki/Kings_Canyon) - June 4 — Flacial
 
 ### General
