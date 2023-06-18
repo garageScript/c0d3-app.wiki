@@ -4,6 +4,13 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Game maps sprint cycle
 
+## Sprint [Metro](https://callofduty.fandom.com/wiki/Metro) - June 18 — Flacial
+
+### General
+Updated 6 dependencies
+### Fixes
+[The progress card now congrats graduates and invite them to start contributing to c0d3 repo](https://github.com/garageScript/c0d3-app/pull/3065)
+
 ## Sprint [Lockdown](https://callofduty.fandom.com/wiki/Lockdown) - June 11 — Flacial
 
 ### General
