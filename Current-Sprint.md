@@ -4,6 +4,14 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Game maps sprint cycle
 
+## Sprint [Nuketown](https://callofduty.fandom.com/wiki/Nuketown_(map)) - June 25 — Flacial
+
+### General
+Updated 8 dependencies
+### Fixes
+- [Add question missing answer in JS2](https://github.com/garageScript/c0d3-app/pull/3071)
+- [Update cReduce(JS2/9.js) tests to be consistent with the challenge description](https://github.com/garageScript/curriculum/pull/400)
+
 ## Sprint [Metro](https://callofduty.fandom.com/wiki/Metro) - June 18 — Flacial
 
 ### General
