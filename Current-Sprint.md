@@ -4,6 +4,15 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Game maps sprint cycle
 
+## Sprint [Overpass](https://totalcsgo.com/callouts/overpass) - July 02 — Sly
+
+### General
+- Updated **6** dependencies
+### Changes
+- [We improved the TOC design of the lessons page](https://github.com/garageScript/c0d3-app/pull/3080)
+- Fixed JS3 lesson content by [Removing a placeholder image](https://github.com/garageScript/c0d3-app/pull/3090)
+- [Removed remark-toc](https://github.com/garageScript/c0d3-app/pull/3091) As it is no longer needed since we're using an in-house solution.
+
 ## Sprint [Nuketown](https://callofduty.fandom.com/wiki/Nuketown_(map)) - June 25 — Flacial
 
 ### General
