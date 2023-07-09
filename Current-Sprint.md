@@ -4,6 +4,14 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Game maps sprint cycle
 
+## Sprint [Paraíso](https://overwatch.fandom.com/wiki/Para%C3%ADso) - July 09 - Flacial
+
+### General
+- Updated 9 dependencies
+### Changes
+- [Updated snapshots that prevented the CI from passing](https://github.com/garageScript/c0d3-app/pull/3097)
+- [The lesson Table of Content is now collapsable on mobile](https://github.com/garageScript/c0d3-app/pull/3093)
+
 ## Sprint [Overpass](https://totalcsgo.com/callouts/overpass) - July 02 — Sly
 
 ### General
