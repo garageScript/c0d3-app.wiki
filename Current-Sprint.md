@@ -7,11 +7,13 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 ## Sprint Quarry - July 16 — Sly
 
 ### General
-- Updated **6** dependencies
+- Updated **5** dependencies
 ### Changes
-- [Improved the lesson page spacing and elements](https://github.com/garageScript/c0d3-app/pull/3118)
+- [Improved the lessons page spacing and elements](https://github.com/garageScript/c0d3-app/pull/3118)
 - [Improved ScrollToTop component design](https://github.com/garageScript/c0d3-app/pull/3117)
 - Fixed JS3 lesson content by [Updating promises.mdx](https://github.com/garageScript/c0d3-app/pull/3113) and [Removing a debrief section related to for loops](https://github.com/garageScript/c0d3-app/pull/3112)
+- [Upgraded Prisma to v5](https://github.com/garageScript/c0d3-app/pull/3121)
+
 
 ## Sprint [Paraíso](https://overwatch.fandom.com/wiki/Para%C3%ADso) - July 09 - Flacial
 
