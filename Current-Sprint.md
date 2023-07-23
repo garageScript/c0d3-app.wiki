@@ -4,6 +4,12 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Game maps sprint cycle
 
+## Sprint Rust - July 23 — Flacial
+
+### General
+- Updated **13** dependencies
+- Notable package update: Upgrade Metabase to 0.46 to patch an extremely severe vulnerability. [Read more](https://www.metabase.com/blog/security-advisory)
+
 ## Sprint Quarry - July 16 — Sly
 
 ### General
