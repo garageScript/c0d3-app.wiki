@@ -8,7 +8,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 ### Changes
 - Updated **7** dependencies
-- [Fixed a visual bug introduced by a new bootstrap version](https://github.com/garageScript/c0d3-app/pull/3144)
+- [Fixed a visual bug introduced by a new bootstrap update](https://github.com/garageScript/c0d3-app/pull/3144)
 
 ## Sprint Rust - July 23 — Flacial
 
