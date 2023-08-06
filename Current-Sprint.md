@@ -4,6 +4,13 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Game maps sprint cycle
 
+## Sprint Sanctuary - August 06 — Sly
+
+## CHANGES
+ - Updated **9** dependencies
+ - [We finally Update bootstrap to v2.8.0 ](https://github.com/garageScript/c0d3-app/pull/3157)
+ - [Fixed bugs introduced by a new major Prettier update](https://github.com/garageScript/c0d3-app/pull/3156)
+
 ## Sprint Sanctuary - July 30 — Sly
 
 ### Changes
