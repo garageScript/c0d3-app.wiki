@@ -6,12 +6,12 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 ## Sprint Urban - August 13 — Sly
 
-## CHANGES
+### CHANGES
  - Updated **9** dependencies
 
 ## Sprint Terminal - August 06 — Sly
 
-## CHANGES
+### CHANGES
  - Updated **10** dependencies
  - [Fixed bugs introduced by a Prettier major update](https://github.com/garageScript/c0d3-app/pull/3156)
 
