@@ -4,7 +4,12 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Game maps sprint cycle
 
-## Sprint Sanctuary - August 06 — Sly
+## Sprint Urban - August 13 — Sly
+
+## CHANGES
+ - Updated **9** dependencies
+
+## Sprint Terminal - August 06 — Sly
 
 ## CHANGES
  - Updated **10** dependencies
