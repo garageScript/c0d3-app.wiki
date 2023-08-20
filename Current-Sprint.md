@@ -4,7 +4,7 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Game maps sprint cycle
 
-## Sprint Verdansk - August 13 — Sly
+## Sprint Verdansk - August 20 — Sly
 
 ### CHANGES
  - Updated **12** dependencies
