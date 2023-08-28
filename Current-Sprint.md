@@ -4,6 +4,11 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Game maps sprint cycle
 
+## Sprint Wake Island - August 27 — Sly
+
+### CHANGES
+ - Updated **13** dependencies
+
 ## Sprint Verdansk - August 20 — Sly
 
 ### CHANGES
