@@ -4,6 +4,11 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Game maps sprint cycle
 
+## Sprint Zanzibar - September 11 — Sly
+
+### CHANGES
+ - Updated **6** dependencies
+
 ## Sprint Yemen - September 03 — Sly
 
 ### CHANGES
