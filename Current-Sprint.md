@@ -4,8 +4,6 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Current sprint cycle
 
-# Game maps sprint cycle
-
 ## Weekly Sprint - September 18 — Sly
 
 ### CHANGES
