@@ -115,8 +115,8 @@ Change the compare repository to your repository copy
 ![image17](https://github.com/garageScript/c0d3-app/assets/1410462/1cc35f22-1d9f-4570-88f4-d0bae61927fe)
 
 And boom! We have made our official request to the upstream master branch (original copy)!
-![image18](https://github.com/garageScript/c0d3-app/assets/1410462/f333360f-a802-41df-96d3-2d890a824e02)
 
+![image18](https://github.com/garageScript/c0d3-app/assets/1410462/f333360f-a802-41df-96d3-2d890a824e02)
 
 Wait! We are not quite done yet! Go back to your ISSUE you requested and post your pull request link
 
