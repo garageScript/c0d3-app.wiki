@@ -128,11 +128,8 @@ An MDX file is a dictionary file used by MDict, a multi-language dictionary appl
 
 * Vercel Deployment: This is called CD (Continuous Deployment). Your change is deployed into another server. You can view details and click on the generated link. This allows us to look at and play around with the changes on a separate site.
 
-* Code Cov: This is called `Code Coverage.` When engineers write code, they must also write tests. Sometimes engineers get lazy and write 100 lines of code and only write 1 test. Code coverage tool runs the tests and lets you know what % of your code is covered. We require 100% coverage. Meaning:
-
+* Code Cov: This is called `Code Coverage.` When engineers write code, they must also write tests. Sometimes engineers get lazy and write 100 lines of code and only write 1 test. Code coverage tool runs the tests and lets you know what % of your code is covered. We require 100% coverage. Meaning: 100% code coverage means there are at least 2 tests for the `sampleFunction`: One to make sure it returns 5 and the other to make sure it returns 10.
 ![image21](https://github.com/garageScript/c0d3-app/assets/1410462/85e8f87e-9c6d-4c7d-86a8-ce07761846bc)
-
-100% code coverage means there are at least 2 tests for the `sampleFunction`: One to make sure it returns 5 and the other to make sure it returns 10.
 
 The last one is a CD deployment for our UI library. You can click the details and then on the link to see our UI library.
 
