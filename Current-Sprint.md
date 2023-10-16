@@ -4,6 +4,12 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Current sprint cycle
 
+## Weekly Sprint - October 16 — Sly
+
+## CHANGES
+ - Updated **5** dependencies
+ - [Submitted solutions will have to pass the tests before they can submitted](https://github.com/garageScript/curriculum/pull/401)
+
 ## Weekly Sprint - October 09 — Sly
 
 ### CHANGES
@@ -14,7 +20,6 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 ### CHANGES
  - Updated **11** dependencies
-
 
 ## Weekly Sprint - September 18 — Sly
 
