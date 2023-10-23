@@ -4,6 +4,11 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 # Current sprint cycle
 
+## Weekly Sprint - October 23 — Sly
+ - Updated **5** dependencies
+ - A new updated [How to update content](https://github.com/garageScript/c0d3-app/wiki/How-to-update-content) page
+
+
 ## Weekly Sprint - October 16 — Sly
 
 ## CHANGES
