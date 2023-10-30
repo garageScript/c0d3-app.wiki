@@ -2,7 +2,7 @@ Looking for previous sprints? [Click Here](https://github.com/garageScript/c0d3-
 
 Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-app/wiki/How-to-host-sprint-meetings)
 
-Looking for the goals? Click here
+Looking for the goals? [Click here](https://github.com/garageScript/c0d3-app/wiki/Goals)
 
 # Current sprint cycle
 
