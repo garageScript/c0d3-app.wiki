@@ -16,24 +16,20 @@ Hosting a sprint? [How to host a sprint](https://github.com/garageScript/c0d3-ap
 
 ## Weekly Sprint - October 16 — Sly
 
-## CHANGES
  - Updated **5** dependencies
  - [Solutions will have to pass the tests before they can be submitted](https://github.com/garageScript/curriculum/pull/401)
 
 ## Weekly Sprint - October 09 — Sly
 
-### CHANGES
  - Updated **17** dependencies
  - [Deleted files will no longer show in the submissions](https://github.com/garageScript/c0d3-cli/pull/79)
 
 ## Weekly Sprint - September 24 — Sly
 
-### CHANGES
  - Updated **11** dependencies
 
 ## Weekly Sprint - September 18 — Sly
 
-### CHANGES
  - Updated **10** dependencies
 
 ---
