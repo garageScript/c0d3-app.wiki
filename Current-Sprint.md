@@ -6,6 +6,10 @@ Looking for the goals? [Click here](https://github.com/garageScript/c0d3-app/wik
 
 # Current sprint cycle
 
+## Biweekly Sprint - October 13 — Sly
+ - Updated **21** dependencies
+
+
 ## Weekly Sprint - October 30 — Sly
  - Updated **10** dependencies
  - Fixed an issue with freedomains where students weren't able to add their ssh keys
