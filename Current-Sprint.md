@@ -6,6 +6,10 @@ Looking for the goals? [Click here](https://github.com/garageScript/c0d3-app/wik
 
 # Current sprint cycle
 
+## Biweekly Sprint - December 10 — Sly
+ - Updated **15** dependencies
+
+
 ## Biweekly Sprint - November 26 — Sly
  - Updated **16** dependencies
 
