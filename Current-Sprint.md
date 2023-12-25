@@ -8,7 +8,7 @@ Looking for the goals? [Click here](https://github.com/garageScript/c0d3-app/wik
 
 ## Biweekly Sprint - December 25 — Sly
  - Updated **10** dependencies
- - [Updated js0/p5 tests](https://github.com/garageScript/curriculum/pull/402) Thanks @errantpianist!
+ - [Updated js0/p5 tests](https://github.com/garageScript/curriculum/pull/402)
 
 
 ## Biweekly Sprint - December 10 — Sly
