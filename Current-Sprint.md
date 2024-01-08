@@ -7,7 +7,6 @@ Looking for the goals? [Click here](https://github.com/garageScript/c0d3-app/wik
 # Current sprint cycle
 
 ## Biweekly Sprint - January 08 — Sly
-## CHANGES
  - Updated **13** dependencies
  - [Fixed the character limit set by discord](https://github.com/garageScript/c0d3r/pull/135), the bot should no longer have issues displaying message over 2000 chars, no more "We could not reach the assistant."
  - [Small spelling fix on js3](https://github.com/garageScript/c0d3-app/pull/3427)
