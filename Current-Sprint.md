@@ -6,7 +6,10 @@ Looking for the goals? [Click here](https://github.com/garageScript/c0d3-app/wik
 
 # Current sprint cycle
 
-## Biweekly Sprint - January 25 — Sly
+## Biweekly Sprint - February 05 — Sly
+ - Updated **11** dependencies
+
+## Biweekly Sprint - January 24 — Sly
  - Updated **11** dependencies
  - [Removed duplicate content on JS2 lesson](https://github.com/garageScript/c0d3-app/pull/3430)
 
